@@ -1,0 +1,37 @@
+.cv-privacy{background:#eef5fa;border:1px solid #b9d3e4}
+.cv-steps{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1rem}
+.cv-step{flex:1;min-width:110px;padding:.55rem .5rem;border:1px solid #c9d4de;background:#fff;border-radius:.6rem;font:inherit;font-size:.9rem;cursor:pointer;color:#1b2430}
+.cv-step.on{background:#0b3d5c;color:#fff;border-color:#0b3d5c}
+.cv-f{margin-bottom:1rem}.cv-f label,.cv-h3{display:block;font-weight:700;margin-bottom:.35rem}
+.cv-h3{margin-top:1.25rem;color:#0b3d5c}.cv-f small,.cv-note{display:block;color:#566373;font-size:.85rem;margin-top:.25rem}
+.cv-f input,.cv-f select,.cv-f textarea,.cv-panel textarea,.cv-panel select,.cv-addsk input{width:100%;padding:.7rem .8rem;border:1px solid #9fb0bf;border-radius:.6rem;font:inherit;font-size:1rem;background:#fff;color:#1b2430;box-sizing:border-box}
+.cv-two{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.cv-three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+.cv-card{border:1px solid #d5dde5;border-radius:.8rem;padding:1rem;margin-bottom:1rem;background:#fbfcfd}
+.cv-btn{padding:.6rem 1rem;border:1px solid #0b3d5c;border-radius:.6rem;background:#fff;color:#0b3d5c;font:inherit;font-weight:700;cursor:pointer;margin:.2rem}
+.cv-btn:disabled{opacity:.45;cursor:not-allowed}.cv-primary{background:#0b3d5c;color:#fff}.cv-del{border-color:#b00020;color:#b00020}
+.cv-nav{display:flex;justify-content:space-between;margin-top:1rem}
+.cv-chips{display:flex;flex-wrap:wrap;gap:.4rem}.cv-chip{padding:.45rem .8rem;border:1px solid #9fb0bf;border-radius:2rem;background:#fff;font:inherit;font-size:.9rem;cursor:pointer;color:#1b2430}
+.cv-chip.on{background:#2f6b3f;color:#fff;border-color:#2f6b3f}.cv-addsk{width:100%;margin-top:.4rem;grid-template-columns:1fr 1fr auto}
+.cv-warn{color:#8a5a00}.cv-err{color:#b00020;font-weight:700;margin:.2rem 0}.cv-warnrow{color:#8a5a00;margin:.2rem 0;font-size:.9rem}
+.cv-bl{align-items:start;margin-bottom:.4rem}.cv-chk{display:flex;gap:.5rem;align-items:center;margin:.5rem 0}.cv-chk input{width:auto}
+.cv-preview{overflow-x:auto;background:#e7ecf0;padding:1rem;border-radius:.6rem}
+.cv-page{background:#fff;width:210mm;max-width:none;min-height:297mm;margin:0 auto 1rem;padding:14mm 15mm;box-shadow:0 1px 6px rgba(0,0,0,.2);box-sizing:border-box}
+.cv{font-family:'Tajawal','Segoe UI',Arial,sans-serif;color:#1b2430;font-size:10.5pt;line-height:1.45}
+.cv-head{text-align:center;margin-bottom:6pt}.cv h1{font-size:22pt;margin:0;color:var(--cv-accent)}.cv-title{font-size:12pt;margin-top:2pt}
+.cv-contact{display:flex;gap:4pt 14pt;justify-content:center;flex-wrap:wrap;font-size:9.5pt;margin-top:4pt}
+.cv-sec{margin-top:9pt;break-inside:auto}.cv-sec h2{break-after:avoid;font-size:12pt;margin:0 0 4pt;padding-bottom:2pt;border-bottom:1.5px solid var(--cv-accent);color:var(--cv-accent)}
+.cv-row{display:flex;justify-content:space-between;gap:10pt;align-items:baseline}.cv-r{white-space:nowrap;font-size:9.5pt}.cv-sub{color:#444}.cv-line{font-size:9.5pt}
+.cv-entry{margin-bottom:5pt;break-inside:avoid}.cv ul{margin:2pt 0 0;padding-inline-start:16pt}.cv li{margin:1pt 0}.cv-p{margin:0}
+.cv-modern .cv-head{background:var(--cv-accent);color:#fff;margin:-14mm -15mm 8pt;padding:10mm 15mm 7mm}.cv-modern h1,.cv-modern .cv-title{color:#fff}
+.cv-modern .cv-sec h2{border-bottom:none;background:#f1f4f7;padding:2pt 6pt;border-inline-start:4pt solid var(--cv-accent)}
+@media(max-width:700px){.cv-two,.cv-three{grid-template-columns:1fr}.cv-addsk{grid-template-columns:1fr}.cv-step{min-width:45%}.cv-page{transform-origin:top right}}
+@page{size:A4;margin:12mm 0}@page:first{margin:0 0 12mm}
+@media print{
+ body.cv-printing *{visibility:hidden}
+ body.cv-printing .cv-nav,body.cv-printing #cvBack,body.cv-printing #cvNext{display:none!important}
+ body.cv-printing #cvPreview,body.cv-printing #cvPreview *{visibility:visible}
+ body.cv-printing #cvPreview{position:absolute;inset:0;background:#fff;padding:0;overflow:visible}
+ body.cv-printing .cv-page{zoom:1!important;box-shadow:none;margin:0;width:210mm;min-height:0;padding-bottom:0;page-break-after:always;break-after:page}
+ body.cv-printing .cv-page:last-child{page-break-after:auto;break-after:auto}
+ .cv{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
