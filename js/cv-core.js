@@ -229,6 +229,7 @@
     const segs = String(text).match(/[\u0600-\u06FF]+(?:[ \u060C\u061B\u061F\-]+[\u0600-\u06FF]+)*|[^\u0600-\u06FF]+/g) || [];
     return segs.map(s => {
       const ar = /[\u0600-\u06FF]/.test(s);
+      if (!ar) s = s.replace(/[A-Za-z0-9][A-Za-z0-9+#.\/&\-]*/g, m => '\u200E' + m + '\u200E');
       return '<w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Arial"/>' + (o.b ? '<w:b/><w:bCs/>' : '') + (o.color ? '<w:color w:val="' + o.color + '"/>' : '') + '<w:sz w:val="' + (o.sz || 21) + '"/><w:szCs w:val="' + (o.sz || 21) + '"/>' + (ar ? '<w:rtl/><w:lang w:bidi="ar-EG"/>' : '<w:lang w:val="en-US"/>') + '</w:rPr><w:t xml:space="preserve">' + x(s) + '</w:t></w:r>';
     }).join('');
   }

@@ -35,3 +35,7 @@
  body.cv-printing .cv-page:last-child{page-break-after:auto;break-after:auto}
  .cv{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+.cv,.cv *{overflow-wrap:anywhere;word-break:normal}
+.cv-bl{grid-template-columns:1fr 1fr auto;align-items:start}.cv-bl .cv-del{white-space:nowrap;margin:0}
+@media(max-width:700px){.cv-bl{grid-template-columns:1fr}.cv-bl .cv-del{justify-self:start}}
+body.cv-printing .cv-page:not(:first-child) .cv-modern .cv-head{margin:0 0 8pt;border-radius:4px;padding:6mm 8mm 5mm}
