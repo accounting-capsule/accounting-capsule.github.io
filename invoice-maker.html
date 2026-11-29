@@ -254,7 +254,7 @@
 <div id="invSheet" class="inv-preview">
 <div style="display:flex; justify-content:space-between; align-items:flex-start;">
 <div>
-<h1 id="pvTitle">فاتورة ضريبية</h1>
+<h1 id="pvTitle">فاتورة</h1>
 <p style="margin:0.25rem 0 0; color:#475569;">رقم: <span id="pvNo">1</span> &nbsp;|&nbsp; التاريخ: <span id="pvDate"></span></p>
 </div>
 <div style="text-align:left;">
@@ -293,7 +293,7 @@ const ONES_F = ['', 'واحدة', 'اثنتان', 'ثلاث', 'أربع', 'خم�
 const TEENS_M = ['عشرة', 'أحد عشر', 'اثنا عشر', 'ثلاثة عشر', 'أربعة عشر', 'خمسة عشر', 'ستة عشر', 'سبعة عشر', 'ثمانية عشر', 'تسعة عشر'];
 const TEENS_F = ['عشر', 'إحدى عشرة', 'اثنتا عشرة', 'ثلاث عشرة', 'أربع عشرة', 'خمس عشرة', 'ست عشرة', 'سبع عشرة', 'ثماني عشرة', 'تسع عشرة'];
 const TENS = ['', 'عشرة', 'عشرون', 'ثلاثون', 'أربعون', 'خمسون', 'ستون', 'سبعون', 'ثمانون', 'تسعون'];
-const HUNDREDS = ['', 'مائة', 'مئتان', 'ثلاثمائة', 'أربعمائة', 'خمسمائة', 'ستمائة', 'سبعمائة', 'ثمانمائة', 'تسعمائة'];
+const HUNDREDS = ['', 'مائة', 'مائتان', 'ثلاثمائة', 'أربعمائة', 'خمسمائة', 'ستمائة', 'سبعمائة', 'ثمانمائة', 'تسعمائة'];
 function tanw(w){ return w.endsWith('ة') ? w + 'ً' : w + 'ًا'; }
 function belowHundred(n, fem){
   if (n === 0) return '';
@@ -311,54 +311,78 @@ function belowThousand(n, fem){
   return hs && rs ? hs + ' و' + rs : hs || rs;
 }
 const GROUPS = [
-  [1e9, 'مليار', 'ملياران', 'مليارات'],
-  [1e6, 'مليون', 'مليونان', 'ملايين'],
-  [1e3, 'ألف', 'ألفان', 'آلاف']
+  [1e9, 'مليار', 'ملياران', 'مليارات', 'ملياري'],
+  [1e6, 'مليون', 'مليونان', 'ملايين', 'مليوني'],
+  [1e3, 'ألف', 'ألفان', 'آلاف', 'ألفي']
 ];
-// صيغة مجموعة (آلاف/ملايين): التنوين فقط إذا كان باقي قسمة العدد على 100 بين 11 و99
-function groupWords(count, sg, dual, pl){
+// عبارة مجموعة (آلاف/ملايين/مليارات). last: آخر كلمة في العدد قبل المعدود مباشرة (حالة الإضافة)
+function groupWords(count, g, last){
+  const sg = g[1], dual = g[2], pl = g[3];
   if (count === 1) return sg;
-  if (count === 2) return dual;
-  if (count <= 10) return belowHundred(count, false) + ' ' + pl;
+  if (count === 2) return last ? g[4].replace(/ي$/, 'ا') : dual;
+  if (count === 200) return 'مائتا ' + sg;
   const r = count % 100;
-  return belowThousand(count, false) + ' ' + (r >= 11 && r <= 99 ? tanw(sg) : sg);
+  if (count > 2 && (r === 1 || r === 2)) {
+    const h = count - r;
+    return (h === 200 ? 'مائتان' : belowThousand(h, false)) + ' و' + (r === 1 ? sg : dual);
+  }
+  if (r >= 3 && r <= 10) return belowThousand(count, false) + ' ' + pl;
+  if (r === 0) return belowThousand(count, false) + ' ' + sg;
+  return belowThousand(count, false) + ' ' + (last ? sg : tanw(sg));
 }
-// المعدود الأساسي (جنيه/ريال/دولار/قرش/سنت مذكر، هللة مؤنث)
-function unitWords(count, sg, dual, pl, fem){
-  if (count === 1) return (fem ? 'واحدة' : 'واحد') + ' ' + sg;
-  if (count === 2) return dual;
-  if (count <= 10) return belowHundred(count, fem) + ' ' + pl;
-  const r = count % 100;
-  return belowThousand(count, fem) + ' ' + (r >= 11 && r <= 99 ? tanw(sg) : sg);
+// صفة المعدود: adj مذكر بصيغة النسب (مصري/سعودي/أمريكي)
+function adjForm(adj, fem, kind){
+  const f = fem ? adj + 'ة' : adj;
+  if (kind === 'sg') return f;
+  if (kind === 'acc') return fem ? f + 'ً' : f + 'ًا';
+  if (kind === 'dual') return fem ? adj + 'تان' : adj + 'ان';
+  return adj + 'ة'; // جمع غير العاقل: مؤنث مفرد
+}
+// عبارة عدد صحيح مع معدوده وصفته
+function countPhrase(n, c){
+  const fem = c.fem;
+  if (n === 1) return c.sg + ' ' + adjForm(c.adj, fem, 'sg') + ' ' + (fem ? 'واحدة' : 'واحد');
+  if (n === 2) return c.dual + ' ' + adjForm(c.adj, fem, 'dual');
+  const r = n % 100;
+  const parts = [];
+  let rem = n;
+  const gs = [];
+  for (const g of GROUPS){ const k = Math.floor(rem / g[0]); rem = rem % g[0]; if (k) gs.push([k, g]); }
+  const dropUnits = (r === 1 || r === 2);
+  let restPart = rem;
+  if (dropUnits) restPart = rem - r;
+  const lastIsGroup = (restPart === 0);
+  gs.forEach(([k, g], i) => parts.push(groupWords(k, g, lastIsGroup && i === gs.length - 1 && !dropUnits)));
+  if (restPart) {
+    if (restPart === 200 && r === 0) parts.push('مائتا');
+    else parts.push(belowThousand(restPart, fem));
+  }
+  const num = parts.join(' و');
+  if (dropUnits) return num + ' و' + countPhrase(r, c);
+  if (r >= 3 && r <= 10) return num + ' ' + c.pl + ' ' + adjForm(c.adj, fem, 'pl');
+  if (r >= 11) return num + ' ' + tanw(c.sg) + ' ' + adjForm(c.adj, fem, 'acc');
+  return num + ' ' + c.sg + ' ' + adjForm(c.adj, fem, 'sg');
 }
 function tafqit(amount, cur){
   if (amount == null || isNaN(amount) || amount < 0 || amount >= 1e12) return '';
   amount = Math.round(amount * 100) / 100;
   const int = Math.floor(amount);
   const frac = Math.round((amount - int) * 100);
-  const parts = [];
-  let rem = int;
-  for (const [v, sg, dual, pl] of GROUPS){
-    const g = Math.floor(rem / v); rem = rem % v;
-    if (g) parts.push(groupWords(g, sg, dual, pl));
-  }
+  const main = {sg:cur.sg, dual:cur.dual, pl:cur.pl, fem:cur.fem, adj:cur.adj};
+  const sub = {sg:cur.sub, dual:cur.subDual, pl:cur.subPl, fem:cur.subFem, adj:cur.adj};
   let out;
-  if (rem) { parts.push(unitWords(rem, cur.sg, cur.dual, cur.pl, cur.fem)); out = 'فقط ' + parts.join(' و') + ' ' + cur.label; }
-  else if (int > 0) {
-    let last = parts[parts.length-1];
-    if (last.endsWith('ًا')) last = last.slice(0, -2); else if (last.endsWith('ً')) last = last.slice(0, -1);
-    parts[parts.length-1] = last + ' ' + cur.sg;
-    out = 'فقط ' + parts.join(' و') + ' ' + cur.label;
-  }
-  else out = 'فقط صفر ' + cur.sg + ' ' + cur.label;
-  if (frac) out += ' و' + unitWords(frac, cur.sub, cur.subDual, cur.subPl, cur.subFem) + ' ' + cur.subLabel;
-  return out + ' لا غير';
+  if (int > 0) out = countPhrase(int, main);
+  else if (frac > 0) out = null;
+  else out = 'صفر ' + cur.sg + ' ' + adjForm(cur.adj, cur.fem, 'sg');
+  if (frac) { const f = countPhrase(frac, sub); out = out ? out + ' و' + f : f; }
+  return 'فقط ' + out + ' لا غير';
 }
 const CURRENCIES = {
-  EGP: {sg:'جنيه', dual:'جنيهان', pl:'جنيهات', fem:false, sub:'قرش', subDual:'قرشان', subPl:'قروش', subFem:false, label:'مصري', subLabel:'مصري'},
-  SAR: {sg:'ريال', dual:'ريالان', pl:'ريالات', fem:false, sub:'هللة', subDual:'هللتان', subPl:'هللات', subFem:true, label:'سعودي', subLabel:'سعودية'},
-  USD: {sg:'دولار', dual:'دولاران', pl:'دولارات', fem:false, sub:'سنت', subDual:'سنتان', subPl:'سنتات', subFem:false, label:'أمريكي', subLabel:'أمريكي'}
+  EGP: {sg:'جنيه', dual:'جنيهان', pl:'جنيهات', fem:false, sub:'قرش', subDual:'قرشان', subPl:'قروش', subFem:false, adj:'مصري', label:'مصري'},
+  SAR: {sg:'ريال', dual:'ريالان', pl:'ريالات', fem:false, sub:'هللة', subDual:'هللتان', subPl:'هللات', subFem:true, adj:'سعودي', label:'سعودي'},
+  USD: {sg:'دولار', dual:'دولاران', pl:'دولارات', fem:false, sub:'سنت', subDual:'سنتان', subPl:'سنتات', subFem:false, adj:'أمريكي', label:'أمريكي'}
 };
+
 let MODE='inv';
 let items=[{d:'',q:1,p:0}];
 function setMode(m){MODE=m;
@@ -383,7 +407,7 @@ function escH(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 function fmt(n){return n.toLocaleString('ar-EG',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function renderInv(){
  const cur=CURRENCIES[document.getElementById('invCur').value];
- document.getElementById('pvTitle').textContent = MODE==='inv'?'فاتورة ضريبية':'عرض سعر';
+ document.getElementById('pvTitle').textContent = MODE==='inv'?'فاتورة':'عرض سعر';
  const seller=document.getElementById('sellerName').value.trim();
  document.getElementById('pvSeller').textContent = seller||'اسم النشاط';
  const meta=[document.getElementById('sellerAddr').value.trim(),document.getElementById('sellerPhone').value.trim(),document.getElementById('sellerTax').value.trim()?('رقم التسجيل الضريبي: '+document.getElementById('sellerTax').value.trim()):''].filter(x=>x).join(' - ');
