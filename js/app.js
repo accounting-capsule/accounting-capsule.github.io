@@ -993,6 +993,7 @@ if (location.hostname === 'accounting-capsule.github.io') {
  fetch(new URL('assets/download-status.json',base)).then(r=>{if(!r.ok)throw Error('status unavailable');return r.json()}).then(s=>{
   document.querySelectorAll('[data-download-count]').forEach(e=>e.textContent=s.available_workbooks);
   document.querySelectorAll('[data-article-count]').forEach(e=>e.textContent=s.published_articles);
+  document.querySelectorAll('[data-count]').forEach(e=>{const v=s[e.dataset.count];if(v!==undefined)e.textContent=v;});
   document.querySelectorAll('[data-review-date]').forEach(e=>{const v=s.review_dates && s.review_dates[e.dataset.reviewDate];if(v)e.textContent=v;});
  }).catch(()=>{});
 })();

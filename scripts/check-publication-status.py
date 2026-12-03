@@ -24,4 +24,10 @@ fam={n.removesuffix('-accounting-blank.xlsx').removesuffix('-accounting.xlsx') f
 assert len(LIB)==218 and len(fam)==109 and all(f'downloads/{f}-accounting.xlsx' in LIB and f'downloads/{f}-accounting-blank.xlsx' in LIB for f in fam),'Library must be 109 pairs'
 assert all((ROOT/'programs'/f'{f}.html').is_file() for f in fam),'Program page missing for a workbook family'
 assert {str(x.relative_to(ROOT)) for x in ROOT.rglob('*.xlsx') if not str(x.relative_to(ROOT)).startswith('downloads/')}<=ALLOWED_XLSX,'Unexpected workbook outside the library'
+pc=(ROOT/'projects.html').read_text()
+cards=re.findall(r'data-study="([01])"',pc)
+assert (cards.count('0'),cards.count('1'))==(status['project_activities'],status['feasibility_studies']) and len(cards)==status['projects_total'],'Project counts disagree with download-status.json'
+for page in ('projects.html','downloads.html','index.html'):
+ for k,v in re.findall(r'data-count="(\w+)">(\d+)<',(ROOT/page).read_text()):
+  assert int(v)==status[k],f'Static fallback {k} in {page} disagrees'
 print(f'PASS: {len(blog)} articles; 109 workbook pairs live; dates: {status.get("review_dates",{})}')
