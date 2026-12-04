@@ -1,0 +1,2 @@
+{%- assign bc_name = page.headline | default: page.title | split: " | " | first -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://accounting-capsule.github.io/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://accounting-capsule.github.io/blog.html"},{"@type":"ListItem","position":3,"name":{{ bc_name | jsonify }} }]}</script>
