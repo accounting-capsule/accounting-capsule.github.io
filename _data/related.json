@@ -1,0 +1,2824 @@
+{
+"abc-inventory-analysis": {
+"a": [
+[
+"cycle-counting-plan",
+"الجرد الدوري الذكي: خطة عد سنوية لا توقف البيع"
+],
+[
+"service-pricing-decision",
+"تسعير الخدمات: بالساعة أم بالمشروع؟ كيف تحسم الوحدة قبل الرقم"
+],
+[
+"product-break-even",
+"نقطة التعادل لكل منتج: أي الأصناف تستحق مكانها على الرف؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"accountant-for-shop-decision": {
+"a": [
+[
+"first-employee-hire",
+"أول موظف: متى يستحق التوظيف وكم تكلفته الحقيقية؟"
+],
+[
+"online-channel-decision",
+"تبيع أونلاين بجانب المحل؟ قرار القناة الإضافية بالأرقام"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"accounts-receivable-aging": {
+"a": [
+[
+"accounts-receivable-payable",
+"الذمم المدينة والدائنة: الفرق بين حسابات العملاء والموردين وطريقة إدارتها"
+],
+[
+"customer-credit-limits",
+"حد الائتمان لكل عميل: كم تبيع بالآجل ولمن"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"accounts-receivable-payable": {
+"a": [
+[
+"accounts-receivable-aging",
+"جدولة أعمار الذمم المدينة: متى يصبح الآجل خطرًا"
+],
+[
+"monthly-closing",
+"قفل الشهر المحاسبي: خطوات عملية لتقفيل حساباتك كل شهر"
+],
+[
+"chart-of-accounts-guide",
+"شجرة الحسابات: ما هي وكيف تصممها لشركتك خطوة بخطوة؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"accruals-and-prepayments": {
+"a": [
+[
+"revenue-vs-capital-expenditure",
+"المصروفات الإيرادية والرأسمالية: الفرق بينهما وأثرهما على القوائم المالية"
+],
+[
+"consideration-payable-to-customer",
+"رسوم العرض على الرفوف والمبالغ المدفوعة للعملاء: مصروف أم تخفيض للإيراد؟"
+],
+[
+"accrued-prepaid-expenses-practice",
+"المصروفات المستحقة والمقدمة في الممارسة: ثلاث حالات بقيودها الكاملة"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+],
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"accrued-prepaid-expenses-practice": {
+"a": [
+[
+"accruals-and-prepayments",
+"الإيرادات والمصروفات المستحقة والمقدمة: الفرق والمعالجة بأمثلة عملية"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"accumulated-leave-liability": {
+"a": [
+[
+"first-employee-hire",
+"أول موظف: متى يستحق التوظيف وكم تكلفته الحقيقية؟"
+],
+[
+"accountant-for-shop-decision",
+"محاسب للمحل: موظف أم بالقطعة أم تسجّل بنفسك؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"ad-spend-budget": {
+"a": [
+[
+"internal-brand-advertising-training-expense",
+"الإعلان والتدريب وقائمة العملاء: لماذا لا تصبح أصولًا غير ملموسة؟"
+],
+[
+"early-payment-discount-decision",
+"خصم السداد المبكر: متى يستحق أن تعرض الدفع أقل لتقبض أسرع؟"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"ai-in-accounting": {
+"a": [
+[
+"excel-formulas-for-accountants",
+"عشر معادلات Excel لا يستغني عنها أي محاسب (شرح بالأمثلة العملية)"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+],
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"asset-impairment-indicators": {
+"a": [
+[
+"storage-rental-decision",
+"استئجار مخزن خارجي: متى يستحق؟"
+],
+[
+"inventory-nrv-writedown",
+"تخفيض المخزون إلى صافي القيمة البيعية: متى تكون البضاعة في دفاترك بأكثر من قيمتها؟"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"asset-vs-expense": {
+"a": [
+[
+"component-depreciation",
+"إهلاك مكونات الأصل: آلة واحدة لا تعني عمرًا واحدًا"
+],
+[
+"useful-life-estimate-change",
+"تغيير العمر الإنتاجي: تعديل تقدير أم خطأ سنوات سابقة؟"
+],
+[
+"safety-environmental-equipment-ppe",
+"معدات السلامة وحماية البيئة: لماذا تثبت أصلًا ثابتًا وإن لم تزد الإنتاج؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"bad-debt-allowance-provision-matrix": {
+"a": [
+[
+"year-end-adjusting-entries",
+"التسويات الجردية في نهاية السنة المالية: الأنواع والقيود خطوة بخطوة"
+],
+[
+"foreign-currency-purchases",
+"المشتريات بالعملة الأجنبية: أين تسجل فروق سعر الصرف؟"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"bank-reconciliation-example": {
+"a": [
+[
+"bank-reconciliation-guide",
+"تسوية البنك خطوة بخطوة: مذكرة التسوية بمثال رقمي كامل"
+],
+[
+"year-end-adjusting-entries",
+"التسويات الجردية في نهاية السنة المالية: الأنواع والقيود خطوة بخطوة"
+],
+[
+"monthly-closing",
+"قفل الشهر المحاسبي: خطوات عملية لتقفيل حساباتك كل شهر"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"bank-reconciliation-guide": {
+"a": [
+[
+"bank-reconciliation-example",
+"تسوية البنك خطوة بخطوة بمثال كامل بأرقامه"
+],
+[
+"income-statement-guide",
+"قائمة الدخل خطوة بخطوة: كيف تقرأها وتعدّها بنفسك؟"
+],
+[
+"journal-entries-guide",
+"قيود اليومية من الصفر: شرح المدين والدائن بعشرين قيدًا عمليًا متدرجًا"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"borrowing-costs-capitalisation": {
+"a": [
+[
+"research-development-costs",
+"البحث والتطوير: متى تصرف التكلفة ومتى تثبت أصلًا؟"
+],
+[
+"interest-paid-cash-flow-classification",
+"الفوائد المدفوعة في قائمة التدفقات النقدية: ماذا يتغير من 2027؟"
+],
+[
+"held-for-sale-assets",
+"أصل معروض للبيع: متى يتوقف إهلاكه ويقاس بأقل قيمة؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"break-even-point": {
+"a": [
+[
+"fixed-vs-variable-costs",
+"التكاليف الثابتة والمتغيرة: الفرق بينهما وأثره على التسعير والقرارات"
+],
+[
+"product-break-even",
+"نقطة التعادل لكل منتج: أي الأصناف تستحق مكانها على الرف؟"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"bundle-revenue-allocation": {
+"a": [
+[
+"contract-liability-advance-payments",
+"دفعة مقدمة من عميل: متى تتحول إلى إيراد؟"
+],
+[
+"nonrefundable-upfront-fees-revenue",
+"رسوم الانضمام والتفعيل التي لا تُرد: هل تثبت إيرادًا يوم القبض؟"
+],
+[
+"gift-cards-breakage-revenue",
+"بطاقات الهدية والقسائم المسبقة: متى تثبت الإيراد وماذا تفعل بالبطاقات التي لا تُستخدم؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"business-loan-decision": {
+"a": [
+[
+"expansion-financing",
+"تمويل التوسع: من أرباحك أم بقرض؟ المقارنة بالأرقام لا بالحماس"
+],
+[
+"product-pricing-full-cost",
+"كيف تسعّر منتجك خطوة بخطوة: التكلفة الكاملة أولًا"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"by-products-joint-costs": {
+"a": [
+[
+"inventory-costs-excluded-expensed",
+"تكلفة المخزون: ما الذي يستبعد منها ويثبت مصروفًا؟"
+],
+[
+"inventory-nrv-writedown",
+"تخفيض المخزون إلى صافي القيمة البيعية: متى تكون البضاعة في دفاترك بأكثر من قيمتها؟"
+],
+[
+"normal-capacity-overhead",
+"الطاقة العادية للمصنع: لماذا لا تحمل المخزون تكلفة التعطل؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"capital-and-drawings": {
+"a": [
+[
+"owner-drawings-discipline",
+"المسحوبات الشخصية للمالك: افصل جيبك عن خزينة المحل"
+],
+[
+"cash-conversion-cycle",
+"دورة تحويل النقد: كم يومًا يحبس مشروعك أموالك؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"cash-conversion-cycle": {
+"a": [
+[
+"capital-and-drawings",
+"رأس المال والمسحوبات الشخصية: كيف تسجل أموالك في المشروع"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"cash-equivalents-classification": {
+"a": [
+[
+"interest-paid-cash-flow-classification",
+"الفوائد المدفوعة في قائمة التدفقات النقدية: ماذا يتغير من 2027؟"
+],
+[
+"held-for-sale-assets",
+"أصل معروض للبيع: متى يتوقف إهلاكه ويقاس بأقل قيمة؟"
+],
+[
+"short-term-low-value-leases",
+"إيجار قصير الأجل وأصل منخفض القيمة: متى لا يثبت المستأجر أصل حق استخدام؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"cash-flow-forecast-13-weeks": {
+"a": [
+[
+"product-margin-analysis",
+"أي أصنافك تربح فعلًا؟ ترتيب الرف بهامش الربح الحقيقي"
+],
+[
+"shop-loss-diagnosis",
+"محلك يخسر: كيف تجد النزيف خطوة بخطوة؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"change-in-accounting-policy": {
+"a": [
+[
+"useful-life-estimate-change",
+"تغيير العمر الإنتاجي: تعديل تقدير أم خطأ سنوات سابقة؟"
+],
+[
+"inventory-costs-excluded-expensed",
+"تكلفة المخزون: ما الذي يستبعد منها ويثبت مصروفًا؟"
+],
+[
+"volume-rebate-variable-consideration",
+"خصم رجعي على الكمية: كيف تسجل الإيراد قبل أن يبلغ العميل الحد؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"chart-of-accounts-guide": {
+"a": [
+[
+"chart-of-accounts-templates",
+"دليل حسابات جاهز: شجرة حسابات عملية للنشاط التجاري والخدمي والمقاولات"
+],
+[
+"common-bookkeeping-mistakes",
+"7 أخطاء شائعة في حسابات المحلات الصغيرة وكيف تصلح كلًا منها"
+],
+[
+"accounts-receivable-payable",
+"الذمم المدينة والدائنة: الفرق بين حسابات العملاء والموردين وطريقة إدارتها"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"chart-of-accounts-templates": {
+"a": [
+[
+"chart-of-accounts-guide",
+"شجرة الحسابات: ما هي وكيف تصممها لشركتك خطوة بخطوة؟"
+],
+[
+"accounts-receivable-payable",
+"الذمم المدينة والدائنة: الفرق بين حسابات العملاء والموردين وطريقة إدارتها"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"common-bookkeeping-mistakes": {
+"a": [
+[
+"monthly-closing",
+"قفل الشهر المحاسبي: خطوات عملية لتقفيل حساباتك كل شهر"
+],
+[
+"shop-emergency-fund",
+"احتياطي الطوارئ للمحل: كم تحتاج وأين تضعه وكيف تبنيه"
+],
+[
+"chart-of-accounts-guide",
+"شجرة الحسابات: ما هي وكيف تصممها لشركتك خطوة بخطوة؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"competitor-price-response": {
+"a": [
+[
+"early-payment-discount-decision",
+"خصم السداد المبكر: متى يستحق أن تعرض الدفع أقل لتقبض أسرع؟"
+],
+[
+"inventory-nrv-writedown",
+"تخفيض المخزون إلى صافي القيمة البيعية: متى تكون البضاعة في دفاترك بأكثر من قيمتها؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"compliant-tax-invoice": {
+"a": [
+[
+"e-invoice-cost-proof",
+"الفاتورة الإلكترونية شرط لإثبات تكلفتك: ماذا تفعل بمشتريات بلا فاتورة؟"
+],
+[
+"e-invoice-registration",
+"خطوات التسجيل في منظومة الفاتورة الإلكترونية: دليل عملي من البداية إلى إصدار أول فاتورة"
+]
+],
+"t": [
+[
+"tax-codes.html",
+"دليل المعاملة الضريبية للسلع والخدمات"
+],
+[
+"tax-calendar.html",
+"التقويم الضريبي والمحاسبي"
+]
+]
+},
+"component-depreciation": {
+"a": [
+[
+"useful-life-estimate-change",
+"تغيير العمر الإنتاجي: تعديل تقدير أم خطأ سنوات سابقة؟"
+],
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+],
+[
+"asset-vs-expense",
+"اشتريت شيئًا للشركة: هل أقيده أصلًا أم مصروفًا؟"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"consideration-payable-to-customer": {
+"a": [
+[
+"contract-liability-advance-payments",
+"دفعة مقدمة من عميل: متى تتحول إلى إيراد؟"
+],
+[
+"nonrefundable-upfront-fees-revenue",
+"رسوم الانضمام والتفعيل التي لا تُرد: هل تثبت إيرادًا يوم القبض؟"
+],
+[
+"volume-rebate-variable-consideration",
+"خصم رجعي على الكمية: كيف تسجل الإيراد قبل أن يبلغ العميل الحد؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"consignment-sales-decision": {
+"a": [
+[
+"installment-sales-decision",
+"البيع بالتقسيط: متى يستحق وكيف تحسب القسط وتسجله؟"
+],
+[
+"abc-inventory-analysis",
+"تصنيف ABC لمخزونك: أين تركز وقت الجرد والمراقبة"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"contingent-liabilities-vs-provisions": {
+"a": [
+[
+"onerous-contract-provision",
+"العقد المثقل بالأعباء: متى تحتاج إلى مخصص خسارة؟"
+],
+[
+"year-end-adjusting-entries",
+"التسويات الجردية في نهاية السنة المالية: الأنواع والقيود خطوة بخطوة"
+],
+[
+"contract-liability-advance-payments",
+"دفعة مقدمة من عميل: متى تتحول إلى إيراد؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"contract-acquisition-costs-commission": {
+"a": [
+[
+"contract-liability-advance-payments",
+"دفعة مقدمة من عميل: متى تتحول إلى إيراد؟"
+],
+[
+"gift-cards-breakage-revenue",
+"بطاقات الهدية والقسائم المسبقة: متى تثبت الإيراد وماذا تفعل بالبطاقات التي لا تُستخدم؟"
+],
+[
+"principal-vs-agent-revenue",
+"بيع بالعمولة أم بيع لحسابك: متى تسجل الإيراد بالإجمالي ومتى بالعمولة فقط؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"contract-liability-advance-payments": {
+"a": [
+[
+"nonrefundable-upfront-fees-revenue",
+"رسوم الانضمام والتفعيل التي لا تُرد: هل تثبت إيرادًا يوم القبض؟"
+],
+[
+"consideration-payable-to-customer",
+"رسوم العرض على الرفوف والمبالغ المدفوعة للعملاء: مصروف أم تخفيض للإيراد؟"
+],
+[
+"gift-cards-breakage-revenue",
+"بطاقات الهدية والقسائم المسبقة: متى تثبت الإيراد وماذا تفعل بالبطاقات التي لا تُستخدم؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"correcting-prior-period-errors": {
+"a": [
+[
+"useful-life-estimate-change",
+"تغيير العمر الإنتاجي: تعديل تقدير أم خطأ سنوات سابقة؟"
+],
+[
+"events-after-month-end",
+"ما يصلك بعد الإقفال: متى يغير أرقام الفترة الماضية؟"
+],
+[
+"component-depreciation",
+"إهلاك مكونات الأصل: آلة واحدة لا تعني عمرًا واحدًا"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"customer-credit-limits": {
+"a": [
+[
+"accounts-receivable-aging",
+"جدولة أعمار الذمم المدينة: متى يصبح الآجل خطرًا"
+],
+[
+"common-bookkeeping-mistakes",
+"7 أخطاء شائعة في حسابات المحلات الصغيرة وكيف تصلح كلًا منها"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"customer-loyalty-discount-decision": {
+"a": [
+[
+"trade-vs-cash-discounts",
+"الفرق بين الخصم التجاري والخصم النقدي وقيودهما بالأمثلة"
+],
+[
+"volume-rebate-variable-consideration",
+"خصم رجعي على الكمية: كيف تسجل الإيراد قبل أن يبلغ العميل الحد؟"
+],
+[
+"installment-sales-decision",
+"البيع بالتقسيط: متى يستحق وكيف تحسب القسط وتسجله؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"cycle-counting-plan": {
+"a": [
+[
+"abc-inventory-analysis",
+"تصنيف ABC لمخزونك: أين تركز وقت الجرد والمراقبة"
+],
+[
+"periodic-vs-perpetual-inventory",
+"الجرد الدوري والجرد المستمر: الفرق بينهما وأيهما يناسب نشاطك"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"debt-collection-policy": {
+"a": [
+[
+"accounts-receivable-aging",
+"جدولة أعمار الذمم المدينة: متى يصبح الآجل خطرًا"
+],
+[
+"small-shop-budget",
+"الموازنة التقديرية للمحل الصغير: كيف تبنيها وتقارن الفعلي بها"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"debt-rescheduling-decision": {
+"a": [
+[
+"installment-sales-decision",
+"البيع بالتقسيط: متى يستحق وكيف تحسب القسط وتسجله؟"
+],
+[
+"e-payment-fees-decision",
+"الدفع الإلكتروني في محلك: متى تستحق رسومه؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"delivery-service-cost-decision": {
+"a": [
+[
+"e-payment-fees-decision",
+"الدفع الإلكتروني في محلك: متى تستحق رسومه؟"
+],
+[
+"component-depreciation",
+"إهلاك مكونات الأصل: آلة واحدة لا تعني عمرًا واحدًا"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"depreciation-explained": {
+"a": [
+[
+"depreciation-method-not-revenue-based",
+"هل يحسب الإهلاك على المبيعات؟ ولماذا لا تناسب طريقة الإيراد الأصول الثابتة؟"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+],
+[
+"year-end-adjusting-entries",
+"التسويات الجردية في نهاية السنة المالية: الأنواع والقيود خطوة بخطوة"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"depreciation-method-not-revenue-based": {
+"a": [
+[
+"depreciation-explained",
+"الإهلاك في المحاسبة: الدليل العملي بطرق الحساب وأمثلة رقمية"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+],
+[
+"internal-brand-advertising-training-expense",
+"الإعلان والتدريب وقائمة العملاء: لماذا لا تصبح أصولًا غير ملموسة؟"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"dividends-declared-after-period": {
+"a": [
+[
+"events-after-month-end",
+"ما يصلك بعد الإقفال: متى يغير أرقام الفترة الماضية؟"
+],
+[
+"volume-rebate-variable-consideration",
+"خصم رجعي على الكمية: كيف تسجل الإيراد قبل أن يبلغ العميل الحد؟"
+],
+[
+"sales-right-of-return-refund-liability",
+"البيع مع حق الإرجاع: كيف تسجل الإيراد والتزام الاسترداد؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"e-invoice-cost-proof": {
+"a": [
+[
+"simplified-tax-regime-decision",
+"النظام الضريبي المبسط: هل تنضم أم تبقى في النظام العادي؟"
+],
+[
+"e-invoice-registration",
+"خطوات التسجيل في منظومة الفاتورة الإلكترونية: دليل عملي من البداية إلى إصدار أول فاتورة"
+],
+[
+"inventory-nrv-writedown",
+"تخفيض المخزون إلى صافي القيمة البيعية: متى تكون البضاعة في دفاترك بأكثر من قيمتها؟"
+]
+],
+"t": [
+[
+"invoice-maker.html",
+"منشئ الفواتير وعروض الأسعار"
+]
+]
+},
+"e-invoice-registration": {
+"a": [
+[
+"e-invoice-cost-proof",
+"الفاتورة الإلكترونية شرط لإثبات تكلفتك: ماذا تفعل بمشتريات بلا فاتورة؟"
+],
+[
+"compliant-tax-invoice",
+"الفاتورة الضريبية المضبوطة: ماذا يجب أن تحتوي حتى تُحسب فاتورة؟"
+],
+[
+"vat-registration-threshold",
+"حد التسجيل في ضريبة القيمة المضافة: متى يلزمك التسجيل ومتى يكون اختياريًا؟"
+]
+],
+"t": [
+[
+"invoice-maker.html",
+"منشئ الفواتير وعروض الأسعار"
+]
+]
+},
+"e-payment-fees-decision": {
+"a": [
+[
+"delivery-service-cost-decision",
+"خدمة التوصيل: كيف تحسب تكلفتها ومتى تستحق؟"
+],
+[
+"shop-insurance-decision",
+"التأمين على المحل: هل يستحق وكيف تحسب قسطه؟"
+],
+[
+"rent-to-sales-ratio",
+"نسبة الإيجار من المبيعات: كم إيجار يتحمله محلك؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"early-payment-discount-decision": {
+"a": [
+[
+"supplier-deal-evaluation",
+"عرض شراء مغرٍ من المورد: كيف تقيّمه قبل أن تدفع؟"
+],
+[
+"installment-sales-decision",
+"البيع بالتقسيط: متى يستحق وكيف تحسب القسط وتسجله؟"
+],
+[
+"supplier-terms-negotiation",
+"التفاوض مع الموردين على آجال السداد: أرخص تمويل لا يُطلب من بنك"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"events-after-month-end": {
+"a": [
+[
+"dividends-declared-after-period",
+"توزيعات أرباح أُعلنت بعد نهاية السنة: هل تسجل التزامًا في القوائم؟"
+],
+[
+"foreign-currency-purchases",
+"المشتريات بالعملة الأجنبية: أين تسجل فروق سعر الصرف؟"
+],
+[
+"correcting-prior-period-errors",
+"تصحيح أخطاء السنوات السابقة: لماذا لا تضيفها على مصروفات هذه السنة؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"excel-formulas-for-accountants": {
+"a": [
+[
+"ai-in-accounting",
+"الذكاء الاصطناعي في المحاسبة: دليل عملي للمحاسب في مصر"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"expansion-financing": {
+"a": [
+[
+"business-loan-decision",
+"متى يكون القرض قرارًا صحيحًا للمحل؟ مقارنة تكلفة التمويل بربح البضاعة"
+],
+[
+"two-branches-accounting",
+"فرعان ومحاسبة واحدة: الفصل والمتابعة قبل أن ينزف فرع بصمت"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"expense-cutting-decision": {
+"a": [
+[
+"inventory-nrv-writedown",
+"تخفيض المخزون إلى صافي القيمة البيعية: متى تكون البضاعة في دفاترك بأكثر من قيمتها؟"
+],
+[
+"product-margin-analysis",
+"أي أصنافك تربح فعلًا؟ ترتيب الرف بهامش الربح الحقيقي"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"first-employee-hire": {
+"a": [
+[
+"storage-rental-decision",
+"استئجار مخزن خارجي: متى يستحق؟"
+],
+[
+"accountant-for-shop-decision",
+"محاسب للمحل: موظف أم بالقطعة أم تسجّل بنفسك؟"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"fixed-assets-lifecycle": {
+"a": [
+[
+"depreciation-method-not-revenue-based",
+"هل يحسب الإهلاك على المبيعات؟ ولماذا لا تناسب طريقة الإيراد الأصول الثابتة؟"
+],
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+],
+[
+"ppe-disposal-gain-loss",
+"بيع آلة أو سيارة قديمة: كيف تحسب الربح أو الخسارة وأين تسجلها؟"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"fixed-vs-variable-costs": {
+"a": [
+[
+"break-even-point",
+"نقطة التعادل: كم تحتاج أن تبيع لتغطي مصاريفك؟"
+],
+[
+"profit-margin-vs-markup",
+"هامش الربح مقابل نسبة الزيادة: الفرق الذي يأكل أرباحك"
+],
+[
+"product-pricing-full-cost",
+"كيف تسعّر منتجك خطوة بخطوة: التكلفة الكاملة أولًا"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"foreign-currency-purchases": {
+"a": [
+[
+"events-after-month-end",
+"ما يصلك بعد الإقفال: متى يغير أرقام الفترة الماضية؟"
+],
+[
+"invoice-vs-vouchers",
+"الفرق بين الفاتورة وسند القبض وسند الصرف: متى تستخدم كل منها؟"
+],
+[
+"e-invoice-cost-proof",
+"الفاتورة الإلكترونية شرط لإثبات تكلفتك: ماذا تفعل بمشتريات بلا فاتورة؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"free-samples-recording": {
+"a": [
+[
+"e-invoice-cost-proof",
+"الفاتورة الإلكترونية شرط لإثبات تكلفتك: ماذا تفعل بمشتريات بلا فاتورة؟"
+],
+[
+"returns-and-damaged-goods",
+"المرتجعات والتالف: كيف تسجلهما وتقللهما؟"
+],
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+]
+],
+"t": [
+[
+"invoice-maker.html",
+"منشئ الفواتير وعروض الأسعار"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"fresh-accountant-interview": {
+"a": [],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"gift-cards-breakage-revenue": {
+"a": [
+[
+"sales-right-of-return-refund-liability",
+"البيع مع حق الإرجاع: كيف تسجل الإيراد والتزام الاسترداد؟"
+],
+[
+"contract-liability-advance-payments",
+"دفعة مقدمة من عميل: متى تتحول إلى إيراد؟"
+],
+[
+"volume-rebate-variable-consideration",
+"خصم رجعي على الكمية: كيف تسجل الإيراد قبل أن يبلغ العميل الحد؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"government-grant-asset": {
+"a": [
+[
+"nonrefundable-upfront-fees-revenue",
+"رسوم الانضمام والتفعيل التي لا تُرد: هل تثبت إيرادًا يوم القبض؟"
+],
+[
+"component-depreciation",
+"إهلاك مكونات الأصل: آلة واحدة لا تعني عمرًا واحدًا"
+],
+[
+"gift-cards-breakage-revenue",
+"بطاقات الهدية والقسائم المسبقة: متى تثبت الإيراد وماذا تفعل بالبطاقات التي لا تُستخدم؟"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"held-for-sale-assets": {
+"a": [
+[
+"idle-asset-depreciation",
+"الماكينة العاطلة: هل يتوقف إهلاكها؟"
+],
+[
+"ppe-disposal-gain-loss",
+"بيع آلة أو سيارة قديمة: كيف تحسب الربح أو الخسارة وأين تسجلها؟"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"idle-asset-depreciation": {
+"a": [
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+],
+[
+"held-for-sale-assets",
+"أصل معروض للبيع: متى يتوقف إهلاكه ويقاس بأقل قيمة؟"
+],
+[
+"depreciation-method-not-revenue-based",
+"هل يحسب الإهلاك على المبيعات؟ ولماذا لا تناسب طريقة الإيراد الأصول الثابتة؟"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"income-statement-guide": {
+"a": [
+[
+"read-income-statement",
+"كيف تقرأ قائمة الدخل: ماذا يقول لك كل سطر"
+],
+[
+"profit-vs-cash-flow",
+"الفرق بين الربح والتدفق النقدي: كيف تربح الشركة على الورق وتعجز عن الدفع؟"
+],
+[
+"revenue-vs-capital-expenditure",
+"المصروفات الإيرادية والرأسمالية: الفرق بينهما وأثرهما على القوائم المالية"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"installment-sales-decision": {
+"a": [
+[
+"customer-loyalty-discount-decision",
+"خصومات العملاء الدائمين: متى تستحق؟"
+],
+[
+"bundle-revenue-allocation",
+"بيع جهاز مع خدمة: كيف توزع سعر العقد على الالتزامات؟"
+],
+[
+"principal-vs-agent-revenue",
+"بيع بالعمولة أم بيع لحسابك: متى تسجل الإيراد بالإجمالي ومتى بالعمولة فقط؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"interest-paid-cash-flow-classification": {
+"a": [
+[
+"borrowing-costs-capitalisation",
+"رسملة تكاليف الاقتراض: متى تدخل الفوائد في تكلفة الأصل؟"
+],
+[
+"cash-equivalents-classification",
+"النقد وما في حكمه: لماذا لا تعد كل وديعة نقدية؟"
+],
+[
+"consideration-payable-to-customer",
+"رسوم العرض على الرفوف والمبالغ المدفوعة للعملاء: مصروف أم تخفيض للإيراد؟"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"internal-brand-advertising-training-expense": {
+"a": [
+[
+"depreciation-method-not-revenue-based",
+"هل يحسب الإهلاك على المبيعات؟ ولماذا لا تناسب طريقة الإيراد الأصول الثابتة؟"
+],
+[
+"safety-environmental-equipment-ppe",
+"معدات السلامة وحماية البيئة: لماذا تثبت أصلًا ثابتًا وإن لم تزد الإنتاج؟"
+],
+[
+"ad-spend-budget",
+"كم تصرف على الإعلان؟ ميزانية التسويق للمحل الصغير بالأرقام"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"inventory-costs-excluded-expensed": {
+"a": [
+[
+"by-products-joint-costs",
+"منتج ثانوي ومنتجات مشتركة: كيف توزع التكلفة وتقيّم المخزون؟"
+],
+[
+"normal-capacity-overhead",
+"الطاقة العادية للمصنع: لماذا لا تحمل المخزون تكلفة التعطل؟"
+],
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"inventory-count-variances": {
+"a": [
+[
+"periodic-vs-perpetual-inventory",
+"الجرد الدوري والجرد المستمر: الفرق بينهما وأيهما يناسب نشاطك"
+],
+[
+"year-end-adjusting-entries",
+"التسويات الجردية في نهاية السنة المالية: الأنواع والقيود خطوة بخطوة"
+],
+[
+"inventory-theft-controls",
+"سرقة المخزون وفروق الجرد: ضوابط عملية للمحل الصغير"
+]
+],
+"t": [
+[
+"tax-codes.html",
+"دليل المعاملة الضريبية للسلع والخدمات"
+],
+[
+"tax-calendar.html",
+"التقويم الضريبي والمحاسبي"
+]
+]
+},
+"inventory-nrv-writedown": {
+"a": [
+[
+"by-products-joint-costs",
+"منتج ثانوي ومنتجات مشتركة: كيف توزع التكلفة وتقيّم المخزون؟"
+],
+[
+"storage-rental-decision",
+"استئجار مخزن خارجي: متى يستحق؟"
+],
+[
+"normal-capacity-overhead",
+"الطاقة العادية للمصنع: لماذا لا تحمل المخزون تكلفة التعطل؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"inventory-theft-controls": {
+"a": [
+[
+"inventory-count-variances",
+"فروق الجرد: أنواعها وأسبابها وكيف تعالجها محاسبيًا وضريبيًا"
+],
+[
+"periodic-vs-perpetual-inventory",
+"الجرد الدوري والجرد المستمر: الفرق بينهما وأيهما يناسب نشاطك"
+]
+],
+"t": [
+[
+"invoice-maker.html",
+"منشئ الفواتير وعروض الأسعار"
+]
+]
+},
+"inventory-valuation-fifo-weighted-average": {
+"a": [
+[
+"change-in-accounting-policy",
+"تغيير طريقة حساب المخزون أو أي سياسة محاسبية: متى يجوز وكيف تعدل أرقام المقارنة؟"
+],
+[
+"product-pricing-full-cost",
+"كيف تسعّر منتجك خطوة بخطوة: التكلفة الكاملة أولًا"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"investment-property-classification": {
+"a": [
+[
+"useful-life-estimate-change",
+"تغيير العمر الإنتاجي: تعديل تقدير أم خطأ سنوات سابقة؟"
+],
+[
+"component-depreciation",
+"إهلاك مكونات الأصل: آلة واحدة لا تعني عمرًا واحدًا"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"invoice-vs-vouchers": {
+"a": [
+[
+"foreign-currency-purchases",
+"المشتريات بالعملة الأجنبية: أين تسجل فروق سعر الصرف؟"
+],
+[
+"trade-vs-cash-discounts",
+"الفرق بين الخصم التجاري والخصم النقدي وقيودهما بالأمثلة"
+],
+[
+"revenue-vs-capital-expenditure",
+"المصروفات الإيرادية والرأسمالية: الفرق بينهما وأثرهما على القوائم المالية"
+]
+],
+"t": [
+[
+"invoice-maker.html",
+"منشئ الفواتير وعروض الأسعار"
+]
+]
+},
+"journal-entries-guide": {
+"a": [
+[
+"e-invoice-cost-proof",
+"الفاتورة الإلكترونية شرط لإثبات تكلفتك: ماذا تفعل بمشتريات بلا فاتورة؟"
+],
+[
+"bank-reconciliation-guide",
+"تسوية البنك خطوة بخطوة: مذكرة التسوية بمثال رقمي كامل"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+],
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"late-tax-penalties": {
+"a": [
+[
+"monthly-tax-obligations",
+"سجّلت في الضريبة، وبعدين؟ التزاماتك الشهرية ببساطة"
+],
+[
+"vat-registration-threshold",
+"حد التسجيل في ضريبة القيمة المضافة: متى يلزمك التسجيل ومتى يكون اختياريًا؟"
+]
+],
+"t": [
+[
+"tax-codes.html",
+"دليل المعاملة الضريبية للسلع والخدمات"
+],
+[
+"tax-calendar.html",
+"التقويم الضريبي والمحاسبي"
+]
+]
+},
+"monthly-closing": {
+"a": [
+[
+"read-trial-balance",
+"كيف تقرأ ميزان المراجعة وتكتشف الأخطاء بنفسك"
+],
+[
+"common-bookkeeping-mistakes",
+"7 أخطاء شائعة في حسابات المحلات الصغيرة وكيف تصلح كلًا منها"
+],
+[
+"accounts-receivable-payable",
+"الذمم المدينة والدائنة: الفرق بين حسابات العملاء والموردين وطريقة إدارتها"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"monthly-tax-obligations": {
+"a": [
+[
+"tax-deductible-expenses",
+"مصروف يُخصم ومصروف لا يُخصم: كيف تعرف الفرق قبل موسم الضريبة"
+],
+[
+"late-tax-penalties",
+"غرامات التأخير في الضرائب: ما الذي تدفعه فعلًا عند تأخير الإقرار أو السداد؟"
+]
+],
+"t": [
+[
+"tax-codes.html",
+"دليل المعاملة الضريبية للسلع والخدمات"
+],
+[
+"tax-calendar.html",
+"التقويم الضريبي والمحاسبي"
+]
+]
+},
+"nonrefundable-upfront-fees-revenue": {
+"a": [
+[
+"contract-liability-advance-payments",
+"دفعة مقدمة من عميل: متى تتحول إلى إيراد؟"
+],
+[
+"consideration-payable-to-customer",
+"رسوم العرض على الرفوف والمبالغ المدفوعة للعملاء: مصروف أم تخفيض للإيراد؟"
+],
+[
+"gift-cards-breakage-revenue",
+"بطاقات الهدية والقسائم المسبقة: متى تثبت الإيراد وماذا تفعل بالبطاقات التي لا تُستخدم؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"normal-capacity-overhead": {
+"a": [
+[
+"inventory-costs-excluded-expensed",
+"تكلفة المخزون: ما الذي يستبعد منها ويثبت مصروفًا؟"
+],
+[
+"inventory-nrv-writedown",
+"تخفيض المخزون إلى صافي القيمة البيعية: متى تكون البضاعة في دفاترك بأكثر من قيمتها؟"
+],
+[
+"by-products-joint-costs",
+"منتج ثانوي ومنتجات مشتركة: كيف توزع التكلفة وتقيّم المخزون؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"onerous-contract-provision": {
+"a": [
+[
+"contingent-liabilities-vs-provisions",
+"مطالبة قضائية أم مخصص؟ متى تسجل الالتزام ومتى تكتفي بالإفصاح"
+],
+[
+"year-end-adjusting-entries",
+"التسويات الجردية في نهاية السنة المالية: الأنواع والقيود خطوة بخطوة"
+],
+[
+"bundle-revenue-allocation",
+"بيع جهاز مع خدمة: كيف توزع سعر العقد على الالتزامات؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"online-channel-decision": {
+"a": [
+[
+"e-payment-fees-decision",
+"الدفع الإلكتروني في محلك: متى تستحق رسومه؟"
+],
+[
+"service-pricing-decision",
+"تسعير الخدمات: بالساعة أم بالمشروع؟ كيف تحسم الوحدة قبل الرقم"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"operating-cash-flow": {
+"a": [
+[
+"profit-vs-cash-flow",
+"الفرق بين الربح والتدفق النقدي: كيف تربح الشركة على الورق وتعجز عن الدفع؟"
+],
+[
+"debt-rescheduling-decision",
+"جدولة دين العميل المتعثر: متى تقبل التقسيط وكيف تحمي نفسك"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"owner-drawings-discipline": {
+"a": [
+[
+"capital-and-drawings",
+"رأس المال والمسحوبات الشخصية: كيف تسجل أموالك في المشروع"
+],
+[
+"common-bookkeeping-mistakes",
+"7 أخطاء شائعة في حسابات المحلات الصغيرة وكيف تصلح كلًا منها"
+],
+[
+"salary-vs-commission",
+"مرتب ثابت أم عمولة؟ نظام أجر العامل في المحل بالأرقام"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"paper-to-software-decision": {
+"a": [
+[
+"simplified-tax-regime-decision",
+"النظام الضريبي المبسط: هل تنضم أم تبقى في النظام العادي؟"
+],
+[
+"bad-debt-allowance-provision-matrix",
+"مخصص الديون المشكوك فيها: كيف تبني مصفوفة مخصصات بسيطة؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"partners-profit-sharing": {
+"a": [
+[
+"online-channel-decision",
+"تبيع أونلاين بجانب المحل؟ قرار القناة الإضافية بالأرقام"
+],
+[
+"delivery-service-cost-decision",
+"خدمة التوصيل: كيف تحسب تكلفتها ومتى تستحق؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"periodic-vs-perpetual-inventory": {
+"a": [
+[
+"inventory-count-variances",
+"فروق الجرد: أنواعها وأسبابها وكيف تعالجها محاسبيًا وضريبيًا"
+],
+[
+"cycle-counting-plan",
+"الجرد الدوري الذكي: خطة عد سنوية لا توقف البيع"
+],
+[
+"revenue-vs-capital-expenditure",
+"المصروفات الإيرادية والرأسمالية: الفرق بينهما وأثرهما على القوائم المالية"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"ppe-cost-elements": {
+"a": [
+[
+"ppe-disposal-gain-loss",
+"بيع آلة أو سيارة قديمة: كيف تحسب الربح أو الخسارة وأين تسجلها؟"
+],
+[
+"ppe-revaluation-model",
+"إعادة تقييم الأصول الثابتة: متى تثبت الزيادة في الأرباح ومتى في حقوق الملكية؟"
+],
+[
+"inventory-costs-excluded-expensed",
+"تكلفة المخزون: ما الذي يستبعد منها ويثبت مصروفًا؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"ppe-disposal-gain-loss": {
+"a": [
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+],
+[
+"ppe-revaluation-model",
+"إعادة تقييم الأصول الثابتة: متى تثبت الزيادة في الأرباح ومتى في حقوق الملكية؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"ppe-revaluation-model": {
+"a": [
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+],
+[
+"ppe-disposal-gain-loss",
+"بيع آلة أو سيارة قديمة: كيف تحسب الربح أو الخسارة وأين تسجلها؟"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"price-increase-decision": {
+"a": [
+[
+"service-pricing-decision",
+"تسعير الخدمات: بالساعة أم بالمشروع؟ كيف تحسم الوحدة قبل الرقم"
+],
+[
+"shop-insurance-decision",
+"التأمين على المحل: هل يستحق وكيف تحسب قسطه؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"principal-vs-agent-revenue": {
+"a": [
+[
+"sales-right-of-return-refund-liability",
+"البيع مع حق الإرجاع: كيف تسجل الإيراد والتزام الاسترداد؟"
+],
+[
+"contract-liability-advance-payments",
+"دفعة مقدمة من عميل: متى تتحول إلى إيراد؟"
+],
+[
+"volume-rebate-variable-consideration",
+"خصم رجعي على الكمية: كيف تسجل الإيراد قبل أن يبلغ العميل الحد؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"product-break-even": {
+"a": [
+[
+"break-even-point",
+"نقطة التعادل: كم تحتاج أن تبيع لتغطي مصاريفك؟"
+],
+[
+"product-margin-analysis",
+"أي أصنافك تربح فعلًا؟ ترتيب الرف بهامش الربح الحقيقي"
+],
+[
+"fixed-vs-variable-costs",
+"التكاليف الثابتة والمتغيرة: الفرق بينهما وأثره على التسعير والقرارات"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"product-margin-analysis": {
+"a": [
+[
+"product-break-even",
+"نقطة التعادل لكل منتج: أي الأصناف تستحق مكانها على الرف؟"
+],
+[
+"supplier-deal-evaluation",
+"عرض شراء مغرٍ من المورد: كيف تقيّمه قبل أن تدفع؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"product-pricing-full-cost": {
+"a": [
+[
+"fixed-vs-variable-costs",
+"التكاليف الثابتة والمتغيرة: الفرق بينهما وأثره على التسعير والقرارات"
+],
+[
+"fixed-assets-lifecycle",
+"الأصول الثابتة: الدورة كاملة من الشراء إلى الإهلاك إلى البيع"
+],
+[
+"inventory-valuation-fifo-weighted-average",
+"طرق تقييم المخزون: الوارد أولًا صادر أولًا مقابل متوسط التكلفة"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"profit-margin-vs-markup": {
+"a": [
+[
+"fixed-vs-variable-costs",
+"التكاليف الثابتة والمتغيرة: الفرق بينهما وأثره على التسعير والقرارات"
+],
+[
+"revenue-vs-capital-expenditure",
+"المصروفات الإيرادية والرأسمالية: الفرق بينهما وأثرهما على القوائم المالية"
+],
+[
+"product-pricing-full-cost",
+"كيف تسعّر منتجك خطوة بخطوة: التكلفة الكاملة أولًا"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"profit-vs-cash-flow": {
+"a": [
+[
+"income-statement-guide",
+"قائمة الدخل خطوة بخطوة: كيف تقرأها وتعدّها بنفسك؟"
+],
+[
+"operating-cash-flow",
+"التدفق النقدي التشغيلي: من أين يدخل الكاش وأين يتسرب"
+],
+[
+"read-income-statement",
+"كيف تقرأ قائمة الدخل: ماذا يقول لك كل سطر"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"quantity-discounts-and-offers": {
+"a": [
+[
+"small-shop-budget",
+"الموازنة التقديرية للمحل الصغير: كيف تبنيها وتقارن الفعلي بها"
+],
+[
+"profit-margin-vs-markup",
+"هامش الربح مقابل نسبة الزيادة: الفرق الذي يأكل أرباحك"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"read-income-statement": {
+"a": [
+[
+"income-statement-guide",
+"قائمة الدخل خطوة بخطوة: كيف تقرأها وتعدّها بنفسك؟"
+],
+[
+"profit-vs-cash-flow",
+"الفرق بين الربح والتدفق النقدي: كيف تربح الشركة على الورق وتعجز عن الدفع؟"
+],
+[
+"read-trial-balance",
+"كيف تقرأ ميزان المراجعة وتكتشف الأخطاء بنفسك"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"read-trial-balance": {
+"a": [
+[
+"monthly-closing",
+"قفل الشهر المحاسبي: خطوات عملية لتقفيل حساباتك كل شهر"
+],
+[
+"read-income-statement",
+"كيف تقرأ قائمة الدخل: ماذا يقول لك كل سطر"
+],
+[
+"small-shop-budget",
+"الموازنة التقديرية للمحل الصغير: كيف تبنيها وتقارن الفعلي بها"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"related-party-disclosure": {
+"a": [
+[
+"bundle-revenue-allocation",
+"بيع جهاز مع خدمة: كيف توزع سعر العقد على الالتزامات؟"
+],
+[
+"research-development-costs",
+"البحث والتطوير: متى تصرف التكلفة ومتى تثبت أصلًا؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"rent-to-sales-ratio": {
+"a": [
+[
+"short-term-low-value-leases",
+"إيجار قصير الأجل وأصل منخفض القيمة: متى لا يثبت المستأجر أصل حق استخدام؟"
+],
+[
+"supplier-terms-negotiation",
+"التفاوض مع الموردين على آجال السداد: أرخص تمويل لا يُطلب من بنك"
+],
+[
+"e-payment-fees-decision",
+"الدفع الإلكتروني في محلك: متى تستحق رسومه؟"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"reorder-point-formula": {
+"a": [
+[
+"ppe-revaluation-model",
+"إعادة تقييم الأصول الثابتة: متى تثبت الزيادة في الأرباح ومتى في حقوق الملكية؟"
+],
+[
+"safety-stock-decision",
+"كم مخزون أمان تحتاج فعلًا؟ قرار الوسادة بالأرقام"
+],
+[
+"slow-moving-inventory",
+"المخزون الراكد: كيف تكتشفه مبكرًا وكيف تتخلص منه"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"research-development-costs": {
+"a": [
+[
+"borrowing-costs-capitalisation",
+"رسملة تكاليف الاقتراض: متى تدخل الفوائد في تكلفة الأصل؟"
+],
+[
+"internal-brand-advertising-training-expense",
+"الإعلان والتدريب وقائمة العملاء: لماذا لا تصبح أصولًا غير ملموسة؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"returns-and-damaged-goods": {
+"a": [
+[
+"free-samples-recording",
+"العينات والهدايا المجانية للعملاء: كيف تسجلها وتتحكم فيها؟"
+],
+[
+"online-channel-decision",
+"تبيع أونلاين بجانب المحل؟ قرار القناة الإضافية بالأرقام"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"revenue-vs-capital-expenditure": {
+"a": [
+[
+"accruals-and-prepayments",
+"الإيرادات والمصروفات المستحقة والمقدمة: الفرق والمعالجة بأمثلة عملية"
+],
+[
+"trade-vs-cash-discounts",
+"الفرق بين الخصم التجاري والخصم النقدي وقيودهما بالأمثلة"
+],
+[
+"profit-margin-vs-markup",
+"هامش الربح مقابل نسبة الزيادة: الفرق الذي يأكل أرباحك"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"safety-environmental-equipment-ppe": {
+"a": [
+[
+"spare-parts-inventory-or-ppe",
+"قطع الغيار والمحرك الاحتياطي: مخزون أم مصروف أم أصل ثابت؟"
+],
+[
+"internal-brand-advertising-training-expense",
+"الإعلان والتدريب وقائمة العملاء: لماذا لا تصبح أصولًا غير ملموسة؟"
+],
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"safety-stock-decision": {
+"a": [
+[
+"reorder-point-formula",
+"حد إعادة الطلب: متى تشتري قبل أن ينفد المخزون"
+],
+[
+"abc-inventory-analysis",
+"تصنيف ABC لمخزونك: أين تركز وقت الجرد والمراقبة"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"salary-vs-commission": {
+"a": [
+[
+"sales-commission-rules",
+"قواعد العمولة التي لا تفسد العامل ولا المحل: 4 أخطاء شائعة"
+],
+[
+"owner-drawings-discipline",
+"المسحوبات الشخصية للمالك: افصل جيبك عن خزينة المحل"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"sales-commission-rules": {
+"a": [
+[
+"salary-vs-commission",
+"مرتب ثابت أم عمولة؟ نظام أجر العامل في المحل بالأرقام"
+],
+[
+"principal-vs-agent-revenue",
+"بيع بالعمولة أم بيع لحسابك: متى تسجل الإيراد بالإجمالي ومتى بالعمولة فقط؟"
+],
+[
+"common-bookkeeping-mistakes",
+"7 أخطاء شائعة في حسابات المحلات الصغيرة وكيف تصلح كلًا منها"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"sales-right-of-return-refund-liability": {
+"a": [
+[
+"volume-rebate-variable-consideration",
+"خصم رجعي على الكمية: كيف تسجل الإيراد قبل أن يبلغ العميل الحد؟"
+],
+[
+"gift-cards-breakage-revenue",
+"بطاقات الهدية والقسائم المسبقة: متى تثبت الإيراد وماذا تفعل بالبطاقات التي لا تُستخدم؟"
+],
+[
+"consideration-payable-to-customer",
+"رسوم العرض على الرفوف والمبالغ المدفوعة للعملاء: مصروف أم تخفيض للإيراد؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"saudi-zakat-guide": {
+"a": [],
+"t": [
+[
+"tax-codes.html",
+"دليل المعاملة الضريبية للسلع والخدمات"
+],
+[
+"tax-calendar.html",
+"التقويم الضريبي والمحاسبي"
+]
+]
+},
+"seasonal-stock-buying": {
+"a": [
+[
+"useful-life-estimate-change",
+"تغيير العمر الإنتاجي: تعديل تقدير أم خطأ سنوات سابقة؟"
+],
+[
+"supplier-deal-evaluation",
+"عرض شراء مغرٍ من المورد: كيف تقيّمه قبل أن تدفع؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"second-branch-readiness": {
+"a": [
+[
+"shop-emergency-fund",
+"احتياطي الطوارئ للمحل: كم تحتاج وأين تضعه وكيف تبنيه"
+],
+[
+"expansion-financing",
+"تمويل التوسع: من أرباحك أم بقرض؟ المقارنة بالأرقام لا بالحماس"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+]
+]
+},
+"service-pricing-decision": {
+"a": [
+[
+"abc-inventory-analysis",
+"تصنيف ABC لمخزونك: أين تركز وقت الجرد والمراقبة"
+],
+[
+"price-increase-decision",
+"متى ترفع أسعارك؟ قرار الزيادة بالحساب لا بالشجاعة"
+],
+[
+"online-channel-decision",
+"تبيع أونلاين بجانب المحل؟ قرار القناة الإضافية بالأرقام"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"shop-emergency-fund": {
+"a": [
+[
+"common-bookkeeping-mistakes",
+"7 أخطاء شائعة في حسابات المحلات الصغيرة وكيف تصلح كلًا منها"
+],
+[
+"second-branch-readiness",
+"متى يكون محلك جاهزًا لفرع ثانٍ؟ أربع إشارات رقمية قبل التوقيع"
+],
+[
+"spare-parts-inventory-or-ppe",
+"قطع الغيار والمحرك الاحتياطي: مخزون أم مصروف أم أصل ثابت؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"shop-insurance-decision": {
+"a": [
+[
+"installment-sales-decision",
+"البيع بالتقسيط: متى يستحق وكيف تحسب القسط وتسجله؟"
+],
+[
+"e-payment-fees-decision",
+"الدفع الإلكتروني في محلك: متى تستحق رسومه؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"shop-loss-diagnosis": {
+"a": [
+[
+"product-margin-analysis",
+"أي أصنافك تربح فعلًا؟ ترتيب الرف بهامش الربح الحقيقي"
+],
+[
+"cash-flow-forecast-13-weeks",
+"توقع نقدية 13 أسبوعًا: الجدول الذي يرى الأزمة قبل شهرين"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"short-term-debt-management": {
+"a": [
+[
+"supplier-terms-negotiation",
+"التفاوض مع الموردين على آجال السداد: أرخص تمويل لا يُطلب من بنك"
+],
+[
+"gift-cards-breakage-revenue",
+"بطاقات الهدية والقسائم المسبقة: متى تثبت الإيراد وماذا تفعل بالبطاقات التي لا تُستخدم؟"
+]
+],
+"t": [
+[
+"financial-analyzer.html",
+"محلل القوائم المالية"
+],
+[
+"invoice-maker.html",
+"منشئ الفواتير وعروض الأسعار"
+]
+]
+},
+"short-term-low-value-leases": {
+"a": [
+[
+"rent-to-sales-ratio",
+"نسبة الإيجار من المبيعات: كم إيجار يتحمله محلك؟"
+],
+[
+"held-for-sale-assets",
+"أصل معروض للبيع: متى يتوقف إهلاكه ويقاس بأقل قيمة؟"
+],
+[
+"supplier-terms-negotiation",
+"التفاوض مع الموردين على آجال السداد: أرخص تمويل لا يُطلب من بنك"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"simplified-tax-regime-decision": {
+"a": [
+[
+"e-invoice-cost-proof",
+"الفاتورة الإلكترونية شرط لإثبات تكلفتك: ماذا تفعل بمشتريات بلا فاتورة؟"
+],
+[
+"depreciation-explained",
+"الإهلاك في المحاسبة: الدليل العملي بطرق الحساب وأمثلة رقمية"
+]
+],
+"t": [
+[
+"tax-codes.html",
+"دليل المعاملة الضريبية للسلع والخدمات"
+],
+[
+"tax-calendar.html",
+"التقويم الضريبي والمحاسبي"
+]
+]
+},
+"slow-moving-inventory": {
+"a": [
+[
+"reorder-point-formula",
+"حد إعادة الطلب: متى تشتري قبل أن ينفد المخزون"
+],
+[
+"inventory-theft-controls",
+"سرقة المخزون وفروق الجرد: ضوابط عملية للمحل الصغير"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"small-shop-budget": {
+"a": [
+[
+"read-trial-balance",
+"كيف تقرأ ميزان المراجعة وتكتشف الأخطاء بنفسك"
+],
+[
+"read-income-statement",
+"كيف تقرأ قائمة الدخل: ماذا يقول لك كل سطر"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"software-license-intangible-asset": {
+"a": [
+[
+"depreciation-method-not-revenue-based",
+"هل يحسب الإهلاك على المبيعات؟ ولماذا لا تناسب طريقة الإيراد الأصول الثابتة؟"
+],
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+],
+[
+"inventory-costs-excluded-expensed",
+"تكلفة المخزون: ما الذي يستبعد منها ويثبت مصروفًا؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"spare-parts-inventory-or-ppe": {
+"a": [
+[
+"ppe-cost-elements",
+"تكلفة الآلة عند الشراء: ما الذي يدخل فيها وما الذي يخرج؟"
+],
+[
+"safety-environmental-equipment-ppe",
+"معدات السلامة وحماية البيئة: لماذا تثبت أصلًا ثابتًا وإن لم تزد الإنتاج؟"
+],
+[
+"inventory-costs-excluded-expensed",
+"تكلفة المخزون: ما الذي يستبعد منها ويثبت مصروفًا؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"storage-rental-decision": {
+"a": [
+[
+"inventory-nrv-writedown",
+"تخفيض المخزون إلى صافي القيمة البيعية: متى تكون البضاعة في دفاترك بأكثر من قيمتها؟"
+],
+[
+"normal-capacity-overhead",
+"الطاقة العادية للمصنع: لماذا لا تحمل المخزون تكلفة التعطل؟"
+],
+[
+"e-invoice-cost-proof",
+"الفاتورة الإلكترونية شرط لإثبات تكلفتك: ماذا تفعل بمشتريات بلا فاتورة؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"supplier-deal-evaluation": {
+"a": [
+[
+"early-payment-discount-decision",
+"خصم السداد المبكر: متى يستحق أن تعرض الدفع أقل لتقبض أسرع؟"
+],
+[
+"product-margin-analysis",
+"أي أصنافك تربح فعلًا؟ ترتيب الرف بهامش الربح الحقيقي"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"supplier-terms-negotiation": {
+"a": [
+[
+"short-term-debt-management",
+"إدارة الديون قصيرة الأجل: فواتير الموردين والبطاقات وترتيب السداد"
+],
+[
+"rent-to-sales-ratio",
+"نسبة الإيجار من المبيعات: كم إيجار يتحمله محلك؟"
+],
+[
+"short-term-low-value-leases",
+"إيجار قصير الأجل وأصل منخفض القيمة: متى لا يثبت المستأجر أصل حق استخدام؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"tax-deductible-expenses": {
+"a": [
+[
+"monthly-tax-obligations",
+"سجّلت في الضريبة، وبعدين؟ التزاماتك الشهرية ببساطة"
+],
+[
+"compliant-tax-invoice",
+"الفاتورة الضريبية المضبوطة: ماذا يجب أن تحتوي حتى تُحسب فاتورة؟"
+]
+],
+"t": [
+[
+"tax-codes.html",
+"دليل المعاملة الضريبية للسلع والخدمات"
+],
+[
+"tax-calendar.html",
+"التقويم الضريبي والمحاسبي"
+]
+]
+},
+"trade-vs-cash-discounts": {
+"a": [
+[
+"customer-loyalty-discount-decision",
+"خصومات العملاء الدائمين: متى تستحق؟"
+],
+[
+"volume-rebate-variable-consideration",
+"خصم رجعي على الكمية: كيف تسجل الإيراد قبل أن يبلغ العميل الحد؟"
+],
+[
+"principal-vs-agent-revenue",
+"بيع بالعمولة أم بيع لحسابك: متى تسجل الإيراد بالإجمالي ومتى بالعمولة فقط؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+]
+]
+},
+"two-branches-accounting": {
+"a": [
+[
+"expansion-financing",
+"تمويل التوسع: من أرباحك أم بقرض؟ المقارنة بالأرقام لا بالحماس"
+],
+[
+"second-branch-readiness",
+"متى يكون محلك جاهزًا لفرع ثانٍ؟ أربع إشارات رقمية قبل التوقيع"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"useful-life-estimate-change": {
+"a": [
+[
+"change-in-accounting-policy",
+"تغيير طريقة حساب المخزون أو أي سياسة محاسبية: متى يجوز وكيف تعدل أرقام المقارنة؟"
+],
+[
+"component-depreciation",
+"إهلاك مكونات الأصل: آلة واحدة لا تعني عمرًا واحدًا"
+],
+[
+"correcting-prior-period-errors",
+"تصحيح أخطاء السنوات السابقة: لماذا لا تضيفها على مصروفات هذه السنة؟"
+]
+],
+"t": [
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+},
+"vat-registration-threshold": {
+"a": [
+[
+"e-invoice-registration",
+"خطوات التسجيل في منظومة الفاتورة الإلكترونية: دليل عملي من البداية إلى إصدار أول فاتورة"
+],
+[
+"late-tax-penalties",
+"غرامات التأخير في الضرائب: ما الذي تدفعه فعلًا عند تأخير الإقرار أو السداد؟"
+]
+],
+"t": [
+[
+"tax-codes.html",
+"دليل المعاملة الضريبية للسلع والخدمات"
+],
+[
+"tax-calendar.html",
+"التقويم الضريبي والمحاسبي"
+]
+]
+},
+"volume-rebate-variable-consideration": {
+"a": [
+[
+"sales-right-of-return-refund-liability",
+"البيع مع حق الإرجاع: كيف تسجل الإيراد والتزام الاسترداد؟"
+],
+[
+"consideration-payable-to-customer",
+"رسوم العرض على الرفوف والمبالغ المدفوعة للعملاء: مصروف أم تخفيض للإيراد؟"
+],
+[
+"gift-cards-breakage-revenue",
+"بطاقات الهدية والقسائم المسبقة: متى تثبت الإيراد وماذا تفعل بالبطاقات التي لا تُستخدم؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"warranty-cost-decision": {
+"a": [
+[
+"installment-sales-decision",
+"البيع بالتقسيط: متى يستحق وكيف تحسب القسط وتسجله؟"
+],
+[
+"software-license-intangible-asset",
+"شراء برنامج أو ترخيص: كيف تحسب تكلفته وتبدأ إطفاءه؟"
+]
+],
+"t": [
+[
+"downloads.html",
+"تحميلات محاسبية: شيتات إكسل وبرامج"
+]
+]
+},
+"year-end-adjusting-entries": {
+"a": [
+[
+"inventory-count-variances",
+"فروق الجرد: أنواعها وأسبابها وكيف تعالجها محاسبيًا وضريبيًا"
+],
+[
+"contingent-liabilities-vs-provisions",
+"مطالبة قضائية أم مخصص؟ متى تسجل الالتزام ومتى تكتفي بالإفصاح"
+],
+[
+"onerous-contract-provision",
+"العقد المثقل بالأعباء: متى تحتاج إلى مخصص خسارة؟"
+]
+],
+"t": [
+[
+"closing-checklist.html",
+"قائمة الإقفال الشهري للمحاسب"
+],
+[
+"calculators.html",
+"الحاسبات المحاسبية السريعة"
+]
+]
+}
+}

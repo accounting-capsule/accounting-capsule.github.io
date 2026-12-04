@@ -1,0 +1,15 @@
+{%- assign rk = page.name | remove: ".html" -%}
+{%- assign rel = site.data.related[rk] -%}
+{%- if rel -%}
+<aside class="article-related" style="margin-top:2rem; padding:1.25rem 1.5rem; border:1px solid var(--gray-200); border-radius:12px; background:var(--gray-50, #f8fafc);">
+<h2 style="font-size:1.15rem; margin:0 0 0.75rem;">اقرأ أيضًا</h2>
+<ul style="margin:0; padding-right:1.25rem; line-height:2;">
+{%- for a in rel.a %}
+<li><a href="{{ a[0] }}.html" style="color:var(--primary-600);">{{ a[1] | escape }}</a></li>
+{%- endfor %}
+{%- for t in rel.t %}
+<li>أداة مرتبطة: <a href="../{{ t[0] }}" style="color:var(--primary-600);">{{ t[1] | escape }}</a></li>
+{%- endfor %}
+</ul>
+</aside>
+{%- endif -%}

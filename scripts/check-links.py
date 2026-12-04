@@ -22,6 +22,16 @@ for p in pages:
         checked += 1
         if not exists(t):
             bad.append((os.path.relpath(p, ROOT), u))
+import json
+rel = os.path.join(ROOT, '_data', 'related.json')
+if os.path.exists(rel):
+    for k, v in json.load(open(rel, encoding='utf-8')).items():
+        for a in v.get('a', []):
+            checked += 1
+            if not exists(ROOT + '/articles/' + a[0] + '.html'): bad.append(('_data/related.json', a[0]))
+        for t in v.get('t', []):
+            checked += 1
+            if not exists(ROOT + '/' + t[0]): bad.append(('_data/related.json', t[0]))
 sm = open(ROOT + "/sitemap.xml", encoding="utf-8").read()
 for loc in re.findall(r"<loc>([^<]+)</loc>", sm):
     if loc.startswith(SITE):
