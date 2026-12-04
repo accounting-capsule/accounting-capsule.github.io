@@ -1,0 +1,2 @@
+{%- assign lr_date = page.mod_date | default: page.pub_date -%}
+<div class="article-reviewed" style="margin-top:0.5rem; color:#e2e8f0; font-size:0.85rem;"><i class="far fa-calendar-check" style="color:#fbbf24;"></i> آخر مراجعة: <bdi dir="ltr">{{ lr_date | date: "%Y-%m-%d" }}</bdi>{% if content contains "المصدر ونطاق المراجعة" %} · المرجع: المعايير والفقرات المذكورة في قسم «المصدر ونطاق المراجعة» أسفل المقال{% endif %}</div>
