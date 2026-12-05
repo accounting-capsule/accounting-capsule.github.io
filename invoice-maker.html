@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html dir="rtl" lang="ar">
 <head>
-<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co"/>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; script-src 'self' https://gc.zgo.at 'sha256-65exwZ2URtv5OJv6wOf5u6YpYfG14JgxEJwRNI9tuA8=' 'sha256-ND5QcZ0BGToXNjrJbXEpffYaLbUhKFIVQX1k3R+Xn2I=' 'unsafe-hashes' 'sha256-0lCAS3NOnxrVGUVqEtd8rXgfzSJoPghHpns6C+AlS2M=' 'sha256-JrP/BfPBMJIRxeKjw8XmW9M9RI2ROIv9JgBeTPa8how=' 'sha256-L9MH3+BFs+oKbAL80U6CY/iDg/flfOeAI54AUjY2XUs=' 'sha256-MguIPR6qNR8D3B+eAlK+bIRTZe8t3wkOY4B/56Me9FU=' 'sha256-xqnb9FR289sSK2osepMkLqnKiPmG5Tn0CoaKUrJ8vB8='"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>منشئ الفواتير وعروض الأسعار: فاتورة احترافية جاهزة للطباعة | كبسولة المحاسب</title>
@@ -395,11 +395,16 @@ function drawItems(){
  const tb=document.getElementById('itemsBody');tb.innerHTML='';
  items.forEach((it,i)=>{
   const tr=document.createElement('tr');
-  tr.innerHTML='<td><input placeholder="وصف البند" value="'+escA(it.d)+'" oninput="items['+i+'].d=this.value;renderInv()"></td>'+
-   '<td style="width:12%"><input type="number" min="0" step="any" value="'+it.q+'" oninput="items['+i+'].q=parseFloat(this.value)||0;renderInv()"></td>'+
-   '<td style="width:16%"><input type="number" min="0" step="0.01" value="'+it.p+'" oninput="items['+i+'].p=parseFloat(this.value)||0;renderInv()"></td>'+
+  tr.innerHTML='<td><input placeholder="وصف البند" value="'+escA(it.d)+'"></td>'+
+   '<td style="width:12%"><input type="number" min="0" step="any" value="'+it.q+'"></td>'+
+   '<td style="width:16%"><input type="number" min="0" step="0.01" value="'+it.p+'"></td>'+
    '<td style="width:14%;font-weight:700;" id="rowTot'+i+'">0</td>'+
-   '<td style="width:5%"><button class="btn btn-outline btn-sm" onclick="delItem('+i+')" title="حذف"><i class="fas fa-trash"></i></button></td>';
+   '<td style="width:5%"><button class="btn btn-outline btn-sm" title="حذف"><i class="fas fa-trash"></i></button></td>';
+  const ins=tr.querySelectorAll('input');
+  ins[0].addEventListener('input',function(){items[i].d=this.value;renderInv();});
+  ins[1].addEventListener('input',function(){items[i].q=parseFloat(this.value)||0;renderInv();});
+  ins[2].addEventListener('input',function(){items[i].p=parseFloat(this.value)||0;renderInv();});
+  tr.querySelector('button').addEventListener('click',function(){delItem(i);});
   tb.appendChild(tr);});
 }
 function escA(s){return (s||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');}
