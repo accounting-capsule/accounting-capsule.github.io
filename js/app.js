@@ -808,22 +808,25 @@ document.addEventListener('DOMContentLoaded', function() {
         if (contactForm) {
             contactForm.addEventListener('submit', function(e) {
                 e.preventDefault();
-                var nameF = contactForm.querySelector('input[type="text"]');
+                var nameF = contactForm.querySelector('input[type="text"]:not([name="_honey"])');
+                var honeyF = contactForm.querySelector('input[name="_honey"]');
                 var emailF = contactForm.querySelector('input[type="email"]');
                 var subjectF = contactForm.querySelector('select');
                 var msgF = contactForm.querySelector('textarea');
                 if (!nameF.value.trim() || !emailF.value.trim() || !subjectF.value || !msgF.value.trim()) return;
                 if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailF.value)) return;
+                if (honeyF && honeyF.value) { contactForm.reset(); return; }
 
                 var submitBtn = contactForm.querySelector('button[type="submit"]');
                 var original = submitBtn.innerHTML;
                 submitBtn.disabled = true;
                 submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري الإرسال...';
 
-                fetch('https://formsubmit.co/ajax/omarelbadry300@gmail.com', {
+                fetch('https://formsubmit.co/ajax/eeb6b8777d99d13406de417fa3cee082', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                     body: JSON.stringify({
+                        _honey: honeyF ? honeyF.value : '',
                         _subject: 'رسالة من موقع كبسولة المحاسب: ' + subjectF.options[subjectF.selectedIndex].text,
                         الاسم: nameF.value.trim(),
                         البريد: emailF.value.trim(),
