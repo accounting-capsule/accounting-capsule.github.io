@@ -1029,7 +1029,7 @@ if (location.hostname === 'accounting-capsule.github.io') {
     else addSocialLinks();
 })();
 
-/* ===== PWA: service worker registration + install button ===== */
+/* ===== PWA: service worker registration + install button + homepage banner ===== */
 (function () {
     'use strict';
     var isStandalone = function () {
@@ -1042,10 +1042,49 @@ if (location.hostname === 'accounting-capsule.github.io') {
     }
     if (isStandalone()) return;
 
-    var deferred = null, btn = null;
+    var deferred = null, btn = null, banner = null;
     var ua = navigator.userAgent || '';
     var isIOS = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     var isSafariIOS = isIOS && /safari/i.test(ua) && !/crios|fxios|edgios/i.test(ua);
+    var isMobile = isIOS || /android|mobile/i.test(ua);
+    var DISMISS_KEY = 'ac-install-banner-dismissed';
+
+    function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
+
+    function hint(text) {
+        var old = document.getElementById('ac-ios-hint'); if (old) old.remove();
+        var d = document.createElement('div');
+        d.id = 'ac-ios-hint';
+        d.setAttribute('role', 'dialog');
+        d.style.cssText = 'position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:10000;background:#0a1628;color:#fff;border-radius:1rem;padding:1rem 1.25rem;line-height:1.9;box-shadow:0 8px 30px rgba(0,0,0,.35);max-width:420px;margin:0 auto;font-size:.95rem';
+        d.textContent = text;
+        var x = document.createElement('button');
+        x.type = 'button'; x.textContent = 'تمام';
+        x.style.cssText = 'display:block;margin:.6rem auto 0;background:#fff;color:#0a1628;border:0;border-radius:99px;padding:.4rem 1.4rem;font-weight:700;cursor:pointer;font-family:inherit';
+        x.addEventListener('click', function () { d.remove(); });
+        d.appendChild(x);
+        document.body.appendChild(d);
+    }
+
+    function removeInstallUi() {
+        if (btn) { btn.remove(); btn = null; }
+        if (banner) { banner.remove(); banner = null; }
+    }
+
+    /* single entry point used by the header button and the banner */
+    function startInstall() {
+        if (deferred) {
+            var ev = deferred;
+            ev.prompt();
+            ev.userChoice.then(function (c) { deferred = null; if (c && c.outcome === 'accepted') removeInstallUi(); });
+        } else if (isSafariIOS) {
+            hint('لتثبيت التطبيق على الآيفون: اضغط زر المشاركة في Safari، ثم «إضافة إلى الشاشة الرئيسية».');
+        } else if (isIOS) {
+            hint('على الآيفون افتح الموقع في Safari، ثم اضغط زر المشاركة واختر «إضافة إلى الشاشة الرئيسية».');
+        } else {
+            hint('من قائمة المتصفح (النقاط الثلاث) اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».');
+        }
+    }
 
     function makeButton() {
         if (btn) return btn;
@@ -1059,39 +1098,59 @@ if (location.hostname === 'accounting-capsule.github.io') {
         btn.title = 'ثبّت التطبيق على جهازك';
         btn.style.cssText = 'width:auto;padding:0 .8rem;gap:.4rem;font-size:.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center';
         btn.innerHTML = '<i class="fas fa-download"></i><span>ثبّت التطبيق</span>';
+        btn.addEventListener('click', startInstall);
         host.insertBefore(btn, host.firstChild);
         return btn;
     }
 
-    function iosHint() {
-        if (document.getElementById('ac-ios-hint')) return;
-        var d = document.createElement('div');
-        d.id = 'ac-ios-hint';
-        d.setAttribute('role', 'dialog');
-        d.style.cssText = 'position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:10000;background:#0a1628;color:#fff;border-radius:1rem;padding:1rem 1.25rem;line-height:1.9;box-shadow:0 8px 30px rgba(0,0,0,.35);max-width:420px;margin:0 auto;font-size:.95rem';
-        d.textContent = 'لتثبيت التطبيق على الآيفون: اضغط زر المشاركة في Safari، ثم «إضافة إلى الشاشة الرئيسية».';
-        var x = document.createElement('button');
-        x.type = 'button'; x.textContent = 'تمام';
-        x.style.cssText = 'display:block;margin:.6rem auto 0;background:#fff;color:#0a1628;border:0;border-radius:99px;padding:.4rem 1.4rem;font-weight:700;cursor:pointer;font-family:inherit';
-        x.addEventListener('click', function () { d.remove(); });
-        d.appendChild(x);
-        document.body.appendChild(d);
+    function dismissedRecently() {
+        try { var t = Number(localStorage.getItem(DISMISS_KEY) || 0); return t && (Date.now() - t) < 30 * 86400000; } catch (e) { return false; }
+    }
+
+    function makeBanner() {
+        if (banner || !isMobile || dismissedRecently()) return;
+        var path = location.pathname;
+        if (!(path === '/' || path === '/index.html')) return;
+        var host = document.querySelector('.page-content');
+        if (!host) return;
+        banner = document.createElement('div');
+        banner.id = 'ac-install-banner';
+        banner.className = 'no-print';
+        banner.setAttribute('role', 'region');
+        banner.setAttribute('aria-label', 'تثبيت التطبيق');
+        banner.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;gap:.7rem .9rem;background:linear-gradient(135deg,#0f2a4a,#134e4a);color:#fff;border-radius:1rem;padding:.9rem 1rem;margin-bottom:1.25rem;box-shadow:0 6px 20px rgba(10,22,40,.25);position:relative';
+        var ic = document.createElement('img');
+        ic.src = '/assets/icons/icon-192.png'; ic.alt = ''; ic.width = 48; ic.height = 48;
+        ic.style.cssText = 'width:48px;height:48px;border-radius:12px;flex:0 0 auto';
+        var tx = document.createElement('div');
+        tx.style.cssText = 'flex:1;min-width:0;line-height:1.6';
+        var t1 = document.createElement('div'); t1.style.cssText = 'font-weight:800;font-size:1rem'; t1.textContent = 'ثبّت كبسولة المحاسب على موبايلك';
+        var t2 = document.createElement('div'); t2.style.cssText = 'font-size:.82rem;color:#cbd5e1'; t2.textContent = 'تفتح بضغطة من الشاشة الرئيسية، بدون متجر تطبيقات وبدون أي تكلفة.';
+        tx.appendChild(t1); tx.appendChild(t2);
+        var go = document.createElement('button');
+        go.type = 'button'; go.id = 'ac-install-go';
+        go.style.cssText = 'flex:1 1 100%;background:#f59e0b;color:#0a1628;border:0;border-radius:99px;padding:.65rem 1rem;font-weight:800;font-size:.92rem;cursor:pointer;font-family:inherit';
+        go.textContent = 'اضغط هنا لتثبيت الموقع كتطبيق على موبايلك';
+        go.addEventListener('click', startInstall);
+        var cl = document.createElement('button');
+        cl.type = 'button'; cl.setAttribute('aria-label', 'إغلاق');
+        cl.style.cssText = 'position:absolute;top:.3rem;left:.45rem;background:transparent;border:0;color:#94a3b8;font-size:1.2rem;line-height:1;cursor:pointer;padding:.2rem .4rem';
+        cl.textContent = '\u00d7';
+        cl.addEventListener('click', function () {
+            try { localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch (e) {}
+            if (banner) { banner.remove(); banner = null; }
+        });
+        banner.appendChild(ic); banner.appendChild(tx); banner.appendChild(go); banner.appendChild(cl);
+        host.insertBefore(banner, host.firstChild);
     }
 
     window.addEventListener('beforeinstallprompt', function (e) {
         e.preventDefault();
         deferred = e;
-        var b = makeButton();
-        if (b) b.addEventListener('click', function () {
-            if (!deferred) return;
-            deferred.prompt();
-            deferred.userChoice.then(function () { deferred = null; if (btn) btn.remove(); btn = null; });
-        });
+        ready(function () { makeButton(); makeBanner(); });
     });
-    window.addEventListener('appinstalled', function () { deferred = null; if (btn) btn.remove(); btn = null; });
+    window.addEventListener('appinstalled', function () { deferred = null; removeInstallUi(); });
 
-    if (isSafariIOS) {
-        var run = function () { var b = makeButton(); if (b) b.addEventListener('click', iosHint); };
-        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
-    }
+    if (isMobile) ready(function () { makeBanner(); });
+    if (isSafariIOS) ready(function () { makeButton(); });
 })();
