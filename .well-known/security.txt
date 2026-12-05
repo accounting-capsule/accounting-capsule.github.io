@@ -1,0 +1,5 @@
+Contact: mailto:omarelbadry300@gmail.com
+Expires: 2027-06-05T00:00:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://accounting-capsule.github.io/.well-known/security.txt
+Policy: https://accounting-capsule.github.io/privacy.html
