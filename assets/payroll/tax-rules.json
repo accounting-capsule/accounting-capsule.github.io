@@ -1,0 +1,41 @@
+{
+  "country": "EG",
+  "year": 2026,
+  "label_ar": "أرقام 2026",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "currency": "EGP",
+  "income_tax": {
+    "basis": "annual",
+    "personal_exemption_annual": 20000,
+    "rounding_step_down": 10,
+    "bands_by_income_level": [
+      {"net_income_over": 0,       "net_income_up_to": 600000,  "brackets": [[40000,0],[55000,0.10],[70000,0.15],[200000,0.20],[400000,0.225],[null,0.25]]},
+      {"net_income_over": 600000,  "net_income_up_to": 700000,  "brackets": [[55000,0.10],[70000,0.15],[200000,0.20],[400000,0.225],[null,0.25]]},
+      {"net_income_over": 700000,  "net_income_up_to": 800000,  "brackets": [[70000,0.15],[200000,0.20],[400000,0.225],[null,0.25]]},
+      {"net_income_over": 800000,  "net_income_up_to": 900000,  "brackets": [[200000,0.20],[400000,0.225],[null,0.25]]},
+      {"net_income_over": 900000,  "net_income_up_to": 1200000, "brackets": [[400000,0.225],[null,0.25]]},
+      {"net_income_over": 1200000, "net_income_up_to": null,    "brackets": [[1200000,0.25],[null,0.275]]}
+    ],
+    "sources": [
+      {"title": "القانون 7 لسنة 2024 (الجريدة الرسمية، العدد 7 مكرر أ، 21 فبراير 2024): المادة 8 والمادة 13 بند 1", "url": "https://eta.gov.eg/sites/default/files/2024-03/law_no.7-2024.pdf"},
+      {"title": "مصلحة الضرائب المصرية: كيف يحسب ضريبة المرتبات والإعفاء الشخصي", "url": "https://eta.gov.eg/ar/node/1382"}
+    ],
+    "note": "تُحسب الضريبة سنويًا على صافي الدخل بعد خصم الإعفاء الشخصي وحصة العامل في التأمينات، ثم تُقسم على 12."
+  },
+  "social_insurance": {
+    "insurable_wage_min_monthly": 2700,
+    "insurable_wage_max_monthly": 16700,
+    "employee_rate": 0.11,
+    "employee_rate_parts": [
+      {"name_ar": "الشيخوخة والعجز والوفاة (م 19)", "rate": 0.09},
+      {"name_ar": "نظام المكافأة (م 36)", "rate": 0.01},
+      {"name_ar": "المرض (م 70)", "rate": 0.01}
+    ],
+    "sources": [
+      {"title": "الهيئة القومية للتأمين الاجتماعي: حدا أجر الاشتراك من 1 يناير 2026 (2,700 و16,700)", "url": "https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx"},
+      {"title": "قانون التأمينات الاجتماعية والمعاشات 148 لسنة 2019 (نص الهيئة)", "url": "https://www.nosi.gov.eg/ar/Lists/NOSILibrary/2-12-2019%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF.pdf"}
+    ]
+  },
+  "not_included": ["رسوم الدمغة", "صندوق الشهداء", "اشتراكات التأمين الخاص", "السلف والجزاءات", "ضريبة المكافآت والأرباح غير الشهرية"]
+}

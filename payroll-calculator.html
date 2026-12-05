@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; script-src 'self' https://gc.zgo.at"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>حاسبة صافي المرتب في مصر 2026: التأمينات وضريبة كسب العمل | كبسولة المحاسب</title>
+<meta content="احسب صافي المرتب الشهري في مصر بأرقام 2026: حصة العامل في التأمينات الاجتماعية وضريبة كسب العمل بالشرائح الواردة في القانون 7 لسنة 2024، مع المصادر الرسمية." name="description"/>
+<link href="https://accounting-capsule.github.io/payroll-calculator.html" rel="canonical"/>
+<meta content="ar_AR" property="og:locale"/>
+<meta content="كبسولة المحاسب" property="og:site_name"/>
+<meta content="حاسبة صافي المرتب في مصر 2026: التأمينات وضريبة كسب العمل | كبسولة المحاسب" property="og:title"/>
+<meta content="احسب صافي المرتب الشهري في مصر بأرقام 2026: حصة العامل في التأمينات الاجتماعية وضريبة كسب العمل بالشرائح الواردة في القانون 7 لسنة 2024، مع المصادر الرسمية." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://accounting-capsule.github.io/payroll-calculator.html" property="og:url"/>
+<meta content="https://accounting-capsule.github.io/assets/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"/>
+<meta content="#0a1628" name="theme-color"/>
+<link href="css/fonts.css" rel="stylesheet"/>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/layout.css" rel="stylesheet"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة صافي المرتب في مصر 2026","url":"https://accounting-capsule.github.io/payroll-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"ar","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"احسب صافي المرتب الشهري في مصر بأرقام 2026: حصة العامل في التأمينات الاجتماعية وضريبة كسب العمل بالشرائح الواردة في القانون 7 لسنة 2024، مع المصادر الرسمية."}
+</script>
+<style>
+        .calc-header {
+            background: linear-gradient(135deg, var(--primary-700), var(--primary-900));
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            color: white;
+            margin-bottom: 2rem;
+        }
+        .calc-header h1 { color: white; font-size: 1.75rem; font-weight: 900; margin-bottom: 0.5rem; }
+        .calc-header p { color: rgba(255,255,255,0.85); margin: 0; }
+        .calc-card {
+            background: white;
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .calc-card h2 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 0.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .calc-card h2 i { color: var(--primary-600); }
+        .calc-card .calc-sub { color: var(--gray-600); font-size: 0.875rem; margin-bottom: 1.25rem; }
+        .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
+        .calc-field label { display: block; font-size: 0.85rem; font-weight: 700; color: var(--gray-700); margin-bottom: 0.35rem; }
+        .calc-field input, .calc-field select {
+            width: 100%;
+            padding: 0.65rem 0.85rem;
+            border: 1.5px solid var(--gray-300);
+            border-radius: var(--radius-md);
+            font-family: inherit;
+            font-size: 1rem;
+            background: white;
+            transition: border-color 0.15s;
+        }
+        .calc-field input:focus, .calc-field select:focus { outline: none; border-color: var(--primary-500); }
+        .calc-result {
+            background: var(--primary-50, #eff6ff);
+            border: 1px solid var(--primary-200, #bfdbfe);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            margin-top: 1rem;
+        }
+        .calc-result-line {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+            border-bottom: 1px dashed var(--gray-300);
+            font-size: 0.95rem;
+        }
+        .calc-result-line:last-child { border-bottom: none; }
+        .calc-result-line .val { font-weight: 800; font-variant-numeric: tabular-nums; }
+        .calc-result-line.highlight { font-size: 1.1rem; color: var(--primary-700); }
+        .calc-result-line.highlight .val { font-size: 1.2rem; }
+        .calc-note { color: var(--gray-500); font-size: 0.8rem; margin-top: 0.75rem; line-height: 1.7; }
+        .calc-table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.875rem; }
+        .calc-table th, .calc-table td { padding: 0.5rem 0.75rem; text-align: right; border-bottom: 1px solid var(--gray-200); font-variant-numeric: tabular-nums; }
+        .calc-table th { background: var(--gray-100); font-weight: 700; }
+        .mode-toggle { display: inline-flex; background: var(--gray-100); border-radius: var(--radius-md); padding: 0.25rem; margin-bottom: 1rem; }
+        .mode-toggle button {
+            border: none; background: transparent; padding: 0.5rem 1.25rem; border-radius: var(--radius-md);
+            font-family: inherit; font-weight: 700; font-size: 0.9rem; cursor: pointer; color: var(--gray-600);
+        }
+        .mode-toggle button.active { background: white; color: var(--primary-700); box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        @media (max-width: 768px) {
+            .calc-header { padding: 1.25rem; }
+            .calc-header h1 { font-size: 1.35rem; }
+        }
+    </style>
+<style>
+.pr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.pr-grid label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.35rem}
+.pr-grid input{width:100%;padding:.8rem 1rem;border:1px solid var(--gray-300);border-radius:.75rem;font-size:1.05rem;font-family:inherit}
+.pr-hint{font-size:.78rem;color:var(--gray-500);margin-top:.3rem}
+.pr-badge{display:inline-block;background:#fff;color:var(--primary-800);font-weight:800;border-radius:99px;padding:.2rem .8rem;font-size:.85rem;margin-top:.6rem}
+.pr-result{margin-top:1.25rem;background:var(--primary-50);border:1px solid var(--primary-200);border-radius:.75rem;padding:1.25rem}
+.pr-net{font-size:1.6rem;font-weight:900;color:var(--primary-800)}
+.pr-table{width:100%;border-collapse:collapse;margin:.75rem 0}
+.pr-table th,.pr-table td{border-bottom:1px solid var(--gray-200);padding:.5rem .6rem;text-align:right;font-size:.92rem}
+.pr-table td.n,.pr-table th.n{text-align:left;direction:ltr;font-variant-numeric:tabular-nums}
+.pr-warn{background:#fff7ed;border:1px solid #fdba74;border-radius:.75rem;padding:.9rem 1rem;margin-top:1rem;font-size:.9rem;line-height:1.9}
+.pr-err{color:#b91c1c;font-size:.9rem;margin-top:.5rem}
+.pr-src li{margin-bottom:.4rem}
+.pr-tablewrap{overflow-x:auto}
+</style>
+</head>
+<body>
+<div class="mobile-overlay"></div>
+<!-- Sidebar -->
+<aside class="sidebar">
+<div class="sidebar-header">
+<a class="logo" href="index.html">
+<div class="logo-icon"><i class="fas fa-capsules"></i></div>
+<div class="logo-text">
+                    كبسولة المحاسب
+                    <span>حلول محاسبية احترافية</span>
+</div>
+</a>
+<button aria-label="Toggle Sidebar" class="sidebar-toggle"><i class="fas fa-bars"></i></button>
+</div>
+<nav class="sidebar-nav"><a class="nav-item" href="start-here.html"><i class="fas fa-route"></i><span>ابدأ من هنا</span></a><a class="nav-item" href="projects.html"><i class="fas fa-briefcase"></i><span>قسم المشاريع</span></a>
+<div class="nav-section">
+<div class="nav-section-title">الرئيسية</div>
+<a class="nav-item" href="index.html"><i class="fas fa-home"></i><span>الرئيسية</span></a>
+<a class="nav-item" href="downloads.html"><i class="fas fa-download"></i><span>التحميلات</span></a>
+<a class="nav-item" href="blog.html"><i class="fas fa-blog"></i><span>المدونة</span></a>
+<a class="nav-item" href="calculators.html"><i class="fas fa-calculator"></i><span>حاسبات سريعة</span></a><a class="nav-item" href="letters.html"><i class="fas fa-file-signature"></i><span>مولّد الخطابات</span></a><a class="nav-item" href="tax-codes.html"><i class="fas fa-scale-balanced"></i><span>دليل الضرائب</span></a><a class="nav-item" href="tax-calendar.html"><i class="fas fa-calendar-days"></i><span>التقويم الضريبي</span></a><a class="nav-item" href="financial-analyzer.html"><i class="fas fa-chart-pie"></i><span>محلل القوائم</span></a>
+<a class="nav-item" href="tafqit.html"><i class="fas fa-money-check"></i><span>تفقيط</span></a>
+<a class="nav-item" href="saudi-zakat-calculator.html"><i class="fas fa-coins"></i><span>حاسبة الزكاة</span></a>
+<a class="nav-item" href="invoice-maker.html"><i class="fas fa-file-invoice"></i><span>منشئ الفواتير</span></a>
+<a class="nav-item" href="quiz.html"><i class="fas fa-graduation-cap"></i><span>اختبر نفسك</span></a>
+<a class="nav-item" href="closing-checklist.html"><i class="fas fa-list-check"></i><span>الإقفال الشهري</span></a>
+<a class="nav-item" href="financial-health.html"><i class="fas fa-heart-pulse"></i><span>صحتك المالية</span></a>
+</div>
+<div class="nav-section">
+<div class="nav-section-title">التعلم</div>
+<a class="nav-item" href="downloads.html"><i class="fas fa-file-excel"></i><span>شيتات Excel</span></a>
+<a class="nav-item" href="downloads.html"><i class="fas fa-laptop-code"></i><span>البرامج</span></a>
+</div>
+<div class="nav-section">
+<div class="nav-section-title">الدعم</div>
+<a class="nav-item" href="about.html"><i class="fas fa-info-circle"></i><span>عنّا</span></a>
+<a class="nav-item" href="contact.html"><i class="fas fa-envelope"></i><span>تواصل معنا</span></a>
+</div>
+</nav>
+</aside>
+<!-- Main Content -->
+<main class="main">
+<header class="top-header">
+<button aria-label="Menu" class="mobile-menu-btn header-btn no-print"><i class="fas fa-bars"></i></button>
+<div class="header-search">
+<button class="search-trigger"><i class="fas fa-search"></i><span>ابحث...</span><kbd>Ctrl + K</kbd></button>
+</div>
+<div class="header-actions">
+<a aria-label="WhatsApp" class="header-btn" href="https://wa.me/201092445639" rel="noopener" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</div>
+</header>
+<div class="page-content"><div class="calc-header">
+<h1><i class="fas fa-money-bill-wave" style="margin-left:.5rem"></i> حاسبة صافي المرتب في مصر</h1>
+<p>أدخل المرتب الشهري الإجمالي لتعرف حصة العامل في التأمينات الاجتماعية وضريبة كسب العمل وصافي ما يصلك، بأرقام السنة المذكورة أدناه فقط.</p>
+<span class="pr-badge" id="prBadge">أرقام 2026</span>
+</div>
+<div class="calc-card">
+<div class="pr-grid">
+<div><label for="prGross">المرتب الشهري الإجمالي (جنيه)</label><input id="prGross" type="number" inputmode="decimal" min="0" step="0.01" placeholder="مثال: 12000"><div class="pr-hint">كل ما تقبضه شهريًا قبل الخصومات.</div></div>
+<div><label for="prInsured">الأجر التأميني الشهري (اختياري)</label><input id="prInsured" type="number" inputmode="decimal" min="0" step="0.01" placeholder="اتركه فارغًا لاستخدام المرتب"><div class="pr-hint">إن كان أجرك في التأمينات أقل من مرتبك الإجمالي فاكتبه هنا. تطبَّق عليه الحدود الرسمية تلقائيًا.</div></div>
+<div><label for="prInsOverride">حصة التأمينات المخصومة فعليًا (اختياري)</label><input id="prInsOverride" type="number" inputmode="decimal" min="0" step="0.01" placeholder="من قسيمة المرتب"><div class="pr-hint">إن كانت قسيمة مرتبك تُظهر رقمًا مختلفًا اكتبه هنا ليُستخدم بدل الحساب.</div></div>
+</div>
+<div class="pr-err" id="prErr" role="alert"></div>
+<div class="pr-result" id="prOut" hidden>
+<div>صافي المرتب الشهري</div><div class="pr-net" id="prNet"></div>
+<div class="pr-tablewrap"><table class="pr-table" id="prSummary"></table></div>
+<h3 style="margin:1rem 0 .25rem;font-size:1rem">تفصيل ضريبة كسب العمل السنوية</h3>
+<div class="pr-tablewrap"><table class="pr-table" id="prBands"></table></div>
+<div class="pr-warn" id="prCliff" hidden></div>
+</div>
+</div>
+<div class="calc-card">
+<h2><i class="fas fa-scale-balanced"></i> كيف تُحسب الأرقام</h2>
+<ol style="line-height:2;color:var(--gray-700)">
+<li>حصة العامل في التأمينات = <strong id="prRatePct"></strong> من الأجر التأميني، بحد أدنى <strong id="prMin"></strong> وحد أقصى <strong id="prMax"></strong> جنيه شهريًا.</li>
+<li>صافي الدخل السنوي = المرتب الشهري × 12 − حصة التأمينات السنوية − الإعفاء الشخصي (<span id="prExempt"></span> جنيه سنويًا)، ويُقرَّب لأقرب عشرة جنيهات لأسفل.</li>
+<li>تُطبَّق شرائح الضريبة على صافي الدخل، ثم تُقسم الضريبة السنوية على 12.</li>
+</ol>
+<div class="pr-warn" id="prNotIncl"></div>
+<div class="pr-warn">جهة العمل تحتسب الضريبة الشهرية بنظام تراكمي على أساس سنوي، لذلك قد يختلف الخصم الفعلي في شهر معين عن هذا التقدير (بسبب المكافآت أو تغيّر المرتب أو تاريخ التعيين). الناتج هنا هو الضريبة السنوية مقسومة على 12.</div>
+</div>
+<div class="calc-card">
+<h2><i class="fas fa-book-open"></i> المصادر الرسمية</h2>
+<ul class="pr-src" id="prSources" style="line-height:1.9"></ul>
+<p style="color:var(--gray-600);font-size:.85rem" id="prUpdated"></p>
+<p style="color:var(--gray-600);font-size:.85rem">الحاسبة للتقدير وليست بديلًا عن قسيمة المرتب أو مراجعة محاسب مختص. المعالجة كلها في متصفحك ولا يُرسل أي رقم إلى أي خادم.</p>
+</div>
+</div>
+<footer style="text-align:center; padding:2rem 1rem; color:var(--gray-500); font-size:0.85rem; border-top:1px solid var(--gray-200); margin-top:2rem;">
+<div>© 2026 كبسولة المحاسب - عمر البدري. جميع الحقوق محفوظة.</div>
+<div style="margin-top:0.5rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+<a href="about.html" style="color:var(--primary-600); text-decoration:none;">عن الموقع</a>
+<a href="contact.html" style="color:var(--primary-600); text-decoration:none;">تواصل معنا</a>
+<a href="changelog.html" style="color:var(--primary-600); text-decoration:none;">جديد الموقع</a>
+<a href="facebook-sheets.html" style="color:var(--primary-600); text-decoration:none;">شيتات فيسبوك</a>
+<a href="methodology.html" style="color:var(--primary-600); text-decoration:none;">منهجنا في المراجعة</a>
+<a href="privacy.html" style="color:var(--primary-600); text-decoration:none;">سياسة الخصوصية</a>
+<a href="terms.html" style="color:var(--primary-600); text-decoration:none;">الشروط والأحكام</a>
+</div>
+</footer>
+</main>
+<script src="js/app.js"></script>
+<script src="js/payroll-core.js"></script>
+<script src="js/payroll-ui.js"></script>
+</body>
+</html>
