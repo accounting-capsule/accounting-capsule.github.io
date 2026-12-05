@@ -1028,3 +1028,70 @@ if (location.hostname === 'accounting-capsule.github.io') {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addSocialLinks);
     else addSocialLinks();
 })();
+
+/* ===== PWA: service worker registration + install button ===== */
+(function () {
+    'use strict';
+    var isStandalone = function () {
+        return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+    };
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+        window.addEventListener('load', function () {
+            navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' }).catch(function () {});
+        });
+    }
+    if (isStandalone()) return;
+
+    var deferred = null, btn = null;
+    var ua = navigator.userAgent || '';
+    var isIOS = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var isSafariIOS = isIOS && /safari/i.test(ua) && !/crios|fxios|edgios/i.test(ua);
+
+    function makeButton() {
+        if (btn) return btn;
+        var host = document.querySelector('.header-actions');
+        if (!host) return null;
+        btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'header-btn no-print';
+        btn.id = 'ac-install';
+        btn.setAttribute('aria-label', 'ثبّت التطبيق');
+        btn.title = 'ثبّت التطبيق على جهازك';
+        btn.style.cssText = 'width:auto;padding:0 .8rem;gap:.4rem;font-size:.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center';
+        btn.innerHTML = '<i class="fas fa-download"></i><span>ثبّت التطبيق</span>';
+        host.insertBefore(btn, host.firstChild);
+        return btn;
+    }
+
+    function iosHint() {
+        if (document.getElementById('ac-ios-hint')) return;
+        var d = document.createElement('div');
+        d.id = 'ac-ios-hint';
+        d.setAttribute('role', 'dialog');
+        d.style.cssText = 'position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:10000;background:#0a1628;color:#fff;border-radius:1rem;padding:1rem 1.25rem;line-height:1.9;box-shadow:0 8px 30px rgba(0,0,0,.35);max-width:420px;margin:0 auto;font-size:.95rem';
+        d.textContent = 'لتثبيت التطبيق على الآيفون: اضغط زر المشاركة في Safari، ثم «إضافة إلى الشاشة الرئيسية».';
+        var x = document.createElement('button');
+        x.type = 'button'; x.textContent = 'تمام';
+        x.style.cssText = 'display:block;margin:.6rem auto 0;background:#fff;color:#0a1628;border:0;border-radius:99px;padding:.4rem 1.4rem;font-weight:700;cursor:pointer;font-family:inherit';
+        x.addEventListener('click', function () { d.remove(); });
+        d.appendChild(x);
+        document.body.appendChild(d);
+    }
+
+    window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        deferred = e;
+        var b = makeButton();
+        if (b) b.addEventListener('click', function () {
+            if (!deferred) return;
+            deferred.prompt();
+            deferred.userChoice.then(function () { deferred = null; if (btn) btn.remove(); btn = null; });
+        });
+    });
+    window.addEventListener('appinstalled', function () { deferred = null; if (btn) btn.remove(); btn = null; });
+
+    if (isSafariIOS) {
+        var run = function () { var b = makeButton(); if (b) b.addEventListener('click', iosHint); };
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+    }
+})();
