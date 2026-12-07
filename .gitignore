@@ -1,0 +1,10 @@
+# Internal work files — must never be published on GitHub Pages.
+# GitHub Pages serves every file in the repo, so review notes, prompts,
+# fix lists and temp dumps stay out of the repo entirely.
+/*.txt
+!/robots.txt
+!/security.txt
+/txt/
+/admin-data/
+/fixes.md
+*.prompt.txt
