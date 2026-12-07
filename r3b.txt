@@ -1,0 +1,4 @@
+تكملة الجولة التالتة:
+مقال4 (ifrs16-lease-modification): العامل بقى 4.3552607 (× 100,000 = 435,526.07)، وأضفت افتراض تعذر تحديد المعدل الضمني واستخدام معدل الاقتراض الإضافي 10% بتاريخ التعديل وفق 45(ج)، وفصلت 46(أ) عن 46(ب).
+مقال5 (ias36-value-in-use): أضفت (الفقرة 43) للإقصاءين الأولين، وأضفت افتراض أن القيمة المتبقية صفر، وأبقيت الإحالة لمنع العدّ المزدوج على الفقرة 56 لأن نصها الحرفي: «Estimated future cash flows reflect assumptions that are consistent with the way the discount rate is determined. Otherwise, the effect of some assumptions will be counted twice or ignored».
+هل بقيت ملاحظة جوهرية في مقال4 ومقال5؟ اختصر.

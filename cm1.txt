@@ -1,0 +1,7 @@
+راجع خمسة مقالات منشورة على موقع تعليمي محاسبي، مقابل نص المعايير الرسمية. الروابط:
+1) https://accounting-capsule.github.io/articles/ifrs18-income-statement-categories.html
+2) https://accounting-capsule.github.io/articles/ifrs18-operating-profit-subtotals.html
+3) https://accounting-capsule.github.io/articles/ifrs16-lease-term-options.html
+4) https://accounting-capsule.github.io/articles/ifrs16-lease-modification.html
+5) https://accounting-capsule.github.io/articles/ias36-value-in-use.html
+وقد أعددت هذه التصحيحات ولم تُنشر بعد: (أ) الإفصاح عن النشاط الرئيسي المحدد في IFRS 18 فقرة 51 لا 50. (ب) تصنيف فوائد التمويل في التشغيل تطبيقًا لـ65(أ)(1) وليس استثناء 73 إلا لمن يطبق سياسة 65(أ)(2). (ج) إعادة القياس بعد تغير مدة الإيجار في IFRS 16 فقرة 40(أ) مع 41 لا 21، مع افتراض تعذر تحديد المعدل الضمني. (د) تعديل الإيجار: 46(أ) لتخفيض النطاق مع ربح 
