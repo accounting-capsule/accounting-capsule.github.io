@@ -1318,6 +1318,108 @@
    ]
   ]
  },
+ "ias10-events-after-reporting-period": {
+  "a": [
+   [
+    "ias2-inventory-nrv-write-down",
+    "المخزون الذي فقد قيمته: متى تخفضه إلى صافي القيمة القابلة للتحقق؟"
+   ],
+   [
+    "ias37-provision-or-contingent-liability",
+    "مخصص أم التزام محتمل؟ الفرق الذي يغيّر قائمتك ولا يغيّر رقمك فقط"
+   ],
+   [
+    "ias21-exchange-differences",
+    "فروق العملة: أي فرق يذهب للربح وأي فرق يبقى في حقوق الملكية"
+   ]
+  ]
+ },
+ "ias2-inventory-nrv-write-down": {
+  "a": [
+   [
+    "ias37-provision-or-contingent-liability",
+    "مخصص أم التزام محتمل؟ الفرق الذي يغيّر قائمتك ولا يغيّر رقمك فقط"
+   ],
+   [
+    "ias21-exchange-differences",
+    "فروق العملة: أي فرق يذهب للربح وأي فرق يبقى في حقوق الملكية"
+   ],
+   [
+    "ias10-events-after-reporting-period",
+    "أحداث بعد نهاية السنة: ما تعدّله وما تُفصح عنه فقط"
+   ]
+  ]
+ },
+ "ias21-exchange-differences": {
+  "a": [
+   [
+    "ias2-inventory-nrv-write-down",
+    "المخزون الذي فقد قيمته: متى تخفضه إلى صافي القيمة القابلة للتحقق؟"
+   ],
+   [
+    "ias37-provision-or-contingent-liability",
+    "مخصص أم التزام محتمل؟ الفرق الذي يغيّر قائمتك ولا يغيّر رقمك فقط"
+   ],
+   [
+    "ias10-events-after-reporting-period",
+    "أحداث بعد نهاية السنة: ما تعدّله وما تُفصح عنه فقط"
+   ]
+  ]
+ },
+ "ias36-value-in-use": {
+  "a": [
+   [
+    "ifrs18-income-statement-categories",
+    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
+   ],
+   [
+    "ifrs18-operating-profit-subtotals",
+    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
+   ],
+   [
+    "ifrs16-lease-term-options",
+    "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
+   ]
+  ],
+  "t": [
+   [
+    "downloads.html",
+    "تحميلات محاسبية: شيتات إكسل وبرامج"
+   ]
+  ]
+ },
+ "ias37-provision-or-contingent-liability": {
+  "a": [
+   [
+    "ias2-inventory-nrv-write-down",
+    "المخزون الذي فقد قيمته: متى تخفضه إلى صافي القيمة القابلة للتحقق؟"
+   ],
+   [
+    "ias21-exchange-differences",
+    "فروق العملة: أي فرق يذهب للربح وأي فرق يبقى في حقوق الملكية"
+   ],
+   [
+    "ias10-events-after-reporting-period",
+    "أحداث بعد نهاية السنة: ما تعدّله وما تُفصح عنه فقط"
+   ]
+  ]
+ },
+ "ias7-interest-dividends-cash-flows": {
+  "a": [
+   [
+    "ias2-inventory-nrv-write-down",
+    "المخزون الذي فقد قيمته: متى تخفضه إلى صافي القيمة القابلة للتحقق؟"
+   ],
+   [
+    "ias37-provision-or-contingent-liability",
+    "مخصص أم التزام محتمل؟ الفرق الذي يغيّر قائمتك ولا يغيّر رقمك فقط"
+   ],
+   [
+    "ias21-exchange-differences",
+    "فروق العملة: أي فرق يذهب للربح وأي فرق يبقى في حقوق الملكية"
+   ]
+  ]
+ },
  "idle-asset-depreciation": {
   "a": [
    [
@@ -1337,6 +1439,94 @@
    [
     "calculators.html",
     "الحاسبات المحاسبية السريعة"
+   ]
+  ]
+ },
+ "ifrs16-lease-modification": {
+  "a": [
+   [
+    "ifrs18-income-statement-categories",
+    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
+   ],
+   [
+    "ifrs18-operating-profit-subtotals",
+    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
+   ],
+   [
+    "ifrs16-lease-term-options",
+    "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
+   ]
+  ],
+  "t": [
+   [
+    "downloads.html",
+    "تحميلات محاسبية: شيتات إكسل وبرامج"
+   ]
+  ]
+ },
+ "ifrs16-lease-term-options": {
+  "a": [
+   [
+    "ifrs18-income-statement-categories",
+    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
+   ],
+   [
+    "ifrs18-operating-profit-subtotals",
+    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
+   ],
+   [
+    "ifrs16-lease-modification",
+    "تعديل عقد الإيجار: متى يصبح عقدًا منفصلًا ومتى يعاد قياس الالتزام؟"
+   ]
+  ],
+  "t": [
+   [
+    "downloads.html",
+    "تحميلات محاسبية: شيتات إكسل وبرامج"
+   ]
+  ]
+ },
+ "ifrs18-income-statement-categories": {
+  "a": [
+   [
+    "ifrs18-operating-profit-subtotals",
+    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
+   ],
+   [
+    "ifrs16-lease-term-options",
+    "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
+   ],
+   [
+    "ifrs16-lease-modification",
+    "تعديل عقد الإيجار: متى يصبح عقدًا منفصلًا ومتى يعاد قياس الالتزام؟"
+   ]
+  ],
+  "t": [
+   [
+    "downloads.html",
+    "تحميلات محاسبية: شيتات إكسل وبرامج"
+   ]
+  ]
+ },
+ "ifrs18-operating-profit-subtotals": {
+  "a": [
+   [
+    "ifrs18-income-statement-categories",
+    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
+   ],
+   [
+    "ifrs16-lease-term-options",
+    "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
+   ],
+   [
+    "ifrs16-lease-modification",
+    "تعديل عقد الإيجار: متى يصبح عقدًا منفصلًا ومتى يعاد قياس الالتزام؟"
+   ]
+  ],
+  "t": [
+   [
+    "downloads.html",
+    "تحميلات محاسبية: شيتات إكسل وبرامج"
    ]
   ]
  },
@@ -2892,116 +3082,6 @@
    [
     "calculators.html",
     "الحاسبات المحاسبية السريعة"
-   ]
-  ]
- },
- "ifrs18-income-statement-categories": {
-  "a": [
-   [
-    "ifrs18-operating-profit-subtotals",
-    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
-   ],
-   [
-    "ifrs16-lease-term-options",
-    "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
-   ],
-   [
-    "ifrs16-lease-modification",
-    "تعديل عقد الإيجار: متى يصبح عقدًا منفصلًا ومتى يعاد قياس الالتزام؟"
-   ]
-  ],
-  "t": [
-   [
-    "downloads.html",
-    "تحميلات محاسبية: شيتات إكسل وبرامج"
-   ]
-  ]
- },
- "ifrs18-operating-profit-subtotals": {
-  "a": [
-   [
-    "ifrs18-income-statement-categories",
-    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
-   ],
-   [
-    "ifrs16-lease-term-options",
-    "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
-   ],
-   [
-    "ifrs16-lease-modification",
-    "تعديل عقد الإيجار: متى يصبح عقدًا منفصلًا ومتى يعاد قياس الالتزام؟"
-   ]
-  ],
-  "t": [
-   [
-    "downloads.html",
-    "تحميلات محاسبية: شيتات إكسل وبرامج"
-   ]
-  ]
- },
- "ifrs16-lease-term-options": {
-  "a": [
-   [
-    "ifrs18-income-statement-categories",
-    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
-   ],
-   [
-    "ifrs18-operating-profit-subtotals",
-    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
-   ],
-   [
-    "ifrs16-lease-modification",
-    "تعديل عقد الإيجار: متى يصبح عقدًا منفصلًا ومتى يعاد قياس الالتزام؟"
-   ]
-  ],
-  "t": [
-   [
-    "downloads.html",
-    "تحميلات محاسبية: شيتات إكسل وبرامج"
-   ]
-  ]
- },
- "ifrs16-lease-modification": {
-  "a": [
-   [
-    "ifrs18-income-statement-categories",
-    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
-   ],
-   [
-    "ifrs18-operating-profit-subtotals",
-    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
-   ],
-   [
-    "ifrs16-lease-term-options",
-    "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
-   ]
-  ],
-  "t": [
-   [
-    "downloads.html",
-    "تحميلات محاسبية: شيتات إكسل وبرامج"
-   ]
-  ]
- },
- "ias36-value-in-use": {
-  "a": [
-   [
-    "ifrs18-income-statement-categories",
-    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
-   ],
-   [
-    "ifrs18-operating-profit-subtotals",
-    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
-   ],
-   [
-    "ifrs16-lease-term-options",
-    "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
-   ]
-  ],
-  "t": [
-   [
-    "downloads.html",
-    "تحميلات محاسبية: شيتات إكسل وبرامج"
    ]
   ]
  }
