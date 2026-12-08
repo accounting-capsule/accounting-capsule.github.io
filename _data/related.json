@@ -1334,6 +1334,22 @@
    ]
   ]
  },
+ "ias12-deferred-tax-temporary-differences": {
+  "a": [
+   [
+    "ifrs13-fair-value-hierarchy-levels",
+    "القيمة العادلة: ثلاثة مستويات تحدد كم رقمك قابل للدفاع"
+   ],
+   [
+    "ifrs15-licence-right-to-access-vs-right-to-use",
+    "تراخيص الملكية الفكرية: إيراد على مدى العقد أم عند لحظة التسليم؟"
+   ],
+   [
+    "ifrs16-sale-and-leaseback-accounting",
+    "البيع وإعادة الاستئجار: متى تبيع أصلًا فعلًا ومتى تقترض فقط؟"
+   ]
+  ]
+ },
  "ias2-inventory-nrv-write-down": {
   "a": [
    [
@@ -1404,6 +1420,22 @@
    ]
   ]
  },
+ "ias41-biological-assets-agriculture": {
+  "a": [
+   [
+    "ias12-deferred-tax-temporary-differences",
+    "الضريبة المؤجلة: لماذا تدفع ضريبة على ربح لم تربحه بعد؟"
+   ],
+   [
+    "ifrs13-fair-value-hierarchy-levels",
+    "القيمة العادلة: ثلاثة مستويات تحدد كم رقمك قابل للدفاع"
+   ],
+   [
+    "ifrs15-licence-right-to-access-vs-right-to-use",
+    "تراخيص الملكية الفكرية: إيراد على مدى العقد أم عند لحظة التسليم؟"
+   ]
+  ]
+ },
  "ias7-interest-dividends-cash-flows": {
   "a": [
    [
@@ -1439,6 +1471,38 @@
    [
     "calculators.html",
     "الحاسبات المحاسبية السريعة"
+   ]
+  ]
+ },
+ "ifrs13-fair-value-hierarchy-levels": {
+  "a": [
+   [
+    "ias12-deferred-tax-temporary-differences",
+    "الضريبة المؤجلة: لماذا تدفع ضريبة على ربح لم تربحه بعد؟"
+   ],
+   [
+    "ifrs15-licence-right-to-access-vs-right-to-use",
+    "تراخيص الملكية الفكرية: إيراد على مدى العقد أم عند لحظة التسليم؟"
+   ],
+   [
+    "ifrs16-sale-and-leaseback-accounting",
+    "البيع وإعادة الاستئجار: متى تبيع أصلًا فعلًا ومتى تقترض فقط؟"
+   ]
+  ]
+ },
+ "ifrs15-licence-right-to-access-vs-right-to-use": {
+  "a": [
+   [
+    "ias12-deferred-tax-temporary-differences",
+    "الضريبة المؤجلة: لماذا تدفع ضريبة على ربح لم تربحه بعد؟"
+   ],
+   [
+    "ifrs13-fair-value-hierarchy-levels",
+    "القيمة العادلة: ثلاثة مستويات تحدد كم رقمك قابل للدفاع"
+   ],
+   [
+    "ifrs16-sale-and-leaseback-accounting",
+    "البيع وإعادة الاستئجار: متى تبيع أصلًا فعلًا ومتى تقترض فقط؟"
    ]
   ]
  },
@@ -1483,6 +1547,22 @@
    [
     "downloads.html",
     "تحميلات محاسبية: شيتات إكسل وبرامج"
+   ]
+  ]
+ },
+ "ifrs16-sale-and-leaseback-accounting": {
+  "a": [
+   [
+    "ias12-deferred-tax-temporary-differences",
+    "الضريبة المؤجلة: لماذا تدفع ضريبة على ربح لم تربحه بعد؟"
+   ],
+   [
+    "ifrs13-fair-value-hierarchy-levels",
+    "القيمة العادلة: ثلاثة مستويات تحدد كم رقمك قابل للدفاع"
+   ],
+   [
+    "ifrs15-licence-right-to-access-vs-right-to-use",
+    "تراخيص الملكية الفكرية: إيراد على مدى العقد أم عند لحظة التسليم؟"
    ]
   ]
  },
