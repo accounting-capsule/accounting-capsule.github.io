@@ -1,8 +1,9 @@
 (function () {
   'use strict';
   // When a video is published, put its YouTube link between the quotes. Empty means "coming soon" (nothing is embedded).
+  // A video can be a plain link, or an object { url: '...', vertical: true } for a vertical (9:16) video.
   var VIDEOS = {
-    'coffee-vending': { study: 'https://www.youtube.com/shorts/W4b27ZYGQ54', excel: '' },
+    'coffee-vending': { study: { url: 'https://www.youtube.com/shorts/W4b27ZYGQ54', vertical: true }, excel: '' },
     'laundry-delivery': { study: '', excel: '' },
     'mobile-accessories-store': { study: '', excel: '' },
     'printing-mugs-tshirts': { study: '', excel: '' },
@@ -11,15 +12,24 @@
   };
   var LABELS = { study: 'فيديو شرح الدراسة', excel: 'فيديو شرح ملف Excel' };
   var BOX = 'flex:1 1 240px;min-width:0;border:1px solid #d5dde5;border-radius:10px;padding:.9rem 1rem;background:#fff';
+  var BOX_WIDE = 'flex:1 1 100%;min-width:0;border:1px solid #d5dde5;border-radius:10px;padding:.9rem 1rem;background:#fff';
   function ok(u) { return /^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(u || ''); }
   function vid(u) {
     var m = /(?:v=|youtu\.be\/|\/shorts\/|\/embed\/)([A-Za-z0-9_-]{11})/.exec(u || '');
     return m ? m[1] : '';
   }
+  function norm(v) {
+    if (!v) return { url: '', vertical: false };
+    if (typeof v === 'string') return { url: v, vertical: false };
+    return { url: v.url || '', vertical: !!v.vertical };
+  }
   // lazy player: only the thumbnail loads with the page, the iframe is created on click
-  function facade(id, label) {
-    var wrap = 'position:relative;width:100%;max-width:100%;height:0;padding-top:56.25%;margin:.6rem 0 0;'
-             + 'border-radius:10px;overflow:hidden;background:#000';
+  function facade(id, label, vertical) {
+    var wrap = vertical
+      ? 'position:relative;width:100%;max-width:320px;margin:.6rem auto 0;height:0;padding-top:177.78%;'
+        + 'border-radius:10px;overflow:hidden;background:#000'
+      : 'position:relative;width:100%;max-width:100%;margin:.6rem 0 0;height:0;padding-top:56.25%;'
+        + 'border-radius:10px;overflow:hidden;background:#000';
     var img = 'position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;object-fit:cover';
     var btn = 'position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;border:0;padding:0;margin:0;'
             + 'background:rgba(0,0,0,.18);cursor:pointer;display:flex;align-items:center;justify-content:center';
@@ -43,9 +53,10 @@
     var v = VIDEOS[slug] || {};
     var html = '';
     ['study', 'excel'].forEach(function (k) {
-      var id = ok(v[k]) ? vid(v[k]) : '';
-      html += '<div style="' + BOX + '"><b>' + LABELS[k] + '</b>';
-      if (id) { html += facade(id, LABELS[k]); }
+      var e = norm(v[k]);
+      var id = ok(e.url) ? vid(e.url) : '';
+      html += '<div style="' + (e.vertical ? BOX_WIDE : BOX) + '"><b>' + LABELS[k] + '</b>';
+      if (id) { html += facade(id, LABELS[k], e.vertical); }
       else { html += '<p style="margin:.4rem 0 0;color:#5b6b7b">قريبًا</p>'; }
       html += '</div>';
     });
