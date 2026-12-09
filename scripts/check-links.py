@@ -10,10 +10,13 @@ small GET range) and reported as OK, BROKEN, BLOCKED (the host refuses bots:
 broken link). Results are cached so a re-run only checks what is stale.
 
 Usage:
-  python3 scripts/check-links.py               # internal + external (live)
-  python3 scripts/check-links.py --offline     # internal only, no network
-  python3 scripts/check-links.py --strict      # BLOCKED/ERROR also fail the run
-  python3 scripts/check-links.py --jobs 24 --cache /tmp/lc.json --max-age 7
+  python3 scripts/check-links.py               # the publish gate: internal links only
+  python3 scripts/check-links.py --external    # separate daily report: internal + external
+  python3 scripts/check-links.py --strict      # BLOCKED/UNVERIFIED also fail the run
+  python3 scripts/check-links.py --external --jobs 24 --cache /tmp/lc.json --max-age 7
+
+Only 404, 410 and real 5xx answers count as broken. A host that refuses non-browser
+clients (401/403/405/406/429/999) or a network/SSL failure is reported, never failed.
 """
 import argparse, glob, json, os, re, shutil, socket, ssl, subprocess, sys, threading, time
 import urllib.error, urllib.parse, urllib.request
@@ -26,9 +29,13 @@ SELF_HOSTS = {"accounting-capsule.github.io", "www.accounting-capsule.github.io"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/122.0 Safari/537.36")
 BLOCKED_CODES = {401, 403, 405, 406, 429, 999}
+# only these are real breakage: a missing page or a broken server
+BROKEN_CODES = {404, 410}
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--offline", action="store_true", help="internal links only")
+ap.add_argument("--external", action="store_true",
+                help="also check external links live (separate daily report; not the publish gate)")
+ap.add_argument("--offline", action="store_true", help="internal links only (default)")
 ap.add_argument("--strict", action="store_true", help="treat BLOCKED/ERROR as failures")
 ap.add_argument("--jobs", type=int, default=16)
 ap.add_argument("--cache", default="/tmp/check-links-cache.json")
@@ -102,7 +109,7 @@ for loc in re.findall(r"<loc>([^<]+)</loc>", sm):
 
 ext_broken, ext_blocked, ext_error = [], [], []
 
-if not args.offline and external:
+if args.external and not args.offline and external:
     cache = {}
     if os.path.exists(args.cache):
         try:
@@ -153,8 +160,10 @@ if not args.offline and external:
                             continue  # hosts answer HEAD badly (405/406/500): always confirm with GET
                         if code in BLOCKED_CODES:
                             return ("BLOCKED", code, "host refuses non-browser clients")
-                        if code >= 400:
+                        if code in BROKEN_CODES or 500 <= code < 600:
                             return ("BROKEN", code, "")
+                        if code >= 400:
+                            return ("BLOCKED", code, "unexpected refusal")
                         return ("OK", code, "")
                     except ssl.SSLError as e:
                         continue  # retry with the loose context
@@ -254,9 +263,11 @@ for u, code, where in sorted(ext_blocked):
 for u, code, where in sorted(ext_error):
     print(f"UNVERIFIED {code or 'net'} {u}  <- {', '.join(where[:2])}")
 
-ext_checked = len(external) if not args.offline else 0
-fail = bool(bad) or bool(ext_broken) or (args.strict and (bool(ext_blocked) or bool(ext_error)))
+ext_checked = len(external) if (args.external and not args.offline) else 0
+fail = bool(bad) or (args.external and not args.offline and bool(ext_broken))
+fail = fail or (args.strict and (bool(ext_blocked) or bool(ext_error)))
 print(f"checked {checked} internal links in {len(pages)} pages; broken internal: {len(bad)}"
-      f" | external links: {ext_checked} unique, broken: {len(ext_broken)},"
-      f" blocked-by-host: {len(ext_blocked)}, unverified: {len(ext_error)}")
+      + (f" | external links: {ext_checked} unique, broken: {len(ext_broken)},"
+         f" blocked-by-host: {len(ext_blocked)}, unverified: {len(ext_error)}"
+         if ext_checked else " | external: not checked (use --external for the separate report)"))
 sys.exit(1 if fail else 0)
