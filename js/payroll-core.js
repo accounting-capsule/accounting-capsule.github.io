@@ -39,6 +39,14 @@
     return { wage: w, employee: halfUpDiv(cents(w) * bp(si.employee_rate), 10000) / 100 };
   }
 
+  function employerInsurance(rules, insuredMonthly) {
+    var si = rules.social_insurance;
+    var w = num(insuredMonthly);
+    if (w === 0) return { wage: 0, employer: 0 };
+    w = Math.min(Math.max(w, si.insurable_wage_min_monthly), si.insurable_wage_max_monthly);
+    return { wage: w, employer: halfUpDiv(cents(w) * bp(si.employer_rate), 10000) / 100 };
+  }
+
   /* opts: {grossMonthly, insuredMonthly?, insuranceOverrideMonthly?} */
   function compute(rules, opts) {
     var gross = num(opts.grossMonthly);
@@ -56,6 +64,7 @@
     var taxAnnual = r2(t.tax), taxMonthly = halfUpDiv(cents(taxAnnual), 12) / 100;
     return {
       grossMonthly: r2(gross), insuredWage: ins.wage, insuranceMonthly: insMonthly,
+      employerInsuranceMonthly: gross > 0 ? employerInsurance(rules, gross > 0 ? insuredIn : 0).employer : 0,
       grossAnnual: grossAnnual, insuranceAnnual: insAnnual, exemption: exemption,
       netIncomeAnnual: net, taxAnnual: taxAnnual, taxMonthly: taxMonthly, parts: t.parts,
       netMonthly: (cents(gross) - cents(insMonthly) - cents(taxMonthly)) / 100,
@@ -63,6 +72,6 @@
     };
   }
 
-  var api = { compute: compute, taxOnNet: taxOnNet, insurance: insurance, r2: r2 };
+  var api = { compute: compute, taxOnNet: taxOnNet, insurance: insurance, employerInsurance: employerInsurance, r2: r2 };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.PayrollCore = api;
 })(typeof self !== 'undefined' ? self : this);

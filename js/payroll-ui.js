@@ -34,6 +34,7 @@
     s += row(['البند', 'شهريًا', 'سنويًا'], true);
     s += row(['المرتب الإجمالي', fmt(r.grossMonthly), fmt(r.grossAnnual)]);
     s += row(['حصة العامل في التأمينات' + (o.empty ? '' : ' (كما أدخلتها)'), fmt(r.insuranceMonthly), fmt(r.insuranceAnnual)]);
+    s += row(['حصة صاحب العمل في التأمينات (على جهة العمل، للعلم)', fmt(r.employerInsuranceMonthly), fmt(r.employerInsuranceMonthly * 12)]);
     s += row(['ضريبة كسب العمل', fmt(r.taxMonthly), fmt(r.taxAnnual)]);
     s += row(['صافي المرتب', fmt(r.netMonthly), fmt(r.netMonthly * 12)]);
     $('prSummary').innerHTML = s;
@@ -57,6 +58,8 @@
     $('prRatePct').textContent = pct(si.employee_rate);
     $('prMin').textContent = fmt0(si.insurable_wage_min_monthly);
     $('prMax').textContent = fmt0(si.insurable_wage_max_monthly);
+    if ($('prEmployerPct')) $('prEmployerPct').textContent = pct(si.employer_rate);
+    if ($('prTotalPct') && si.total_rate) $('prTotalPct').textContent = pct(si.total_rate);
     $('prExempt').textContent = fmt0(it.personal_exemption_annual);
     $('prNotIncl').textContent = 'غير محسوب هنا: ' + r.not_included.join('، ') + '.';
     var src = it.sources.concat(si.sources).map(function (s) {
