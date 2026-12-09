@@ -1012,7 +1012,7 @@ if (location.hostname === 'accounting-capsule.github.io') {
   files.forEach(f=>{
     const name=String(f.name||'');
     const ext=(name.match(/\.[A-Za-z0-9]+$/)||[''])[0].toLowerCase();
-    const icon = ext==='.pdf' ? 'fa-file-pdf' : (['.xlsx','.xls','.csv'].indexOf(ext)>=0 ? 'fa-file-excel' : (['.png','.jpg','.jpeg','.webp'].indexOf(ext)>=0 ? 'fa-file-image' : 'fa-file'));
+    const icon = ext==='.pdf' ? 'fa-file-lines' : (['.xlsx','.xls','.csv'].indexOf(ext)>=0 ? 'fa-file-excel' : (['.png','.jpg','.jpeg','.webp'].indexOf(ext)>=0 ? 'fa-file-image' : 'fa-file'));
     const sz=Number(f.size||0);
     const size = sz>1048576 ? (sz/1048576).toFixed(1).replace('.','\u066b')+' ميجا' : (sz>1024 ? Math.round(sz/1024)+' ك.ب' : sz+' بايت');
     const card=document.createElement('div'); card.className='download-card';
