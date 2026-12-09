@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; script-src 'self' https://gc.zgo.at 'sha256-AON1W0YPyseLo2HgLt93ri7yv9hl/J3IMsnw9s5rp6o='"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://accounting-capsule.github.io/episodes.html" rel="canonical"/>
+<meta content="ar_AR" property="og:locale"/>
+<meta content="كبسولة المحاسب" property="og:site_name"/>
+<meta content="المحاسبة في كبسولة: فهرس الستين حلقة" property="og:title"/>
+<meta content="فهرس حلقات المحاسبة في كبسولة: ستون حلقة، كل حلقة بشيت إكسل جاهز للتحميل." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://accounting-capsule.github.io/episodes.html" property="og:url"/>
+<meta content="https://accounting-capsule.github.io/assets/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="المحاسبة في كبسولة: فهرس الستين حلقة" name="twitter:title"/>
+<meta content="فهرس حلقات المحاسبة في كبسولة: ستون حلقة، كل حلقة بشيت إكسل جاهز للتحميل." name="twitter:description"/>
+<meta content="https://accounting-capsule.github.io/assets/og-image.png" name="twitter:image"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"/>
+<meta content="#0a1628" name="theme-color"/>
+<meta content="فهرس حلقات المحاسبة في كبسولة: ستون حلقة، كل حلقة بشيت إكسل جاهز للتحميل مع شرح طريقة الاستخدام." name="description"/>
+<title>المحاسبة في كبسولة: فهرس الستين حلقة (شيتات إكسل) | كبسولة المحاسب</title>
+<link href="css/fonts.css" rel="stylesheet"/>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/layout.css" rel="stylesheet"/>
+<style>
+        .downloads-header {
+            background: linear-gradient(135deg, var(--primary-700), var(--primary-900));
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            color: white;
+            margin-bottom: 2rem;
+        }
+
+        .downloads-header h1 {
+            color: white;
+            font-size: 1.75rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+        }
+
+        .downloads-header p {
+            color: rgba(255,255,255,0.8);
+            font-size: 1rem;
+        }
+
+        .filter-tabs {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--gray-200);
+            padding-bottom: 0;
+        }
+
+        .filter-tab {
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            color: var(--gray-500);
+            border-bottom: 3px solid transparent;
+            margin-bottom: -2px;
+            transition: var(--transition-base);
+            background: none;
+            cursor: pointer;
+        }
+
+        .filter-tab:hover { color: var(--primary-600); }
+        .filter-tab.active { color: var(--primary-700); border-bottom-color: var(--primary-600); }
+
+        .downloads-grid-full {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.25rem;
+        }
+
+        .download-card-premium {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .download-card-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--gold-500), var(--gold-600));
+        }
+
+        .vip-ribbon {
+            position: absolute;
+            top: 1rem;
+            left: -2rem;
+            background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+            color: white;
+            padding: 0.25rem 3rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            transform: rotate(-45deg);
+            z-index: 2;
+        }
+
+        .file-type-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        .file-type-badge.excel { background: #d1fae5; color: #059669; }
+        .file-type-badge.pdf { background: #fee2e2; color: #dc2626; }
+        .file-type-badge.exe { background: #dbeafe; color: #2563eb; }
+
+        @media (max-width: 1024px) {
+            .downloads-grid-full { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 640px) {
+            .downloads-grid-full { grid-template-columns: 1fr; }
+        }
+    .dl-st{list-style:none;padding:0;margin:.6rem 0 0;font-size:.85rem}.dl-st li{padding:.15rem 0}.dl-st .ok{color:#047857}.dl-st .soon{color:#6b7a89}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": "المحاسبة في كبسولة: فهرس الستين حلقة", "url": "https://accounting-capsule.github.io/episodes.html", "description": "فهرس حلقات المحاسبة في كبسولة مع شيت إكسل لكل حلقة", "inLanguage": "ar"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://accounting-capsule.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "التحميلات", "item": "https://accounting-capsule.github.io/downloads.html"}, {"@type": "ListItem", "position": 3, "name": "فهرس الستين حلقة", "item": "https://accounting-capsule.github.io/episodes.html"}]}]}</script>
+</head>
+<body>
+<!-- Mobile Overlay -->
+<div class="mobile-overlay"></div>
+<!-- Sidebar -->
+<aside class="sidebar">
+<div class="sidebar-header">
+<a class="logo" href="index.html">
+<div class="logo-icon"><i class="fas fa-capsules"></i></div>
+<div class="logo-text">
+                    كبسولة المحاسب
+                    <span>حلول محاسبية احترافية</span>
+</div>
+</a>
+<button aria-label="Toggle Sidebar" class="sidebar-toggle"><i class="fas fa-bars"></i></button>
+</div>
+<nav class="sidebar-nav"><a class="nav-item" href="start-here.html"><i class="fas fa-route"></i><span>ابدأ من هنا</span></a><a class="nav-item" href="projects.html"><i class="fas fa-briefcase"></i><span>قسم المشاريع</span></a>
+<div class="nav-section">
+<div class="nav-section-title">الرئيسية</div>
+<a class="nav-item" href="index.html"><i class="fas fa-home"></i><span>الرئيسية</span></a>
+<a class="nav-item active" href="downloads.html"><i class="fas fa-download"></i><span>التحميلات</span></a>
+<a class="nav-item" href="blog.html"><i class="fas fa-blog"></i><span>المدونة</span></a><a class="nav-item" href="calculators.html"><i class="fas fa-calculator"></i><span>حاسبات سريعة</span></a><a class="nav-item" href="letters.html"><i class="fas fa-file-signature"></i><span>مولّد الخطابات</span></a><a class="nav-item" href="tax-codes.html"><i class="fas fa-scale-balanced"></i><span>دليل الضرائب</span></a><a class="nav-item" href="tax-calendar.html"><i class="fas fa-calendar-days"></i><span>التقويم الضريبي</span></a><a class="nav-item" href="financial-analyzer.html"><i class="fas fa-chart-pie"></i><span>محلل القوائم</span></a>
+<a class="nav-item" href="tafqit.html"><i class="fas fa-money-check"></i><span>تفقيط</span></a><a class="nav-item" href="cv-builder.html"><i class="fas fa-file-lines"></i><span>منشئ السيرة الذاتية</span></a>
+<a class="nav-item" href="saudi-zakat-calculator.html"><i class="fas fa-coins"></i><span>حاسبة الزكاة</span></a>
+<a class="nav-item" href="invoice-maker.html"><i class="fas fa-file-invoice"></i><span>منشئ الفواتير</span></a>
+<a class="nav-item" href="quiz.html"><i class="fas fa-graduation-cap"></i><span>اختبر نفسك</span></a>
+<a class="nav-item" href="closing-checklist.html"><i class="fas fa-list-check"></i><span>الإقفال الشهري</span></a>
+<a class="nav-item" href="financial-health.html"><i class="fas fa-heart-pulse"></i><span>صحتك المالية</span></a>
+</div>
+<div class="nav-section">
+<div class="nav-section-title">التعلم</div>
+<a class="nav-item" href="downloads.html"><i class="fas fa-file-excel"></i><span>شيتات Excel</span></a>
+<a class="nav-item" href="downloads.html"><i class="fas fa-laptop-code"></i><span>البرامج</span></a>
+</div>
+<div class="nav-section">
+<div class="nav-section-title">الدعم</div>
+<a class="nav-item" href="about.html"><i class="fas fa-info-circle"></i><span>عنّا</span></a>
+<a class="nav-item" href="contact.html"><i class="fas fa-envelope"></i><span>تواصل معنا</span></a>
+</div>
+</nav>
+</aside>
+<!-- Main Content -->
+<main class="main"><header class="top-header">
+<button aria-label="Menu" class="mobile-menu-btn header-btn no-print"><i class="fas fa-bars"></i></button>
+<div class="header-search">
+<button class="search-trigger"><i class="fas fa-search"></i><span>ابحث...</span><kbd>Ctrl + K</kbd></button>
+</div>
+<div class="header-actions">
+<button aria-label="Notifications" class="header-btn notification-btn"><i class="fas fa-bell"></i><span class="notification-dot"></span></button>
+<button aria-label="Switch Language" class="lang-switcher"><i class="fas fa-globe"></i><span>AR</span></button>
+</div>
+</header>
+<div class="page-content"><style>
+.ep-hero { background: linear-gradient(135deg, var(--primary-700), var(--primary-900)); border-radius: var(--radius-lg); padding: 2rem; color: #fff; margin-bottom: 1.5rem; }
+.ep-hero h1 { color: #fff; font-size: 1.6rem; font-weight: 900; margin-bottom: .5rem; }
+.ep-hero p { color: rgba(255,255,255,.85); font-size: 1rem; margin: 0; }
+.ep-note { color: var(--gray-600); font-size: .9rem; line-height: 1.8; margin: 0 0 1.5rem; }
+.ep-wrap { overflow-x: auto; }
+.ep-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--radius-lg); overflow: hidden; }
+.ep-table th { background: var(--gray-100, #f3f4f6); color: var(--gray-700, #374151); font-size: .85rem; font-weight: 800; padding: .75rem; text-align: right; border-bottom: 1px solid var(--gray-200, #e5e7eb); }
+.ep-table td { padding: .85rem .75rem; border-bottom: 1px solid var(--gray-200, #e5e7eb); vertical-align: top; font-size: .95rem; color: var(--gray-700, #374151); }
+.ep-table tr:last-child td { border-bottom: none; }
+.ep-n { font-weight: 800; color: var(--primary-700, #1d4ed8); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ep-title { font-weight: 800; color: var(--gray-900, #111827); display: block; margin-bottom: .25rem; }
+.ep-desc { font-size: .85rem; line-height: 1.8; color: var(--gray-600, #4b5563); }
+.ep-badge { display: inline-block; margin-top: .35rem; font-size: .72rem; background: #ede9fe; color: #6d28d9; border-radius: 999px; padding: .1rem .5rem; }
+.ep-dl { white-space: nowrap; }
+@media (max-width: 720px) { .ep-table th:nth-child(2), .ep-table td:nth-child(2) { display: none; } }
+</style>
+<div class="ep-hero"><h1>المحاسبة في كبسولة: فهرس الستين حلقة</h1><p>ستون حلقة، وكل حلقة معاها شيت إكسل جاهز للتحميل. الشيتات محمية المعادلات، وخلايا الإدخال الصفراء هي اللي تتكتب فيها.</p></div><p class="ep-note">الترتيب هنا هو ترتيب حلقات الخطة، والمرجع الثابت لكل حلقة هو اسمها الإنجليزي (slug) مش الرقم. اضغط «تحميل الشيت» عشان تنزّل ملف الحلقة مباشرة.</p><div class="ep-wrap"><table class="ep-table"><thead><tr><th style="width:70px">الحلقة</th><th>الموضوع</th><th style="width:150px">الملف</th></tr></thead><tbody>
+<tr><td class="ep-n">EP01</td><td><span class="ep-title">العهدة والسلف</span><span class="ep-desc">الفرق بين العهدة والسلف، وإزاي تسجلهم في الدفاتر من غير ما تخلط المصاريف بالمسحوبات الشخصية.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP01.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP02</td><td><span class="ep-title">مسحوبات المالك</span><span class="ep-desc">فلوس بتاخدها من الشركة لنفسك: امتى تبقى مسحوبات مش مصروف، وإزاي تفرقها عن المرتب.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP02.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP03</td><td><span class="ep-title">تحصيل العملاء</span><span class="ep-desc">كام يوم بتاخدها عشان تجمع فلوسك من العملاء، وإيه اللي بيطوّل الفترة دي.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP03.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP04</td><td><span class="ep-title">التسوية البنكية</span><span class="ep-desc">مطابقة كشف البنك بدفاترك كل شهر، ولقاء الفروق قبل ما تتحول لمشكلة.</span><span class="ep-badge">من إعداد عمر</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP04.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP05</td><td><span class="ep-title">الإيرادات المقدمة</span><span class="ep-desc">فلوس خدتها قبل ما تسلّم: امتى تبقى إيراد وامتى تبقى التزام عليك للعميل.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP05.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP06</td><td><span class="ep-title">مطابقة حساب المورد</span><span class="ep-desc">قارن كشف المورد بحسابك، وسجّل الفروق والخصومات قبل ما تدفع أي مليم.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP06.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP07</td><td><span class="ep-title">الديون المشكوك فيها</span><span class="ep-desc">عميل مش بيرد: إمتى تعمل مخصص للدين المشكوك فيه، وإمتى تشيله من الحسابات.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP07.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP08</td><td><span class="ep-title">نقطة التعادل</span><span class="ep-desc">كام وحدة تبيعها عشان تغطي مصاريفك، وتبدأ تربح من بعدها.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP08.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP09</td><td><span class="ep-title">رأس المال العامل</span><span class="ep-desc">الفلوس المحبوسة في المخزون والعملاء ناقص اللي عليك للموردين: الرقم اللي بيحدد سيولة شغلك.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP09.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP10</td><td><span class="ep-title">الإهلاك</span><span class="ep-desc">الأصل بيفقد قيمته مع الوقت: إزاي توزّع تكلفته على السنين بدل شهر واحد.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP10.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP11</td><td><span class="ep-title">الربح والكاش</span><span class="ep-desc">شركة رابحة ومفلسة في نفس الوقت: ليه الربح مش هو الكاش اللي في الدرج.</span><span class="ep-badge">من إعداد عمر</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP11.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP12</td><td><span class="ep-title">التدفق النقدي</span><span class="ep-desc">الفلوس داخلة وخارجة إمتى، مش الأرباح على الورق: قراءة بسيطة لقائمة التدفق النقدي.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP12.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP13</td><td><span class="ep-title">قائمة الدخل</span><span class="ep-desc">من الإيراد لصافي الربح في قائمة واحدة: كل سطر معناه إيه وبيتخصم من إيه.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP13.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP14</td><td><span class="ep-title">الخصم النقدي من المورد</span><span class="ep-desc">المورد بيقولك ادفع بدري وخد خصم: إزاي تحسبه وتقرر لو يستاهل.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP14.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP15</td><td><span class="ep-title">عائد الإعلان</span><span class="ep-desc">كل جنيه إعلان رجّعلك كام: حساب العائد الحقيقي بعد تكلفة المنتج مش على المبيعات بس.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP15.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP16</td><td><span class="ep-title">تسعير الدولار</span><span class="ep-desc">بتشتري بالدولار وتبيع بالجنيه: إزاي تحسب سعرك من غير ما تخسر مع حركة العملة.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP16.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP17</td><td><span class="ep-title">المصاريف الثابتة والمتغيرة</span><span class="ep-desc">إيه اللي بيمشي مع حجم البيع وإيه اللي ثابت كل شهر، وليه التفرقة بتغير قراراتك.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP17.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP18</td><td><span class="ep-title">المرتجعات والخصومات في القوائم</span><span class="ep-desc">المرتجع والخصم بيتخصموا من مين: طرحهم صح بيغير صورة مبيعاتك وأرباحك.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP18.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP19</td><td><span class="ep-title">تقفل المنتج الخسران؟</span><span class="ep-desc">منتج خسران على الورق: امتى تقفله وامتى تكمّل، والتكاليف اللي مش بتتشال لوحدها.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP19.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP20</td><td><span class="ep-title">تكلفة اكتساب العميل</span><span class="ep-desc">بتدفع كام عشان تجيب عميل جديد، وقارنه بالربح اللي بيجيبه على مدار التعامل.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP20.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP21</td><td><span class="ep-title">تكلفة ساعة الشغل (فريلانسر)</span><span class="ep-desc">الفريلانسر بيحسب سعره إزاي: ساعات قابلة للفوترة وتكاليفك السنوية، مش سعر السوق.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP21.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP22</td><td><span class="ep-title">تكلفة المنتج الكاملة</span><span class="ep-desc">تكلفة المنتج مش سعر الشراء بس: شحن وتخزين وتغليف وعمولات لازم تدخل في الحسبة.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP22.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP23</td><td><span class="ep-title">الخصم التجاري وأثره على الربح</span><span class="ep-desc">خصم ١٠٪ على السعر ممكن ياكل نص ربحك: احسب الأثر قبل ما توافق على الخصم.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP23.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP24</td><td><span class="ep-title">التكلفة الحدية: آخر وحدة بتتكلف كام</span><span class="ep-desc">آخر وحدة بتبيعها بتكلفك كام، وليه الرقم ده هو اللي يحدد تقبل الطلب الزيادة.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP24.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP25</td><td><span class="ep-title">ربحية الباقات</span><span class="ep-desc">الباقة بتبان أرخص للعميل: احسب هامش كل بند فيها قبل ما تحدد سعرها.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP25.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP26</td><td><span class="ep-title">ربحية قناة البيع (منصة أونلاين)</span><span class="ep-desc">البيع على منصة أونلاين بعد العمولة والشحن: القناة بترجّعلك ربح ولا بتشتغل للسوق بس.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP26.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP27</td><td><span class="ep-title">تكلفة المرتجعات</span><span class="ep-desc">المرتجع مش بس السعر اللي بترجعه: شحن وعكس شحن وتلف، وكل ده بيتخصم من ربحك.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP27.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP28</td><td><span class="ep-title">تصنّع ولا تشتري</span><span class="ep-desc">تعملها بنفسك ولا تشتريها جاهزة: قارن التكلفة الكاملة والوقت والطاقة المتاحة عندك.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP28.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP29</td><td><span class="ep-title">العمولة على المبيعات</span><span class="ep-desc">عمولة المندوب جزء من تكلفة البيع: إزاي تحسبها صح وتشوف أثرها على هامش كل صفقة.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP29.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP30</td><td><span class="ep-title">الشحن المجاني</span><span class="ep-desc">شحن مجاني فوق مبلغ معين: احسب من كام يبقى مدفوع من هامشك مش من جيبك.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP30.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP31</td><td><span class="ep-title">ربحية العميل</span><span class="ep-desc">مش كل عميل مربح: احسب إيراده ناقص تكاليف خدمته والمرتجعات والتحصيل قبل ما تصنّفه.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP31.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP32</td><td><span class="ep-title">جملة مقابل تجزئة</span><span class="ep-desc">تبيع جملة بربح أقل ولا تجزئة بتكلفة أعلى: مقارنة بالربح الصافي مش بالسعر.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP32.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP33</td><td><span class="ep-title">تكلفة الفرصة الضائعة (نسبة افتراضية)</span><span class="ep-desc">فلوس مشغولة في حاجة كان ممكن تكسب أكتر في حاجة تانية: تكلفة مش في الدفاتر.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP33.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP34</td><td><span class="ep-title">الطاقة الفاضية</span><span class="ep-desc">المصنع شغال بنص طاقته: تكلفة الطاقة الفاضية وإزاي تقرر تاخد طلبية بخصم ولا لأ.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP34.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP35</td><td><span class="ep-title">توزيع المصاريف الثابتة</span><span class="ep-desc">توزّع الإيجار والمرتبات على المنتجات إزاي، وليه التوزيع الغلط بيديك قرارات غلط.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP35.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP36</td><td><span class="ep-title">تكلفة الهالك</span><span class="ep-desc">اللي بيروح في الهالك والتلف: من فين بييجي في حساباتك وإزاي تقيسه وتقلله.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP36.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP37</td><td><span class="ep-title">تقدير مبيعات الشهر القادم</span><span class="ep-desc">تقدير مبيعات واقعي بدل التخمين: من تاريخ مبيعاتك والتزاماتك وتكرار شراء العملاء.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP37.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP38</td><td><span class="ep-title">نسبة تكلفة الخامات في المطعم</span><span class="ep-desc">تكلفة الخامات كنسبة من المبيعات: الرقم اللي بيقولك المطعم بيكسب ولا بيخسر في كل طبق.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP38.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP39</td><td><span class="ep-title">تكلفة الإعلان لكل بيعة</span><span class="ep-desc">الحملة جابت مبيعات كتير: بس كل بيعة كلفتك كام، وهل ده أقل من هامشك؟</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP39.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP40</td><td><span class="ep-title">رفع السعر 10%</span><span class="ep-desc">لو رفعت سعرك ١٠٪: إيه اللي يحصل للربح والمبيعات، والعميل هيستحمل ولا لأ.</span><span class="ep-badge">من إعداد عمر</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP40.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP41</td><td><span class="ep-title">فاتورة اتأخرت: تحصّل إزاي</span><span class="ep-desc">فاتورة عدّت ميعادها: خطوات عملية للمتابعة والتحصيل من غير ما تخسر العميل.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP41.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP42</td><td><span class="ep-title">العربون: إيراد ولا التزام</span><span class="ep-desc">عميل دفع عربون: ده إيراد ليك ولا فلوس لسه مش بتاعتك لحد التسليم؟</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP42.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP43</td><td><span class="ep-title">تكلفة البيع بالتقسيط</span><span class="ep-desc">البيع بالتقسيط بيبان أربح: احسب الفايدة والمخاطرة والوقت قبل ما تعلن السعر.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP43.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP44</td><td><span class="ep-title">الشيكات الآجلة: كاش ولا لأ</span><span class="ep-desc">شيك بتاريخ مستقبلي: امتى يتحسب كاش، وإيه اللي بيخلي الرقم في الدفاتر مظبوط.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP44.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP45</td><td><span class="ep-title">أوراق القبض وأوراق الدفع</span><span class="ep-desc">الشيكات والأوراق التجارية: تسجيلها كأوراق قبض أو دفع وتحصيلها في الميعاد.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP45.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP46</td><td><span class="ep-title">تكلفة المخزون الراكد</span><span class="ep-desc">بضاعة قاعدة من شهور: كام بتكلفك وهي واقفة، وامتى تقرر تصرفها بأقل من تكلفتها.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP46.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP47</td><td><span class="ep-title">حد إعادة الطلب</span><span class="ep-desc">امتى تطلب من المورد تاني: النقطة اللي لو نزل مخزونك تحتها تبقى مخاطرة.</span><span class="ep-badge">من إعداد عمر</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP47.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP48</td><td><span class="ep-title">كمية الطلب الاقتصادية</span><span class="ep-desc">كام تطلب في المرة: الرقم اللي يوازن بين تكلفة الطلب وتكلفة التخزين.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP48.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP49</td><td><span class="ep-title">مخزون الأمان</span><span class="ep-desc">مخزون زيادة للأيام اللي الطلب فيها أعلى من المتوقع أو المورد اتأخر: احسبه إزاي.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP49.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP50</td><td><span class="ep-title">جرد الأصول الثابتة</span><span class="ep-desc">عدّ الأصول اللي عندك فعلاً ومطابقتها بالدفاتر، وتسجيل الناقص والتالف بشكل صح.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP50.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP51</td><td><span class="ep-title">فترة استرداد الاستثمار</span><span class="ep-desc">الجهاز أو المشروع هيرجّع فلوسه في كام سنة: أبسط مقياس قبل ما تدفع.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP51.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP52</td><td><span class="ep-title">تكلفة التخزين</span><span class="ep-desc">المخزون بيكلفك وهو قاعد: مساحة وتأمين وتلف وفلوس محبوسة مش بتتحرك.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP52.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP53</td><td><span class="ep-title">الشراء بالجملة: وفّرت ولا حبست كاش</span><span class="ep-desc">خصم على كمية كبيرة مقابل كاش محبوس: احسب اللي كسبته واللي حبسته.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP53.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP54</td><td><span class="ep-title">تحليل الحساسية لو المبيعات نزلت 10%</span><span class="ep-desc">المبيعات نزلت ١٠٪: إيه اللي بيحصل لمصاريفك وربحك، ومين أول حاجة تتأثر.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP54.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP55</td><td><span class="ep-title">فجوة الكاش في مشروع جديد</span><span class="ep-desc">قبل ما تربح، في شهور بتصرف أكتر ما بتدخل: اعرف حجم الفجوة وجهز لها.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP55.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP56</td><td><span class="ep-title">قرض ولا شريك</span><span class="ep-desc">تمويل بفايدة ثابتة ولا شريك بياخد حصة: قارن التكلفة والسلطة على قراراتك.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP56.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP57</td><td><span class="ep-title">تكلفة القرض الحقيقية: فايدة ثابتة مقابل متناقصة</span><span class="ep-desc">الفايدة المعلنة مش دايماً اللي بتدفعها: الفرق بين الثابتة والمتناقصة وتكلفتك السنوية الحقيقية.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP57.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP58</td><td><span class="ep-title">تقسيط ولا كاش لماكينة</span><span class="ep-desc">ماكينة بالتقسيط ولا كاش: قارن إجمالي المدفوع بالتكلفة الحقيقية للكاش اللي هتسيبه.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP58.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP59</td><td><span class="ep-title">إيجار ولا شراء أصل</span><span class="ep-desc">تأجر الأصل ولا تشتريه: الكاش اللي هيخرج والالتزامات وملكية الأصل في الآخر.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP59.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+<tr><td class="ep-n">EP60</td><td><span class="ep-title">نسبة السيولة السريعة</span><span class="ep-desc">تقدر تسدد التزاماتك قصيرة الأجل من أصولك السريعة؟ النسبة اللي بتقولك قبل ما تقع.</span></td><td class="ep-dl"><a class="btn btn-gold btn-sm" href="downloads/episodes/EP60.xlsx" download><i class="fas fa-download"></i> تحميل الشيت</a></td></tr>
+</tbody></table></div>
+</div>
+<footer style="text-align:center; padding:2rem 1rem; color:var(--gray-500); font-size:0.85rem; border-top:1px solid var(--gray-200); margin-top:2rem;">
+<div>© 2026 كبسولة المحاسب - عمر البدري. جميع الحقوق محفوظة.</div>
+<div style="margin-top:0.5rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+<a href="about.html" style="color:var(--primary-600); text-decoration:none;">عن الموقع</a>
+<a href="contact.html" style="color:var(--primary-600); text-decoration:none;">تواصل معنا</a>
+<a href="changelog.html" style="color:var(--primary-600); text-decoration:none;">جديد الموقع</a>
+<a href="facebook-sheets.html" style="color:var(--primary-600); text-decoration:none;">شيتات فيسبوك</a>
+<a href="methodology.html" style="color:var(--primary-600); text-decoration:none;">منهجنا في المراجعة</a>
+<a href="privacy.html" style="color:var(--primary-600); text-decoration:none;">سياسة الخصوصية</a>
+<a href="terms.html" style="color:var(--primary-600); text-decoration:none;">الشروط والأحكام</a>
+</div>
+</footer></main>
+<!-- Command Palette -->
+<div class="command-palette-overlay">
+<div class="command-palette">
+<div class="command-input-wrapper">
+<i class="fas fa-search"></i>
+<input autocomplete="off" class="command-input" placeholder="ابحث عن أي شيء..." type="text"/>
+<kbd class="command-kbd">ESC</kbd>
+</div>
+<div class="command-results">
+<div class="command-section"><div class="command-item" data-href="start-here.html"><i class="fas fa-route"></i><div class="command-item-info"><h4>ابدأ من هنا</h4><p>مسار للتعلم أو لفهم أرقام مشروعك</p></div></div><div class="command-item" data-href="projects.html"><i class="fas fa-briefcase"></i><div class="command-item-info"><h4>قسم المشاريع</h4><p>دراسات جدوى تعليمية ومصادر وافتراضات معلنة</p></div></div>
+<div class="command-section-title">الصفحات</div>
+<div class="command-item selected" data-href="index.html">
+<i class="fas fa-home blue"></i>
+<div class="command-item-info">
+<h4>الرئيسية</h4>
+<p>الصفحة الرئيسية</p>
+</div>
+<span class="command-item-shortcut">⌘H</span>
+</div>
+<div class="command-item" data-href="downloads.html">
+<i class="fas fa-download green"></i>
+<div class="command-item-info">
+<h4>التحميلات</h4>
+<p>109 برامج Excel مجانية، ولكل برنامج ملف مثال وملف فارغ</p>
+</div>
+</div>
+<div class="command-item" data-href="blog.html">
+<i class="fas fa-blog gold"></i>
+<div class="command-item-info">
+<h4>المدونة</h4>
+<p>مقالات ونصائح</p>
+</div>
+</div><div class="command-item" data-href="calculators.html">
+<i class="fas fa-calculator gold"></i>
+<div class="command-item-info">
+<h4>حاسبات سريعة</h4>
+<p>مرتبات وقيمة مضافة وإهلاك</p>
+</div>
+</div>
+<div class="command-item" data-href="letters.html">
+<i class="fas fa-file-signature red"></i>
+<div class="command-item-info">
+<h4>مولّد الخطابات</h4>
+<p>مطابقات ومطالبات ومحاضر جاهزة للطباعة</p>
+</div>
+</div>
+<div class="command-item" data-href="tax-codes.html"><i class="fas fa-scale-balanced"></i><div class="command-item-info"><div class="command-item-title">دليل المعاملة الضريبية</div><div class="command-item-desc">ابحث عن معاملة أي سلعة أو خدمة</div></div>
+<div class="command-item" data-href="tax-calendar.html"><i class="fas fa-calendar-days"></i><div class="command-item-info"><div class="command-item-title">التقويم الضريبي 2026</div><div class="command-item-desc">مواعيد الإقرارات والتوريدات بعداد تنازلي</div></div>
+<div class="command-item" data-href="financial-analyzer.html"><i class="fas fa-chart-pie"></i><div class="command-item-info"><div class="command-item-title">محلل القوائم المالية</div><div class="command-item-desc">من ميزان المراجعة إلى قائمة الدخل والنسب</div></div></div>
+<div class="command-item" data-href="tafqit.html"><i class="fas fa-money-check"></i><div class="command-item-info"><div class="command-item-title">تفقيط المبالغ</div><div class="command-item-desc">تحويل الأرقام إلى كلمات عربية</div></div></div>
+<div class="command-item" data-href="saudi-zakat-calculator.html"><i class="fas fa-coins"></i><div class="command-item-info"><div class="command-item-title">حاسبة زكاة المنشآت</div><div class="command-item-desc">الوعاء الزكوي والزكاة المستحقة وفق لائحة زاتكا</div></div></div>
+<div class="command-item" data-href="invoice-maker.html"><i class="fas fa-file-invoice"></i><div class="command-item-info"><div class="command-item-title">منشئ الفواتير وعروض الأسعار</div><div class="command-item-desc">فاتورة احترافية جاهزة للطباعة</div></div></div>
+<div class="command-item" data-href="quiz.html"><i class="fas fa-graduation-cap"></i><div class="command-item-info"><div class="command-item-title">بنك أسئلة المحاسبة</div><div class="command-item-desc">اختبر نفسك مع شرح لكل إجابة</div></div></div>
+<div class="command-item" data-href="closing-checklist.html"><i class="fas fa-list-check"></i><div class="command-item-info"><div class="command-item-title">قائمة الإقفال الشهري</div><div class="command-item-desc">خطوات إقفال الشهر مرتبة وقابلة للطباعة</div></div></div>
+<div class="command-item" data-href="financial-health.html"><i class="fas fa-heart-pulse"></i><div class="command-item-info"><div class="command-item-title">مقياس الصحة المالية</div><div class="command-item-desc">قيّم ممارساتك في 10 أسئلة</div></div></div></div></div>
+<div class="command-item" data-href="changelog.html"><i class="fas fa-bullhorn"></i><div class="command-item-info"><div class="command-item-title">جديد الموقع</div><div class="command-item-desc">آخر الإضافات والتحديثات</div></div></div>
+</div>
+<div class="command-section">
+<div class="command-section-title">الخدمات</div>
+<div class="command-item" data-href="downloads.html">
+<i class="fas fa-file-excel green"></i>
+<div class="command-item-info">
+<h4>برامج الحسابات</h4>
+<p>109 برامج Excel مجانية، ولكل برنامج ملف مثال وملف فارغ</p>
+</div>
+</div>
+</div>
+<div class="command-section">
+<div class="command-section-title">الدعم</div>
+<div class="command-item" data-href="contact.html">
+<i class="fas fa-envelope red"></i>
+<div class="command-item-info">
+<h4>تواصل معنا</h4>
+<p>مساعدة واستفسارات</p>
+</div>
+</div>
+<div class="command-item" data-href="about.html">
+<i class="fas fa-info-circle blue"></i>
+<div class="command-item-info">
+<h4>عنّا</h4>
+<p>من نحن ورؤيتنا</p>
+</div>
+</div>
+</div>
+</div>
+<div class="command-footer">
+<span><kbd>↑↓</kbd> للتنقل</span>
+<span><kbd>Enter</kbd> للاختيار</span>
+<span><kbd>ESC</kbd> للإغلاق</span>
+</div>
+</div>
+</div>
+<script src="js/app.js"></script>
+<script src="assets/js/share-bar.js" defer></script>
+</body>
+</html>
