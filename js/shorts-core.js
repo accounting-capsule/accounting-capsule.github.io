@@ -12,5 +12,42 @@ function analyze(text,duration=30,wpm=170){
  const lastWords=new Set(words(norm(last))),shared=[...new Set(words(norm(first)).filter(w=>w.length>2&&!stop.has(w)&&!/^\p{N}/u.test(w)&&lastWords.has(w)))];
  return {lines,total,target,seconds:elapsed,delta:Math.abs(target-total),verdict:!total?'empty':Math.abs(difference)<=duration*.07?'ok':difference>0?'long':'short',shared,open:lines.length>1&&!/[.!؟?،,؛;:…][^\p{L}\p{N}]*$/u.test(last),first,last};
 }
-const api={words,norm,analyze};if(typeof module!=='undefined')module.exports=api;else root.Shorts=api;
+function buildRephrasePrompt(a,raw,duration,wpm){
+ const problems=[];
+ if(a.verdict==='long')problems.push(`النص أطول من المدة المستهدفة: ${a.total} كلمة ≈ ${a.seconds.toFixed(1)} ثانية، والمدة المستهدفة ${duration} ثانية. الزيادة نحو ${a.delta} كلمة.`);
+ else if(a.verdict==='short')problems.push(`النص أقصر من المدة المستهدفة: ${a.total} كلمة ≈ ${a.seconds.toFixed(1)} ثانية، والمدة المستهدفة ${duration} ثانية. النقص نحو ${a.delta} كلمة.`);
+ else problems.push(`طول النص قريب من المدة المستهدفة: ${a.total} كلمة ≈ ${a.seconds.toFixed(1)} ثانية لمدة ${duration} ثانية.`);
+ if(a.lines[0]&&a.lines[0].hook)problems.push(`الافتتاحية أطول من ثانية: ${a.lines[0].count} كلمة ≈ ${a.lines[0].seconds.toFixed(1)} ثانية.`);
+ if(a.open)problems.push('آخر سطر لا ينتهي بعلامة إقفال (نقطة أو علامة استفهام)، فالنهاية تبدو مقطوعة.');
+ if(!a.shared.length)problems.push('لا توجد كلمات مشتركة بين البداية والنهاية، فالنهاية لا تعود إلى بداية السكريبت.');
+ else problems.push(`كلمات مشتركة بين البداية والنهاية: ${a.shared.join('، ')}. يجب أن تعود النهاية إليها.`);
+ const longLines=a.lines.filter(l=>l.long).length,shortLines=a.lines.filter(l=>l.short).length;
+ if(longLines)problems.push(`عدد الجمل الأطول من ١٤ كلمة: ${longLines}.`);
+ if(shortLines)problems.push(`عدد الأسطر الأقل من ٣ كلمات: ${shortLines}.`);
+ const out=[];
+ out.push('أنت مساعد متخصص في كتابة سكريبتات الفيديو القصير بالعربية.');
+ out.push('');
+ out.push(`المهمة: أعد صياغة السكريبت التالي ليكون فيديو مدته ${duration} ثانية بسرعة إلقاء تقديرية ${wpm} كلمة في الدقيقة، مع إصلاح المشاكل المرصودة أدناه فقط.`);
+ out.push('');
+ out.push('المشاكل المرصودة:');
+ problems.forEach((t,i)=>out.push(`${i+1}) ${t}`));
+ out.push('');
+ out.push('قواعد إلزامية:');
+ out.push('• لا تغيّر أي رقم أو مبلغ أو نسبة أو تاريخ أو اسم أو معلومة في النص. انقلها كما هي حرفيًا وبنفس الصيغة الرقمية.');
+ out.push('• لا تحذف معلومة، ولا تُضف معلومة أو ادعاءً جديدًا.');
+ out.push('• حافظ على الموضوع والجمهور واللهجة كما هي في النص الأصلي.');
+ out.push('• أول جملة هي الهوك: تُقال في الثانية الأولى، ولا تزيد على ١٠ كلمات، وتبدأ من الفكرة مباشرة بلا مقدمة.');
+ out.push('• النهاية تعود إلى فكرة البداية أو تكرر كلماتها، وتنتهي بعلامة إقفال واضحة.');
+ out.push(`• الطول المطلوب: نحو ${a.target} كلمة (بهامش ٧٪).`);
+ out.push('• سطر واحد لكل جملة، بلا عناوين ولا شرح ولا تعليقات.');
+ out.push('');
+ out.push('المخرجات: السكريبت الجديد فقط، سطر واحد لكل جملة، ثم سطر أخير بالصيغة: عدد الكلمات: <الرقم>.');
+ out.push('');
+ out.push('النص الأصلي كما هو:');
+ out.push('<<<');
+ out.push(raw.replace(/\s+$/,''));
+ out.push('>>>');
+ return out.join('\n');
+}
+const api={words,norm,analyze,buildRephrasePrompt};if(typeof module!=='undefined')module.exports=api;else root.Shorts=api;
 })(globalThis);
