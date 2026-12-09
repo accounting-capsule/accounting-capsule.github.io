@@ -3164,5 +3164,49 @@
     "الحاسبات المحاسبية السريعة"
    ]
   ]
+ },
+ "ifrs1-first-time-adoption": {
+  "a": [
+   [
+    "ias34-interim-financial-reporting",
+    "التقرير المرحلي: نصف سنة مش سنة مقسومة على اتنين"
+   ],
+   [
+    "ifrs18-income-statement-categories",
+    "IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027"
+   ],
+   [
+    "ias10-events-after-reporting-period",
+    "أحداث بعد نهاية السنة: ما تعدّله وما تُفصح عنه فقط"
+   ]
+  ],
+  "t": [
+   [
+    "downloads.html",
+    "تحميلات محاسبية: شيتات إكسل وبرامج"
+   ]
+  ]
+ },
+ "ias34-interim-financial-reporting": {
+  "a": [
+   [
+    "ifrs1-first-time-adoption",
+    "أول تطبيق للمعايير الدولية: التاريخ الذي تُحسب منه كل الأرقام"
+   ],
+   [
+    "ifrs18-operating-profit-subtotals",
+    "نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18"
+   ],
+   [
+    "ias12-deferred-tax-temporary-differences",
+    "الضريبة المؤجلة: لماذا تدفع ضريبة على ربح لم تربحه بعد؟"
+   ]
+  ],
+  "t": [
+   [
+    "downloads.html",
+    "تحميلات محاسبية: شيتات إكسل وبرامج"
+   ]
+  ]
  }
 }
