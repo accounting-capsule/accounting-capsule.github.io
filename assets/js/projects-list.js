@@ -8,7 +8,8 @@
     { t: 'طباعة مجات وتيشيرتات حسب الطلب', u: 'projects/printing-mugs-tshirts.html' },
     { t: 'حلويات منزلية بالطلب', u: 'projects/home-desserts.html' },
     { t: 'تعبئة وبيع البهارات', u: 'projects/spices-packaging.html' },
-    { t: 'صيانة الموبايل', u: 'projects/mobile-repair.html' }
+    { t: 'صيانة الموبايل', u: 'projects/mobile-repair.html' },
+    { t: 'ورشة تعديلات وخياطة', u: 'projects/alterations-sewing.html' }
   ];
   var cs = document.currentScript;
   var base = cs && cs.src ? cs.src.replace(/assets\/js\/projects-list\.js.*$/, '') : '/';
