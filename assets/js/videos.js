@@ -9,7 +9,7 @@
     'dl:tools-f06-customers-example': '',
     'dl:tools-f07-suppliers-example': '',
     'dl:tools-f08-fixedassets-example': '',
-    'dl:tools-f09-payroll-example': '',
+    'dl:tools-f09-payroll-example': { file: 'downloads/videos/payroll-example.mp4' },
     'dl:tools-f10-wht-example': '',
     'dl:tools-f11-vat-example': '',
     'dl:tools-f12-kpi-example': '',
