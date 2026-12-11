@@ -13,7 +13,7 @@
     'dl:tools-f10-wht-example': '',
     'dl:tools-f11-vat-example': '',
     'dl:tools-f12-kpi-example': '',
-    'dl:tools-accounting-cycle-with-example': '',
+    'dl:tools-accounting-cycle-with-example': { file: 'downloads/videos/accounting-cycle-with-example.mp4' },
     'dl:tools-contracting-company-accounting-v2': '',
     'dl:tools-hospital-accounting-blank': '',
     'dl:ratios-large-companies': '',
