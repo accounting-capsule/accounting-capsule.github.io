@@ -8,7 +8,7 @@
     'dl:contracting-company-accounting': { file: 'downloads/videos/contracting-company-accounting.mp4' },
     'dl:tools-f06-customers-example': { file: 'downloads/videos/customers-example.mp4' },
     'dl:tools-f07-suppliers-example': { file: 'downloads/videos/suppliers-example.mp4' },
-    'dl:tools-f08-fixedassets-example': '',
+    'dl:tools-f08-fixedassets-example': { file: 'downloads/videos/fixedassets-example.mp4' },
     'dl:tools-f09-payroll-example': { file: 'downloads/videos/payroll-example.mp4' },
     'dl:tools-f10-wht-example': '',
     'dl:tools-f11-vat-example': { file: 'downloads/videos/vat-example.mp4' },
