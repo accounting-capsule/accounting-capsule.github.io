@@ -17,6 +17,7 @@
     'dl:tools-contracting-company-accounting-v2': '',
     'dl:tools-hospital-accounting-blank': '',
     'dl:ratios-large-companies': '',
+    'dl:analysis-financial-statements': '',
     'dl:bank-reconciliation-tool': { file: 'downloads/videos/bank-reconciliation-tool.mp4', poster: 'downloads/videos/posters/bank-reconciliation-tool.jpg' },
     'dl:expenses-sheet': { file: 'downloads/videos/expenses-sheet.mp4', poster: 'downloads/videos/posters/expenses-sheet.jpg' },
     'dl:inventory-sheet': '',
