@@ -21,6 +21,7 @@
     'dl:expenses-sheet': '',
     'dl:inventory-sheet': '',
     'dl:contracting-project-cost': '',
+    'dl:restaurant-operations': '',
     // function sheets on downloads.html
     'fn:vlookup': { url: 'https://youtu.be/WgBax5BxBlY', start: 1 },
     'fn:sumif': { url: 'https://youtu.be/iQPr2Z19QIM', start: 1 },
