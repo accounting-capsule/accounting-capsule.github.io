@@ -21,7 +21,7 @@
     'dl:expenses-sheet': { file: 'downloads/videos/expenses-sheet.mp4', poster: 'downloads/videos/posters/expenses-sheet.jpg' },
     'dl:inventory-sheet': '',
     'dl:contracting-project-cost': '',
-    'dl:restaurant-operations': '',
+    'dl:restaurant-operations': { file: 'downloads/videos/restaurant-operations.mp4', poster: 'downloads/videos/posters/restaurant-operations.jpg' },
     // function sheets on downloads.html
     'fn:vlookup': { url: 'https://youtu.be/WgBax5BxBlY', start: 1 },
     'fn:sumif': { url: 'https://youtu.be/iQPr2Z19QIM', start: 1 },
