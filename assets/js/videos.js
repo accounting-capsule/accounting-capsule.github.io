@@ -18,7 +18,7 @@
     'dl:tools-hospital-accounting-blank': '',
     'dl:ratios-large-companies': '',
     'dl:bank-reconciliation-tool': { file: 'downloads/videos/bank-reconciliation-tool.mp4' },
-    'dl:expenses-sheet': '',
+    'dl:expenses-sheet': { file: 'downloads/videos/expenses-sheet.mp4' },
     'dl:inventory-sheet': '',
     'dl:contracting-project-cost': '',
     'dl:restaurant-operations': '',
