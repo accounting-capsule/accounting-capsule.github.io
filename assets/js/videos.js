@@ -17,6 +17,19 @@
     'dl:tools-contracting-company-accounting-v2': '',
     'dl:tools-hospital-accounting-blank': '',
     'dl:ratios-large-companies': '',
+    // function sheets on downloads.html
+    'fn:vlookup': { url: 'https://youtu.be/WgBax5BxBlY', start: 1 },
+    'fn:sumif': { url: 'https://youtu.be/iQPr2Z19QIM', start: 1 },
+    'fn:if': { url: 'https://youtu.be/vLm-RvP-p8I', start: 1 },
+    'fn:iferror': { url: 'https://youtu.be/XyILszyWj-A', start: 1 },
+    'fn:indexmatch': { url: 'https://youtu.be/etp7fHMyFT8', start: 1 },
+    'fn:maxifs': { url: 'https://youtu.be/bmfhrlu6syk', start: 1 },
+    'fn:sumproduct': { url: 'https://youtu.be/AwhugD5IYMQ', start: 1 },
+    'fn:xlookup': { url: 'https://youtu.be/7dFT96tGDYg', start: 1 },
+    'fn:subtotal': { url: 'https://youtu.be/GHEsb5vMqM8', start: 1 },
+    'fn:countifs': { url: 'https://youtu.be/EEPpRjon13g', start: 1 },
+    'fn:dollar': { url: 'https://youtu.be/Iazzj7DH6FE', start: 1 },
+    'fn:texttocolumns': { url: 'https://youtu.be/nZ35TN8UBzc', start: 1 },
     // facebook-sheets page
     'fb:sumifs-sales': { url: 'https://youtu.be/hN1zTTvioSg', start: 1 },
     // project study pages (kept here so one map covers the whole site)
