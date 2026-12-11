@@ -17,7 +17,7 @@
     'dl:tools-contracting-company-accounting-v2': '',
     'dl:tools-hospital-accounting-blank': '',
     'dl:ratios-large-companies': '',
-    'dl:bank-reconciliation-tool': '',
+    'dl:bank-reconciliation-tool': { file: 'downloads/videos/bank-reconciliation-tool.mp4' },
     'dl:expenses-sheet': '',
     'dl:inventory-sheet': '',
     'dl:contracting-project-cost': '',
