@@ -5,7 +5,7 @@
   // placeholder under it turns into a player. An empty slot keeps the "قريبًا" text exactly as written.
   var VIDEOS = {
     // download cards on downloads.html
-    'dl:contracting-company-accounting': '',
+    'dl:contracting-company-accounting': { file: 'downloads/videos/contracting-company-accounting.mp4' },
     'dl:tools-f06-customers-example': '',
     'dl:tools-f07-suppliers-example': '',
     'dl:tools-f08-fixedassets-example': '',
@@ -53,6 +53,13 @@
   function mount(el, slot) {
     var v = VIDEOS[slot];
     var url = typeof v === 'string' ? v : (v && v.url) || '';
+    var file = (typeof v === 'object' && v && v.file) || '';
+    if (file) {
+      el.innerHTML = '<div style="max-width:100%;margin:.5rem 0"><video controls preload="metadata" playsinline style="width:100%;border-radius:10px;background:#000" src="' + file + '"></video>' +
+        '<a href="' + file + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:.35rem;font-size:.85rem;color:#1d4ed8">افتح الفيديو في تاب جديد</a></div>';
+      el.classList.remove('soon');
+      return;
+    }
     var vertical = typeof v === 'object' && v && v.vertical;
     var vid = id(url);
     if (!vid) return;
