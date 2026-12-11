@@ -6,7 +6,7 @@
   var VIDEOS = {
     // download cards on downloads.html
     'dl:contracting-company-accounting': { file: 'downloads/videos/contracting-company-accounting.mp4' },
-    'dl:tools-f06-customers-example': '',
+    'dl:tools-f06-customers-example': { file: 'downloads/videos/customers-example.mp4' },
     'dl:tools-f07-suppliers-example': '',
     'dl:tools-f08-fixedassets-example': '',
     'dl:tools-f09-payroll-example': { file: 'downloads/videos/payroll-example.mp4' },
