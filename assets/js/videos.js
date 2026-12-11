@@ -47,7 +47,7 @@
     var ratio = vertical ? '9 / 16' : '16 / 9';
     var maxw = vertical ? '320px' : '100%';
     el.innerHTML = '<div style="max-width:' + maxw + ';margin:.5rem 0"><div style="position:relative;width:100%;aspect-ratio:' + ratio + ';border-radius:10px;overflow:hidden;background:#000">' +
-      '<iframe src="https://www.youtube-nocookie.com/embed/' + vid + '" title="فيديو الشرح" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>' +
+      '<iframe src="https://www.youtube-nocookie.com/embed/' + vid + (start ? '?start=' + start : '') + '" title="فيديو الشرح" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>' +
       '</div><a href="' + url + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:.35rem;font-size:.85rem;color:#1d4ed8">افتح الفيديو على يوتيوب</a></div>';
     el.classList.remove('soon');
   }
