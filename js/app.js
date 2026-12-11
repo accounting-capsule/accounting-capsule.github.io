@@ -963,6 +963,14 @@ if (location.hostname === 'accounting-capsule.github.io') {
                 }
             }
         }
+        // The download button itself: counts a press even when the file is generated in the page (blob) and no file URL is opened.
+        var dlBtn = e.target.closest && e.target.closest('.download-card a, .download-card button, [data-download], a[download]');
+        if (dlBtn) {
+            var dlFile = '';
+            var dlHref = dlBtn.getAttribute && dlBtn.getAttribute('href');
+            if (dlHref) { try { dlFile = new URL(dlHref, location.href).pathname.split('/').pop(); } catch (x) { dlFile = ''; } }
+            gcEvent('dlbtn:' + (dlFile || path), false);
+        }
         // First use of a tool (button click outside navigation chrome).
         var btn = e.target.closest && e.target.closest('button');
         if (btn && !btn.closest('header, nav, footer, .command-palette, #wa-float')) gcEvent('tool-use:' + path, true);
