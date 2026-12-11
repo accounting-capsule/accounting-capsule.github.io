@@ -1,0 +1,61 @@
+(function () {
+  'use strict';
+  // One place for every explainer video on the site.
+  // Fill a slot with a YouTube link (or { url: '...', vertical: true } for a 9:16 clip) and the
+  // placeholder under it turns into a player. An empty slot keeps the "قريبًا" text exactly as written.
+  var VIDEOS = {
+    // download cards on downloads.html
+    'dl:contracting-company-accounting': '',
+    'dl:tools-f06-customers-example': '',
+    'dl:tools-f07-suppliers-example': '',
+    'dl:tools-f08-fixedassets-example': '',
+    'dl:tools-f09-payroll-example': '',
+    'dl:tools-f10-wht-example': '',
+    'dl:tools-f11-vat-example': '',
+    'dl:tools-f12-kpi-example': '',
+    'dl:tools-accounting-cycle-with-example': '',
+    'dl:tools-contracting-company-accounting-v2': '',
+    'dl:tools-hospital-accounting-blank': '',
+    'dl:ratios-large-companies': '',
+    // project study pages (kept here so one map covers the whole site)
+    'prj:coffee-vending:study': { url: 'https://www.youtube.com/shorts/W4b27ZYGQ54', vertical: true },
+    'prj:coffee-vending:excel': '',
+    'prj:laundry-delivery:study': '',
+    'prj:laundry-delivery:excel': '',
+    'prj:mobile-accessories-store:study': '',
+    'prj:mobile-accessories-store:excel': '',
+    'prj:printing-mugs-tshirts:study': '',
+    'prj:printing-mugs-tshirts:excel': '',
+    'prj:home-desserts:study': '',
+    'prj:home-desserts:excel': '',
+    'prj:spices-packaging:study': '',
+    'prj:spices-packaging:excel': ''
+  };
+  function id(u) {
+    var m = /(?:v=|youtu\.be\/|\/shorts\/|\/embed\/)([A-Za-z0-9_-]{11})/.exec(u || '');
+    return m ? m[1] : '';
+  }
+  function mount(el, slot) {
+    var v = VIDEOS[slot];
+    var url = typeof v === 'string' ? v : (v && v.url) || '';
+    var vertical = typeof v === 'object' && v && v.vertical;
+    var vid = id(url);
+    if (!vid) return;
+    var ratio = vertical ? '9 / 16' : '16 / 9';
+    var maxw = vertical ? '320px' : '100%';
+    el.innerHTML = '<div style="max-width:' + maxw + ';margin:.5rem 0"><div style="position:relative;width:100%;aspect-ratio:' + ratio + ';border-radius:10px;overflow:hidden;background:#000">' +
+      '<iframe src="https://www.youtube-nocookie.com/embed/' + vid + '" title="فيديو الشرح" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>' +
+      '</div><a href="' + url + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:.35rem;font-size:.85rem;color:#1d4ed8">افتح الفيديو على يوتيوب</a></div>';
+    el.classList.remove('soon');
+  }
+  function run() {
+    var nodes = document.querySelectorAll('[data-video-slot]');
+    for (var i = 0; i < nodes.length; i++) {
+      var slot = nodes[i].getAttribute('data-video-slot');
+      if (slot && VIDEOS.hasOwnProperty(slot)) mount(nodes[i], slot);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+  window.KB_VIDEOS = VIDEOS;
+})();
