@@ -17,6 +17,8 @@
     'dl:tools-contracting-company-accounting-v2': '',
     'dl:tools-hospital-accounting-blank': '',
     'dl:ratios-large-companies': '',
+    // facebook-sheets page
+    'fb:sumifs-sales': { url: 'https://youtu.be/hN1zTTvioSg', start: 1 },
     // project study pages (kept here so one map covers the whole site)
     'prj:coffee-vending:study': { url: 'https://www.youtube.com/shorts/W4b27ZYGQ54', vertical: true },
     'prj:coffee-vending:excel': '',
@@ -41,6 +43,7 @@
     var vertical = typeof v === 'object' && v && v.vertical;
     var vid = id(url);
     if (!vid) return;
+    var start = (typeof v === 'object' && v && v.start) || 0;
     var ratio = vertical ? '9 / 16' : '16 / 9';
     var maxw = vertical ? '320px' : '100%';
     el.innerHTML = '<div style="max-width:' + maxw + ';margin:.5rem 0"><div style="position:relative;width:100%;aspect-ratio:' + ratio + ';border-radius:10px;overflow:hidden;background:#000">' +
