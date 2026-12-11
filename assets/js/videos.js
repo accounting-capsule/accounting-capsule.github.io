@@ -17,6 +17,10 @@
     'dl:tools-contracting-company-accounting-v2': '',
     'dl:tools-hospital-accounting-blank': '',
     'dl:ratios-large-companies': '',
+    'dl:bank-reconciliation-tool': '',
+    'dl:expenses-sheet': '',
+    'dl:inventory-sheet': '',
+    'dl:contracting-project-cost': '',
     // function sheets on downloads.html
     'fn:vlookup': { url: 'https://youtu.be/WgBax5BxBlY', start: 1 },
     'fn:sumif': { url: 'https://youtu.be/iQPr2Z19QIM', start: 1 },
