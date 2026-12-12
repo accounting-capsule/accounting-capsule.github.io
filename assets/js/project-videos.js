@@ -27,10 +27,12 @@
   }
   // lazy player: only the thumbnail loads with the page, the iframe is created on click
   function facade(id, label, vertical) {
+    // aspect-ratio, not padding-top: a percentage padding resolves against the parent box,
+    // which stretched the vertical player to the full card width (320x1216 instead of 320x569)
     var wrap = vertical
-      ? 'position:relative;width:100%;max-width:320px;margin:.6rem auto 0;height:0;padding-top:177.78%;'
+      ? 'position:relative;width:100%;max-width:320px;margin:.6rem auto 0;aspect-ratio:9 / 16;'
         + 'border-radius:10px;overflow:hidden;background:#000'
-      : 'position:relative;width:100%;max-width:100%;margin:.6rem 0 0;height:0;padding-top:56.25%;'
+      : 'position:relative;width:100%;max-width:100%;margin:.6rem 0 0;aspect-ratio:16 / 9;'
         + 'border-radius:10px;overflow:hidden;background:#000';
     var img = 'position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;object-fit:cover';
     var btn = 'position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;border:0;padding:0;margin:0;'
