@@ -8,7 +8,9 @@
     'mobile-accessories-store': { study: '', excel: '' },
     'printing-mugs-tshirts': { study: '', excel: '' },
     'home-desserts': { study: '', excel: '' },
-    'spices-packaging': { study: '', excel: '' }
+    'spices-packaging': { study: '', excel: '' },
+    'alterations-sewing': { study: '', excel: '' },
+    'mobile-repair': { study: '', excel: '' }
   };
   var LABELS = { study: 'فيديو شرح الدراسة', excel: 'فيديو شرح ملف Excel' };
   var BOX = 'flex:1 1 240px;min-width:0;border:1px solid #d5dde5;border-radius:10px;padding:.9rem 1rem;background:#fff';

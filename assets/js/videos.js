@@ -38,19 +38,7 @@
     'fn:texttocolumns': { url: 'https://youtu.be/nZ35TN8UBzc', start: 1 },
     // facebook-sheets page
     'fb:sumifs-sales': { url: 'https://youtu.be/hN1zTTvioSg', start: 1 },
-    // project study pages (kept here so one map covers the whole site)
-    'prj:coffee-vending:study': { url: 'https://www.youtube.com/shorts/W4b27ZYGQ54', vertical: true },
-    'prj:coffee-vending:excel': '',
-    'prj:laundry-delivery:study': '',
-    'prj:laundry-delivery:excel': '',
-    'prj:mobile-accessories-store:study': '',
-    'prj:mobile-accessories-store:excel': '',
-    'prj:printing-mugs-tshirts:study': '',
-    'prj:printing-mugs-tshirts:excel': '',
-    'prj:home-desserts:study': '',
-    'prj:home-desserts:excel': '',
-    'prj:spices-packaging:study': '',
-    'prj:spices-packaging:excel': ''
+    // project study pages use assets/js/project-videos.js, not this map
   };
   function id(u) {
     var m = /(?:v=|youtu\.be\/|\/shorts\/|\/embed\/)([A-Za-z0-9_-]{11})/.exec(u || '');
