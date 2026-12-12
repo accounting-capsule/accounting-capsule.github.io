@@ -56,3 +56,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://accounting-capsule.github.io/sitemap.xml
+Sitemap: https://accounting-capsule.github.io/sitemap2.xml
