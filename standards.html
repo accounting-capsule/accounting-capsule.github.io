@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; script-src 'self' https://gc.zgo.at 'sha256-AON1W0YPyseLo2HgLt93ri7yv9hl/J3IMsnw9s5rp6o='"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مكتبة معايير المحاسبة: الإطار المفاهيمي وIAS وIFRS بالعربي | كبسولة المحاسب</title>
+<meta content="فهرس عربي لكل معايير المحاسبة الدولية: الإطار المفاهيمي للتقارير المالية، ومعايير IAS، ومعايير IFRS، بالاسم العربي والإنجليزي، مع لينك لشرح كل معيار على الموقع ولصفحه الرسمية على موقع مؤسسة IFRS." name="description"/>
+<link href="https://accounting-capsule.github.io/standards.html" rel="canonical"/>
+<meta content="ar_AR" property="og:locale"/>
+<meta content="كبسولة المحاسب" property="og:site_name"/>
+<meta content="مكتبة معايير المحاسبة: الإطار المفاهيمي وIAS وIFRS بالعربي | كبسولة المحاسب" property="og:title"/>
+<meta content="فهرس عربي لكل معايير المحاسبة الدولية بالاسم العربي والإنجليزي، مع لينك لشرح كل معيار على الموقع وللمصدر الرسمي على موقع مؤسسة IFRS." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://accounting-capsule.github.io/standards.html" property="og:url"/>
+<meta content="https://accounting-capsule.github.io/assets/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"/>
+<meta content="#0a1628" name="theme-color"/>
+<link href="css/fonts.css" rel="stylesheet"/>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/layout.css" rel="stylesheet"/>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "مكتبة معايير المحاسبة",
+        "url": "https://accounting-capsule.github.io/standards.html",
+        "inLanguage": "ar",
+        "description": "فهرس عربي لمعايير المحاسبة الدولية: الإطار المفاهيمي وIAS وIFRS، بالاسم العربي والإنجليزي، مع شرح مبسط لكل معيار على الموقع ولينك للمصدر الرسمي.",
+        "isPartOf": { "@type": "WebSite", "name": "كبسولة المحاسب", "url": "https://accounting-capsule.github.io/" },
+        "about": "المعايير الدولية للتقرير المالي"
+    }
+    </script>
+<style>
+        .std-hero {
+            background: linear-gradient(135deg, var(--primary-700), var(--primary-900));
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+        .std-hero h1 { color: white; font-size: 1.75rem; font-weight: 900; margin-bottom: 0.65rem; }
+        .std-hero p { color: rgba(255,255,255,0.87); font-size: 0.98rem; line-height: 1.9; margin: 0; }
+        .std-hero p + p { margin-top: 0.55rem; }
+        .std-stats { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 1.25rem 0 0; }
+        .std-stat {
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.24);
+            border-radius: var(--radius-md);
+            padding: 0.55rem 0.95rem;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+        .std-stat b { display: block; font-size: 1.25rem; font-weight: 900; }
+
+        .std-note {
+            background: #eff6ff;
+            border: 2px solid #3b82f6;
+            border-radius: 12px;
+            padding: 0.9rem 1.1rem;
+            margin: 0 0 1.35rem;
+            font-size: 0.9rem;
+            line-height: 1.9;
+            color: #1e3a8a;
+        }
+        .std-note b { color: #1e40af; }
+
+        .std-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 0.85rem; }
+        .std-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .std-tab {
+            padding: 0.5rem 1rem;
+            border: 1px solid #9fb0bf;
+            border-radius: 999px;
+            background: #fff;
+            color: #1b2430;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-fast);
+        }
+        .std-tab:hover { border-color: var(--primary-400); color: var(--primary-700); }
+        .std-tab.on { background: #0b3d5c; color: #fff; border-color: #0b3d5c; }
+        .std-tab span { opacity: 0.75; font-size: 0.82rem; }
+        .std-search { flex: 1 1 240px; max-width: 330px; }
+        .std-search input {
+            width: 100%;
+            padding: 0.65rem 0.9rem;
+            border: 1px solid #9fb0bf;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            background: #fff;
+            color: #1b2430;
+            box-sizing: border-box;
+        }
+        .std-search input:focus { outline: none; border-color: var(--primary-500); }
+        .std-legend { color: var(--gray-500); font-size: 0.82rem; line-height: 1.8; margin: 0 0 0.35rem; }
+        .std-legend-item { display: inline-flex; align-items: center; gap: 0.35rem; margin-inline-end: 1.25rem; }
+        .std-legend .dot { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; }
+        .std-legend .dot.ok { background: #16a34a; }
+        .std-legend .dot.soon { background: #94a3b8; }
+        .std-count-line { color: var(--gray-600); font-size: 0.88rem; margin: 0 0 1.1rem; }
+        .std-count-line b { color: var(--primary-700); font-size: 1rem; }
+
+        .std-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1rem; }
+        .std-card {
+            background: #fff;
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .std-card[hidden] { display: none; }
+        .std-card--soon { border: 2px dashed #b6c2cd; background: #fbfcfd; }
+        .std-top { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+        .std-code {
+            font-family: var(--font-english);
+            font-weight: 800;
+            font-size: 0.82rem;
+            color: #0b3d5c;
+            background: #e8eef4;
+            border-radius: 6px;
+            padding: 0.22rem 0.55rem;
+            direction: ltr;
+            display: inline-block;
+            white-space: nowrap;
+        }
+        .std-card--ifrs .std-code { background: #ecfdf5; color: #065f46; }
+        .std-card--framework .std-code { background: #fef3c7; color: #92400e; }
+        .std-badge { font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 999px; white-space: nowrap; }
+        .std-badge--ready { background: #dcfce7; color: #166534; }
+        .std-badge--soon { background: #eef2f6; color: #475569; border: 1px dashed #94a3b8; }
+        .std-ar { font-size: 1.02rem; font-weight: 800; color: var(--gray-900); line-height: 1.55; margin: 0; }
+        .std-en { font-size: 0.82rem; color: var(--gray-500); direction: ltr; text-align: left; font-family: var(--font-english); line-height: 1.45; margin: 0; }
+        .std-card-note { font-size: 0.78rem; color: #92400e; background: #fffbeb; border: 1px solid #fde68a; border-radius: 6px; padding: 0.4rem 0.55rem; line-height: 1.75; }
+        .std-soon-text { font-size: 0.84rem; color: #5b6b7b; line-height: 1.8; margin: 0; }
+        .std-links { display: flex; flex-direction: column; gap: 0.4rem; padding-top: 0.25rem; }
+        .std-link { display: flex; gap: 0.45rem; align-items: flex-start; font-size: 0.87rem; font-weight: 600; color: var(--primary-700); line-height: 1.65; }
+        .std-link:hover { text-decoration: underline; }
+        .std-link i { color: var(--gold-600); font-size: 0.72rem; margin-top: 0.35rem; }
+        .std-src {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #0b3d5c;
+            border-top: 1px dashed var(--gray-200);
+            padding-top: 0.55rem;
+            margin-top: auto;
+        }
+        .std-src:hover { text-decoration: underline; }
+        .std-src i { font-size: 0.72rem; }
+        .std-empty { padding: 1.5rem 1rem; text-align: center; color: var(--gray-600); background: #fff; border: 1px dashed #b6c2cd; border-radius: var(--radius-md); line-height: 1.9; }
+        .std-empty[hidden] { display: none; }
+        @media (max-width: 640px) {
+            .std-hero { padding: 1.25rem; }
+            .std-hero h1 { font-size: 1.35rem; }
+            .std-hero p { font-size: 0.92rem; }
+            .std-grid { grid-template-columns: 1fr; }
+            .std-search { max-width: none; }
+            .std-stat { flex: 1 1 100%; display: flex; align-items: baseline; gap: 0.5rem; padding: 0.5rem 0.9rem; }
+            .std-stat b { display: inline; font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+<!-- Mobile Overlay -->
+<div class="mobile-overlay"></div>
+<!-- Sidebar -->
+<aside class="sidebar">
+<div class="sidebar-header">
+<a class="logo" href="index.html">
+<div class="logo-icon"><i class="fas fa-capsules"></i></div>
+<div class="logo-text">
+                    كبسولة المحاسب
+                    <span>حلول محاسبية احترافية</span>
+</div>
+</a>
+<button aria-label="Toggle Sidebar" class="sidebar-toggle"><i class="fas fa-bars"></i></button>
+</div>
+<nav class="sidebar-nav"><a class="nav-item" href="start-here.html"><i class="fas fa-route"></i><span>ابدأ من هنا</span></a><a class="nav-item" href="projects.html"><i class="fas fa-briefcase"></i><span>قسم المشاريع</span></a>
+<div class="nav-section">
+<div class="nav-section-title">الرئيسية</div>
+<a class="nav-item" href="index.html"><i class="fas fa-home"></i><span>الرئيسية</span></a>
+<a class="nav-item" href="downloads.html"><i class="fas fa-download"></i><span>التحميلات</span></a>
+<a class="nav-item" href="blog.html"><i class="fas fa-blog"></i><span>المدونة</span></a><a class="nav-item" href="calculators.html"><i class="fas fa-calculator"></i><span>حاسبات سريعة</span></a><a class="nav-item" href="letters.html"><i class="fas fa-file-signature"></i><span>مولّد الخطابات</span></a><a class="nav-item" href="tax-codes.html"><i class="fas fa-scale-balanced"></i><span>دليل الضرائب</span></a><a class="nav-item" href="tax-calendar.html"><i class="fas fa-calendar-days"></i><span>التقويم الضريبي</span></a><a class="nav-item" href="financial-analyzer.html"><i class="fas fa-chart-pie"></i><span>محلل القوائم</span></a>
+<a class="nav-item" href="tafqit.html"><i class="fas fa-money-check"></i><span>تفقيط</span></a><a class="nav-item" href="cv-builder.html"><i class="fas fa-file-lines"></i><span>منشئ السيرة الذاتية</span></a>
+<a class="nav-item" href="saudi-zakat-calculator.html"><i class="fas fa-coins"></i><span>حاسبة الزكاة</span></a>
+<a class="nav-item" href="invoice-maker.html"><i class="fas fa-file-invoice"></i><span>منشئ الفواتير</span></a>
+<a class="nav-item" href="quiz.html"><i class="fas fa-graduation-cap"></i><span>اختبر نفسك</span></a>
+<a class="nav-item" href="closing-checklist.html"><i class="fas fa-list-check"></i><span>الإقفال الشهري</span></a>
+<a class="nav-item" href="financial-health.html"><i class="fas fa-heart-pulse"></i><span>صحتك المالية</span></a>
+</div>
+<div class="nav-section">
+<div class="nav-section-title">التعلم</div>
+<a class="nav-item active" href="standards.html"><i class="fas fa-book-open"></i><span>المكتبة</span></a>
+<a class="nav-item" href="standards.html"><i class="fas fa-book-open"></i><span>المكتبة</span></a>
+<a class="nav-item" href="downloads.html"><i class="fas fa-file-excel"></i><span>شيتات Excel</span></a>
+<a class="nav-item" href="downloads.html"><i class="fas fa-laptop-code"></i><span>البرامج</span></a>
+</div>
+<div class="nav-section">
+<div class="nav-section-title">الدعم</div>
+<a class="nav-item" href="about.html"><i class="fas fa-info-circle"></i><span>عنّا</span></a>
+<a class="nav-item" href="contact.html"><i class="fas fa-envelope"></i><span>تواصل معنا</span></a>
+</div>
+</nav>
+</aside>
+<!-- Main Content -->
+<main class="main"><header class="top-header">
+<button aria-label="Menu" class="mobile-menu-btn header-btn no-print"><i class="fas fa-bars"></i></button>
+<div class="header-search">
+<button class="search-trigger"><i class="fas fa-search"></i><span>ابحث...</span><kbd>Ctrl + K</kbd></button>
+</div>
+<div class="header-actions">
+<button aria-label="Notifications" class="header-btn notification-btn"><i class="fas fa-bell"></i><span class="notification-dot"></span></button>
+<button aria-label="Switch Language" class="lang-switcher"><i class="fas fa-globe"></i><span>AR</span></button>
+</div>
+</header>
+<div class="page-content"><div class="std-hero">
+<h1><i class="fas fa-book-open" style="margin-left: 0.5rem;"></i> مكتبة معايير المحاسبة</h1>
+<p>كل معايير المحاسبة الدولية في مكان واحد: الإطار المفاهيمي للتقارير المالية، ومعايير المحاسبة الدولية IAS، ومعايير التقرير المالي الدولية IFRS، بالاسم العربي والإنجليزي لكل معيار، ولينك مباشر للمقال اللي بيشرحه على الموقع.</p>
+<p>الشرح عندنا مبسّط ومكتوب بالعربي، ومصدره الرسمي نص المعيار المنشور على موقع مؤسسة IFRS. المعايير اللي لسه مفيش لها مقال معلّمة بـ«قيد الإعداد».</p>
+<div class="std-stats">
+<div class="std-stat"><b>٤٤</b> معيار في الفهرس</div>
+<div class="std-stat"><b>٣٧</b> لها شرح على الموقع</div>
+<div class="std-stat"><b>٧</b> قيد الإعداد</div>
+</div>
+</div>
+
+<div class="std-note">
+<b>قبل ما تعتمد على أي شرح:</b> مقالات الموقع شرح تعليمي مبسّط، مش بديل عن نص المعيار. كل معيار في الصفحة جنبه لينك لصفحه الرسمية على موقع مؤسسة IFRS ترجع له وقت الحاجة. والموقع مابينزّلش نسخ PDF من نصوص المعايير، لأن حقوق نشرها لمؤسسة IFRS.
+</div>
+
+<div class="std-controls">
+<div class="std-tabs" role="group" aria-label="تصفية المعايير">
+<button type="button" class="std-tab on" data-group="all" aria-pressed="true">الكل <span>(٤٤)</span></button>
+<button type="button" class="std-tab" data-group="framework" aria-pressed="false">الإطار المفاهيمي <span>(١)</span></button>
+<button type="button" class="std-tab" data-group="ias" aria-pressed="false">IAS <span>(٢٥)</span></button>
+<button type="button" class="std-tab" data-group="ifrs" aria-pressed="false">IFRS <span>(١٨)</span></button>
+</div>
+<div class="std-search">
+<input id="std-q" type="search" autocomplete="off" placeholder="ابحث بالكود أو الاسم…" aria-label="ابحث في المعايير بالكود أو الاسم"/>
+</div>
+</div>
+
+<p class="std-legend"><span class="std-legend-item"><span class="dot ok"></span>له شرح على الموقع</span><span class="std-legend-item"><span class="dot soon"></span>قيد الإعداد، من غير لينك</span></p>
+<p class="std-count-line">ظاهر دلوقتي: <b id="std-count" aria-live="polite">٤٤</b> معيار من ٤٤</p>
+
+<div class="std-grid" id="std-grid">
+<article class="std-card std-card--framework std-card--soon" data-group="framework" data-search="framework الإطار المفاهيمي للتقارير المالية Conceptual Framework for Financial Reporting">
+<div class="std-top"><span class="std-code">Framework</span><span class="std-badge std-badge--soon">قيد الإعداد</span></div>
+<h2 class="std-ar">الإطار المفاهيمي للتقارير المالية</h2>
+<p class="std-en" dir="ltr" lang="en">Conceptual Framework for Financial Reporting</p>
+<p class="std-soon-text">الشرح بالعربي لسه قيد الإعداد، ومش هينزل قبل مراجعته. النص الرسمي متاح من المصدر تحت.</p>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 1 عرض القوائم المالية Presentation of Financial Statements قوائمك ممكن تكون أرقامها صح وشكلها غلط: خمس قواعد بتحكم العرض">
+<div class="std-top"><span class="std-code">IAS 1</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">عرض القوائم المالية</h2>
+<p class="std-en" dir="ltr" lang="en">Presentation of Financial Statements</p>
+<p class="std-card-note">يحل محله IFRS 18 في الفترات السنوية التي تبدأ في ١ يناير ٢٠٢٧ أو بعدها.</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias1-presentation-fair-presentation-going-concern.html"><i class="fas fa-file-lines"></i><span>قوائمك ممكن تكون أرقامها صح وشكلها غلط: خمس قواعد بتحكم العرض</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 2 المخزون Inventories المخزون الذي فقد قيمته: متى تخفضه إلى صافي القيمة القابلة للتحقق؟">
+<div class="std-top"><span class="std-code">IAS 2</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">المخزون</h2>
+<p class="std-en" dir="ltr" lang="en">Inventories</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias2-inventory-nrv-write-down.html"><i class="fas fa-file-lines"></i><span>المخزون الذي فقد قيمته: متى تخفضه إلى صافي القيمة القابلة للتحقق؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 7 قائمة التدفقات النقدية Statement of Cash Flows الفوائد والتوزيعات في قائمة التدفقات: أين تُصنّف ولماذا يغيّر الاختيار رقمك؟">
+<div class="std-top"><span class="std-code">IAS 7</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">قائمة التدفقات النقدية</h2>
+<p class="std-en" dir="ltr" lang="en">Statement of Cash Flows</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias7-interest-dividends-cash-flows.html"><i class="fas fa-file-lines"></i><span>الفوائد والتوزيعات في قائمة التدفقات: أين تُصنّف ولماذا يغيّر الاختيار رقمك؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 8 السياسات المحاسبية والتغييرات في التقديرات المحاسبية والأخطاء Basis of Preparation of Financial Statements الخطأ والتقدير: لماذا يتشابه الرقمان ويختلف العلاج تمامًا">
+<div class="std-top"><span class="std-code">IAS 8</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">السياسات المحاسبية والتغييرات في التقديرات المحاسبية والأخطاء</h2>
+<p class="std-en" dir="ltr" lang="en">Basis of Preparation of Financial Statements</p>
+<p class="std-card-note">الاسم الرسمي على موقع المؤسسة بقى «أساس إعداد القوائم المالية» بعد تعديل ٢٠٢٤ اللي نقل فقرات من IAS 1 مع IFRS 18؛ ومحتواه لسه السياسات المحاسبية وتغييرات التقديرات وتصحيح الأخطاء.</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias8-changes-in-estimates-and-errors.html"><i class="fas fa-file-lines"></i><span>الخطأ والتقدير: لماذا يتشابه الرقمان ويختلف العلاج تمامًا</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-8-basis-of-preparation-of-financial-statements/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 10 الأحداث بعد الفترة التقريرية Events after the Reporting Period أحداث بعد نهاية السنة: ما تعدّله وما تُفصح عنه فقط">
+<div class="std-top"><span class="std-code">IAS 10</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الأحداث بعد الفترة التقريرية</h2>
+<p class="std-en" dir="ltr" lang="en">Events after the Reporting Period</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias10-events-after-reporting-period.html"><i class="fas fa-file-lines"></i><span>أحداث بعد نهاية السنة: ما تعدّله وما تُفصح عنه فقط</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-10-events-after-the-reporting-period/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 12 ضرائب الدخل Income Taxes الضريبة المؤجلة: لماذا تدفع ضريبة على ربح لم تربحه بعد؟">
+<div class="std-top"><span class="std-code">IAS 12</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">ضرائب الدخل</h2>
+<p class="std-en" dir="ltr" lang="en">Income Taxes</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias12-deferred-tax-temporary-differences.html"><i class="fas fa-file-lines"></i><span>الضريبة المؤجلة: لماذا تدفع ضريبة على ربح لم تربحه بعد؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias std-card--soon" data-group="ias" data-search="ias 16 العقارات والآلات والمعدات Property, Plant and Equipment">
+<div class="std-top"><span class="std-code">IAS 16</span><span class="std-badge std-badge--soon">قيد الإعداد</span></div>
+<h2 class="std-ar">العقارات والآلات والمعدات</h2>
+<p class="std-en" dir="ltr" lang="en">Property, Plant and Equipment</p>
+<p class="std-soon-text">الشرح بالعربي لسه قيد الإعداد، ومش هينزل قبل مراجعته. النص الرسمي متاح من المصدر تحت.</p>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 19 مزايا الموظفين Employee Benefits إجازات مرحّلة وبونص ومكافأة نهاية خدمة: أربع فئات لمزايا الموظفين وكل واحدة ليها معالجة مكافأة نهاية الخدمة: التزام يتضخم كل سنة وأنت لا تدفع شيئًا">
+<div class="std-top"><span class="std-code">IAS 19</span><span class="std-badge std-badge--ready">مقالان</span></div>
+<h2 class="std-ar">مزايا الموظفين</h2>
+<p class="std-en" dir="ltr" lang="en">Employee Benefits</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias19-short-term-employee-benefits.html"><i class="fas fa-file-lines"></i><span>إجازات مرحّلة وبونص ومكافأة نهاية خدمة: أربع فئات لمزايا الموظفين وكل واحدة ليها معالجة</span></a>
+<a class="std-link" href="articles/ias19-end-of-service-benefits-defined-benefit.html"><i class="fas fa-file-lines"></i><span>مكافأة نهاية الخدمة: التزام يتضخم كل سنة وأنت لا تدفع شيئًا</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 20 المحاسبة عن المنح الحكومية والإفصاح عن المساعدات الحكومية Accounting for Government Grants and Disclosure of Government Assistance المنح الحكومية: متى تتحول من خبر في الجريدة إلى إيراد في القوائم">
+<div class="std-top"><span class="std-code">IAS 20</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">المحاسبة عن المنح الحكومية والإفصاح عن المساعدات الحكومية</h2>
+<p class="std-en" dir="ltr" lang="en">Accounting for Government Grants and Disclosure of Government Assistance</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias20-government-grants.html"><i class="fas fa-file-lines"></i><span>المنح الحكومية: متى تتحول من خبر في الجريدة إلى إيراد في القوائم</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-20-accounting-for-government-grants-and-disclosure-of-government-assistance/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 21 آثار التغيرات في أسعار صرف العملات الأجنبية The Effects of Changes in Foreign Exchange Rates فروق العملة: أي فرق يذهب للربح وأي فرق يبقى في حقوق الملكية">
+<div class="std-top"><span class="std-code">IAS 21</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">آثار التغيرات في أسعار صرف العملات الأجنبية</h2>
+<p class="std-en" dir="ltr" lang="en">The Effects of Changes in Foreign Exchange Rates</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias21-exchange-differences.html"><i class="fas fa-file-lines"></i><span>فروق العملة: أي فرق يذهب للربح وأي فرق يبقى في حقوق الملكية</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-21-the-effects-of-changes-in-foreign-exchange-rates/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 23 تكاليف الاقتراض Borrowing Costs تكاليف الاقتراض: متى تتحول الفايدة إلى تكلفة أصل لا مصروف؟">
+<div class="std-top"><span class="std-code">IAS 23</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">تكاليف الاقتراض</h2>
+<p class="std-en" dir="ltr" lang="en">Borrowing Costs</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias23-borrowing-costs-capitalisation.html"><i class="fas fa-file-lines"></i><span>تكاليف الاقتراض: متى تتحول الفايدة إلى تكلفة أصل لا مصروف؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-23-borrowing-costs/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 24 الإفصاح عن الأطراف ذات العلاقة Related Party Disclosures شركة أخوك بتورّد لشركتك؟ اعرف مين طرف ذو علاقة قبل ما تقفل الحسابات">
+<div class="std-top"><span class="std-code">IAS 24</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الإفصاح عن الأطراف ذات العلاقة</h2>
+<p class="std-en" dir="ltr" lang="en">Related Party Disclosures</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias24-related-party-disclosures.html"><i class="fas fa-file-lines"></i><span>شركة أخوك بتورّد لشركتك؟ اعرف مين طرف ذو علاقة قبل ما تقفل الحسابات</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-24-related-party-disclosures/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias std-card--soon" data-group="ias" data-search="ias 26 المحاسبة والتقرير عن خطط مزايا التقاعد Accounting and Reporting by Retirement Benefit Plans">
+<div class="std-top"><span class="std-code">IAS 26</span><span class="std-badge std-badge--soon">قيد الإعداد</span></div>
+<h2 class="std-ar">المحاسبة والتقرير عن خطط مزايا التقاعد</h2>
+<p class="std-en" dir="ltr" lang="en">Accounting and Reporting by Retirement Benefit Plans</p>
+<p class="std-soon-text">الشرح بالعربي لسه قيد الإعداد، ومش هينزل قبل مراجعته. النص الرسمي متاح من المصدر تحت.</p>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-26-accounting-and-reporting-by-retirement-benefit-plans/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 27 القوائم المالية المنفصلة Separate Financial Statements قوائم منفصلة: الاستثمار في التابعة بيتحسب إزاي في قوائم الشركة الأم؟">
+<div class="std-top"><span class="std-code">IAS 27</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">القوائم المالية المنفصلة</h2>
+<p class="std-en" dir="ltr" lang="en">Separate Financial Statements</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias27-separate-financial-statements.html"><i class="fas fa-file-lines"></i><span>قوائم منفصلة: الاستثمار في التابعة بيتحسب إزاي في قوائم الشركة الأم؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-27-separate-financial-statements/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 28 الاستثمارات في المنشآت الزميلة والمشاريع المشتركة Investments in Associates and Joint Ventures طريقة حقوق الملكية: لماذا لا تعتبر توزيعات الشركة الزميلة إيرادًا؟">
+<div class="std-top"><span class="std-code">IAS 28</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الاستثمارات في المنشآت الزميلة والمشاريع المشتركة</h2>
+<p class="std-en" dir="ltr" lang="en">Investments in Associates and Joint Ventures</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias28-equity-method-associates.html"><i class="fas fa-file-lines"></i><span>طريقة حقوق الملكية: لماذا لا تعتبر توزيعات الشركة الزميلة إيرادًا؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-28-investments-in-associates-and-joint-ventures/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 29 التقرير المالي في الاقتصادات ذات التضخم المرتفع Financial Reporting in Hyperinflationary Economies التضخم الجامح: لماذا تصبح أرقامك صحيحة رقميًا وخاطئة معنويًا">
+<div class="std-top"><span class="std-code">IAS 29</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">التقرير المالي في الاقتصادات ذات التضخم المرتفع</h2>
+<p class="std-en" dir="ltr" lang="en">Financial Reporting in Hyperinflationary Economies</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias29-hyperinflation-restatement.html"><i class="fas fa-file-lines"></i><span>التضخم الجامح: لماذا تصبح أرقامك صحيحة رقميًا وخاطئة معنويًا</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-29-financial-reporting-in-hyperinflationary-economies/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 32 الأدوات المالية: العرض Financial Instruments: Presentation سهم ولا قرض؟ الاختبار اللي بيحدد مكان الأداة في الميزانية">
+<div class="std-top"><span class="std-code">IAS 32</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الأدوات المالية: العرض</h2>
+<p class="std-en" dir="ltr" lang="en">Financial Instruments: Presentation</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias32-liability-or-equity.html"><i class="fas fa-file-lines"></i><span>سهم ولا قرض؟ الاختبار اللي بيحدد مكان الأداة في الميزانية</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 33 حصة السهم في الأرباح Earnings per Share ربحية السهم: لماذا يختلف الرقم الأساسي عن المخفّض؟">
+<div class="std-top"><span class="std-code">IAS 33</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">حصة السهم في الأرباح</h2>
+<p class="std-en" dir="ltr" lang="en">Earnings per Share</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias33-earnings-per-share-basic-diluted.html"><i class="fas fa-file-lines"></i><span>ربحية السهم: لماذا يختلف الرقم الأساسي عن المخفّض؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 34 التقارير المالية المرحلية Interim Financial Reporting التقرير المرحلي: نصف سنة مش سنة مقسومة على اتنين">
+<div class="std-top"><span class="std-code">IAS 34</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">التقارير المالية المرحلية</h2>
+<p class="std-en" dir="ltr" lang="en">Interim Financial Reporting</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias34-interim-financial-reporting.html"><i class="fas fa-file-lines"></i><span>التقرير المرحلي: نصف سنة مش سنة مقسومة على اتنين</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-34-interim-financial-reporting/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 36 انخفاض قيمة الأصول Impairment of Assets قيمة الاستخدام: كيف تُخصم التدفقات قبل الحكم على الأصل بالاضمحلال؟">
+<div class="std-top"><span class="std-code">IAS 36</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">انخفاض قيمة الأصول</h2>
+<p class="std-en" dir="ltr" lang="en">Impairment of Assets</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias36-value-in-use.html"><i class="fas fa-file-lines"></i><span>قيمة الاستخدام: كيف تُخصم التدفقات قبل الحكم على الأصل بالاضمحلال؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 37 المخصصات، الالتزامات المحتملة والأصول المحتملة Provisions, Contingent Liabilities and Contingent Assets المخصص مش رقم ثابت: التقدير الأفضل والخصم والتأمين ومراجعة آخر السنة مخصص أم التزام محتمل؟ الفرق الذي يغيّر قائمتك ولا يغيّر رقمك فقط">
+<div class="std-top"><span class="std-code">IAS 37</span><span class="std-badge std-badge--ready">مقالان</span></div>
+<h2 class="std-ar">المخصصات، الالتزامات المحتملة والأصول المحتملة</h2>
+<p class="std-en" dir="ltr" lang="en">Provisions, Contingent Liabilities and Contingent Assets</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias37-measuring-provisions.html"><i class="fas fa-file-lines"></i><span>المخصص مش رقم ثابت: التقدير الأفضل والخصم والتأمين ومراجعة آخر السنة</span></a>
+<a class="std-link" href="articles/ias37-provision-or-contingent-liability.html"><i class="fas fa-file-lines"></i><span>مخصص أم التزام محتمل؟ الفرق الذي يغيّر قائمتك ولا يغيّر رقمك فقط</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-37-provisions-contingent-liabilities-and-contingent-assets/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 38 الأصول غير الملموسة Intangible Assets شهرتك وعلامتك مش أصل في الميزانية: ليه؟ وإيه اللي بيتصرف بدلها؟">
+<div class="std-top"><span class="std-code">IAS 38</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الأصول غير الملموسة</h2>
+<p class="std-en" dir="ltr" lang="en">Intangible Assets</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias38-internally-generated-goodwill-brands.html"><i class="fas fa-file-lines"></i><span>شهرتك وعلامتك مش أصل في الميزانية: ليه؟ وإيه اللي بيتصرف بدلها؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias std-card--soon" data-group="ias" data-search="ias 39 الأدوات المالية: الاعتراف والقياس Financial Instruments: Recognition and Measurement">
+<div class="std-top"><span class="std-code">IAS 39</span><span class="std-badge std-badge--soon">قيد الإعداد</span></div>
+<h2 class="std-ar">الأدوات المالية: الاعتراف والقياس</h2>
+<p class="std-en" dir="ltr" lang="en">Financial Instruments: Recognition and Measurement</p>
+<p class="std-soon-text">الشرح بالعربي لسه قيد الإعداد، ومش هينزل قبل مراجعته. النص الرسمي متاح من المصدر تحت.</p>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-39-financial-instruments-recognition-and-measurement/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 40 الاستثمارات العقارية Investment Property عقار بتأجره: أصل استثماري مش أصل ثابت، والفرق بيغيّر الإهلاك والربح">
+<div class="std-top"><span class="std-code">IAS 40</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الاستثمارات العقارية</h2>
+<p class="std-en" dir="ltr" lang="en">Investment Property</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias40-investment-property-fair-value.html"><i class="fas fa-file-lines"></i><span>عقار بتأجره: أصل استثماري مش أصل ثابت، والفرق بيغيّر الإهلاك والربح</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-40-investment-property/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ias" data-group="ias" data-search="ias 41 الزراعة Agriculture الأصول البيولوجية: لماذا لا تُقاس بالتكلفة في IAS 41؟">
+<div class="std-top"><span class="std-code">IAS 41</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الزراعة</h2>
+<p class="std-en" dir="ltr" lang="en">Agriculture</p>
+<div class="std-links">
+<a class="std-link" href="articles/ias41-biological-assets-agriculture.html"><i class="fas fa-file-lines"></i><span>الأصول البيولوجية: لماذا لا تُقاس بالتكلفة في IAS 41؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-41-agriculture/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 1 تبني المعايير الدولية لأول مرة First-time Adoption of International Financial Reporting Standards أول تطبيق للمعايير الدولية: التاريخ الذي تُحسب منه كل الأرقام">
+<div class="std-top"><span class="std-code">IFRS 1</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">تبني المعايير الدولية لأول مرة</h2>
+<p class="std-en" dir="ltr" lang="en">First-time Adoption of International Financial Reporting Standards</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs1-first-time-adoption.html"><i class="fas fa-file-lines"></i><span>أول تطبيق للمعايير الدولية: التاريخ الذي تُحسب منه كل الأرقام</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-1-first-time-adoption-of-ifrs/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 2 الدفع على أساس الأسهم Share-based Payment أسهم ومنح للموظفين: متى تتحول لمصروف، وبأي قيمة؟">
+<div class="std-top"><span class="std-code">IFRS 2</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الدفع على أساس الأسهم</h2>
+<p class="std-en" dir="ltr" lang="en">Share-based Payment</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs2-share-based-payment-expense.html"><i class="fas fa-file-lines"></i><span>أسهم ومنح للموظفين: متى تتحول لمصروف، وبأي قيمة؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 3 اندماج الأعمال Business Combinations الشهرة: الرقم الذي تدفعه مقابل ما لا تراه في الميزانية">
+<div class="std-top"><span class="std-code">IFRS 3</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">اندماج الأعمال</h2>
+<p class="std-en" dir="ltr" lang="en">Business Combinations</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs3-goodwill-business-combination.html"><i class="fas fa-file-lines"></i><span>الشهرة: الرقم الذي تدفعه مقابل ما لا تراه في الميزانية</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 5 الأصول المحتفظ بها للبيع والعمليات المتوقفة Non-current Assets Held for Sale and Discontinued Operations أصل قررت تبيعه: متى يتوقف إهلاكه ويقف في الميزانية لوحده">
+<div class="std-top"><span class="std-code">IFRS 5</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الأصول المحتفظ بها للبيع والعمليات المتوقفة</h2>
+<p class="std-en" dir="ltr" lang="en">Non-current Assets Held for Sale and Discontinued Operations</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs5-assets-held-for-sale.html"><i class="fas fa-file-lines"></i><span>أصل قررت تبيعه: متى يتوقف إهلاكه ويقف في الميزانية لوحده</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-5-non-current-assets-held-for-sale-and-discontinued-operations/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 6 استكشاف الموارد المعدنية Exploration for and Evaluation of Mineral Resources مصاريف الاستكشاف في التعدين والبترول: أصل في الميزانية ولا مصروف السنة؟">
+<div class="std-top"><span class="std-code">IFRS 6</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">استكشاف الموارد المعدنية</h2>
+<p class="std-en" dir="ltr" lang="en">Exploration for and Evaluation of Mineral Resources</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs6-exploration-evaluation-assets.html"><i class="fas fa-file-lines"></i><span>مصاريف الاستكشاف في التعدين والبترول: أصل في الميزانية ولا مصروف السنة؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-6-exploration-for-and-evaluation-of-mineral-resources/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 7 الأدوات المالية: الإفصاحات Financial Instruments: Disclosures أدواتك المالية في الملاحظات: الفئات هي أول حاجة بيدور عليها القارئ">
+<div class="std-top"><span class="std-code">IFRS 7</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الأدوات المالية: الإفصاحات</h2>
+<p class="std-en" dir="ltr" lang="en">Financial Instruments: Disclosures</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs7-financial-instruments-classes-disclosures.html"><i class="fas fa-file-lines"></i><span>أدواتك المالية في الملاحظات: الفئات هي أول حاجة بيدور عليها القارئ</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-7-financial-instruments-disclosures/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 8 القطاعات التشغيلية Operating Segments القطاعات التشغيلية: التقرير اللي بيتكتب بطريقة الإدارة، مش بطريقة المحاسب">
+<div class="std-top"><span class="std-code">IFRS 8</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">القطاعات التشغيلية</h2>
+<p class="std-en" dir="ltr" lang="en">Operating Segments</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs8-operating-segments-disclosure.html"><i class="fas fa-file-lines"></i><span>القطاعات التشغيلية: التقرير اللي بيتكتب بطريقة الإدارة، مش بطريقة المحاسب</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-8-operating-segments/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 9 الأدوات المالية Financial Instruments الأصل المالي بيقف فين؟ اختبارين بس بيحددوا مكانه في الميزانية الخسائر الائتمانية المتوقعة: المرحلة التي يقع فيها الأصل تغيّر مخصصك">
+<div class="std-top"><span class="std-code">IFRS 9</span><span class="std-badge std-badge--ready">مقالان</span></div>
+<h2 class="std-ar">الأدوات المالية</h2>
+<p class="std-en" dir="ltr" lang="en">Financial Instruments</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs9-classification-sppi-business-model.html"><i class="fas fa-file-lines"></i><span>الأصل المالي بيقف فين؟ اختبارين بس بيحددوا مكانه في الميزانية</span></a>
+<a class="std-link" href="articles/ifrs9-expected-credit-loss-three-stages.html"><i class="fas fa-file-lines"></i><span>الخسائر الائتمانية المتوقعة: المرحلة التي يقع فيها الأصل تغيّر مخصصك</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 10 القوائم المالية الموحدة Consolidated Financial Statements السيطرة: ليست نسبة ملكية، بل ثلاثة شروط تُختبر معًا">
+<div class="std-top"><span class="std-code">IFRS 10</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">القوائم المالية الموحدة</h2>
+<p class="std-en" dir="ltr" lang="en">Consolidated Financial Statements</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs10-control-consolidation.html"><i class="fas fa-file-lines"></i><span>السيطرة: ليست نسبة ملكية، بل ثلاثة شروط تُختبر معًا</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-10-consolidated-financial-statements/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 11 الترتيبات المشتركة Joint Arrangements عملية مشتركة ولا مشروع مشترك؟ الفرق اللي بيغيّر شكل الميزانية">
+<div class="std-top"><span class="std-code">IFRS 11</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الترتيبات المشتركة</h2>
+<p class="std-en" dir="ltr" lang="en">Joint Arrangements</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs11-joint-operation-vs-joint-venture.html"><i class="fas fa-file-lines"></i><span>عملية مشتركة ولا مشروع مشترك؟ الفرق اللي بيغيّر شكل الميزانية</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-11-joint-arrangements/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 12 الإفصاح عن الحصص في المنشآت الأخرى Disclosure of Interests in Other Entities الإفصاح عن المصالح في منشآت أخرى: الشركة مش بس أرقام، فيه حكم واحتمال مخاطرة">
+<div class="std-top"><span class="std-code">IFRS 12</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الإفصاح عن الحصص في المنشآت الأخرى</h2>
+<p class="std-en" dir="ltr" lang="en">Disclosure of Interests in Other Entities</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs12-interests-in-other-entities-disclosures.html"><i class="fas fa-file-lines"></i><span>الإفصاح عن المصالح في منشآت أخرى: الشركة مش بس أرقام، فيه حكم واحتمال مخاطرة</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-12-disclosure-of-interests-in-other-entities/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 13 قياس القيمة العادلة Fair Value Measurement القيمة العادلة: ثلاثة مستويات تحدد كم رقمك قابل للدفاع">
+<div class="std-top"><span class="std-code">IFRS 13</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">قياس القيمة العادلة</h2>
+<p class="std-en" dir="ltr" lang="en">Fair Value Measurement</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs13-fair-value-hierarchy-levels.html"><i class="fas fa-file-lines"></i><span>القيمة العادلة: ثلاثة مستويات تحدد كم رقمك قابل للدفاع</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-13-fair-value-measurement/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs std-card--soon" data-group="ifrs" data-search="ifrs 14 الحسابات المؤجلة التنظيمية Regulatory Deferral Accounts">
+<div class="std-top"><span class="std-code">IFRS 14</span><span class="std-badge std-badge--soon">قيد الإعداد</span></div>
+<h2 class="std-ar">الحسابات المؤجلة التنظيمية</h2>
+<p class="std-en" dir="ltr" lang="en">Regulatory Deferral Accounts</p>
+<p class="std-soon-text">الشرح بالعربي لسه قيد الإعداد، ومش هينزل قبل مراجعته. النص الرسمي متاح من المصدر تحت.</p>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-14-regulatory-deferral-accounts/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 15 الإيرادات من العقود مع العملاء Revenue from Contracts with Customers تراخيص الملكية الفكرية: إيراد على مدى العقد أم عند لحظة التسليم؟">
+<div class="std-top"><span class="std-code">IFRS 15</span><span class="std-badge std-badge--ready">فيه شرح</span></div>
+<h2 class="std-ar">الإيرادات من العقود مع العملاء</h2>
+<p class="std-en" dir="ltr" lang="en">Revenue from Contracts with Customers</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs15-licence-right-to-access-vs-right-to-use.html"><i class="fas fa-file-lines"></i><span>تراخيص الملكية الفكرية: إيراد على مدى العقد أم عند لحظة التسليم؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 16 عقود الإيجار Leases مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟ تعديل عقد الإيجار: متى يصبح عقدًا منفصلًا ومتى يعاد قياس الالتزام؟ البيع وإعادة الاستئجار: متى تبيع أصلًا فعلًا ومتى تقترض فقط؟">
+<div class="std-top"><span class="std-code">IFRS 16</span><span class="std-badge std-badge--ready">٣ مقالات</span></div>
+<h2 class="std-ar">عقود الإيجار</h2>
+<p class="std-en" dir="ltr" lang="en">Leases</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs16-lease-term-options.html"><i class="fas fa-file-lines"></i><span>مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟</span></a>
+<a class="std-link" href="articles/ifrs16-lease-modification.html"><i class="fas fa-file-lines"></i><span>تعديل عقد الإيجار: متى يصبح عقدًا منفصلًا ومتى يعاد قياس الالتزام؟</span></a>
+<a class="std-link" href="articles/ifrs16-sale-and-leaseback-accounting.html"><i class="fas fa-file-lines"></i><span>البيع وإعادة الاستئجار: متى تبيع أصلًا فعلًا ومتى تقترض فقط؟</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs std-card--soon" data-group="ifrs" data-search="ifrs 17 عقود التأمين Insurance Contracts">
+<div class="std-top"><span class="std-code">IFRS 17</span><span class="std-badge std-badge--soon">قيد الإعداد</span></div>
+<h2 class="std-ar">عقود التأمين</h2>
+<p class="std-en" dir="ltr" lang="en">Insurance Contracts</p>
+<p class="std-soon-text">الشرح بالعربي لسه قيد الإعداد، ومش هينزل قبل مراجعته. النص الرسمي متاح من المصدر تحت.</p>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-17-insurance-contracts/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs" data-group="ifrs" data-search="ifrs 18 العرض والإفصاح في القوائم المالية Presentation and Disclosure in Financial Statements IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027 نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18">
+<div class="std-top"><span class="std-code">IFRS 18</span><span class="std-badge std-badge--ready">مقالان</span></div>
+<h2 class="std-ar">العرض والإفصاح في القوائم المالية</h2>
+<p class="std-en" dir="ltr" lang="en">Presentation and Disclosure in Financial Statements</p>
+<div class="std-links">
+<a class="std-link" href="articles/ifrs18-income-statement-categories.html"><i class="fas fa-file-lines"></i><span>IFRS 18: خمس فئات لقائمة الدخل ولماذا يتغيّر ترتيب أرقامك من 2027</span></a>
+<a class="std-link" href="articles/ifrs18-operating-profit-subtotals.html"><i class="fas fa-file-lines"></i><span>نتيجة التشغيل صارت سطرًا إلزاميًا: المجاميع الفرعية في قائمة الدخل وفق IFRS 18</span></a>
+</div>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+<article class="std-card std-card--ifrs std-card--soon" data-group="ifrs" data-search="ifrs 19 الشركات التابعة بدون محاسبة عامة Subsidiaries without Public Accountability: Disclosures">
+<div class="std-top"><span class="std-code">IFRS 19</span><span class="std-badge std-badge--soon">قيد الإعداد</span></div>
+<h2 class="std-ar">الشركات التابعة بدون محاسبة عامة</h2>
+<p class="std-en" dir="ltr" lang="en">Subsidiaries without Public Accountability: Disclosures</p>
+<p class="std-soon-text">الشرح بالعربي لسه قيد الإعداد، ومش هينزل قبل مراجعته. النص الرسمي متاح من المصدر تحت.</p>
+<a class="std-src" href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-19-subsidiaries-without-public-accountability-disclosures/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> المصدر الرسمي على ifrs.org</a>
+</article>
+</div>
+<p class="std-empty" id="std-empty" hidden>مفيش معيار بالكود أو الاسم ده. جرّب كود زي IAS 16 أو IFRS 16، أو كلمة زي مخزون أو إيجار.</p>
+</div>
+<footer style="text-align:center; padding:2rem 1rem; color:var(--gray-500); font-size:0.85rem; border-top:1px solid var(--gray-200); margin-top:2rem;">
+<div>© 2026 كبسولة المحاسب - عمر البدري. جميع الحقوق محفوظة.</div>
+<div style="margin-top:0.5rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+<a href="about.html" style="color:var(--primary-600); text-decoration:none;">عن الموقع</a>
+<a href="contact.html" style="color:var(--primary-600); text-decoration:none;">تواصل معنا</a>
+<a href="changelog.html" style="color:var(--primary-600); text-decoration:none;">جديد الموقع</a>
+<a href="facebook-sheets.html" style="color:var(--primary-600); text-decoration:none;">شيتات فيسبوك</a>
+<a href="methodology.html" style="color:var(--primary-600); text-decoration:none;">منهجنا في المراجعة</a>
+<a href="privacy.html" style="color:var(--primary-600); text-decoration:none;">سياسة الخصوصية</a>
+<a href="terms.html" style="color:var(--primary-600); text-decoration:none;">الشروط والأحكام</a>
+</div>
+</footer></main>
+<!-- Command Palette -->
+<div class="command-palette-overlay">
+<div class="command-palette">
+<div class="command-input-wrapper">
+<i class="fas fa-search"></i>
+<input autocomplete="off" class="command-input" placeholder="ابحث عن أي شيء..." type="text"/>
+<kbd class="command-kbd">ESC</kbd>
+</div>
+<div class="command-results">
+<div class="command-section"><div class="command-item" data-href="start-here.html"><i class="fas fa-route"></i><div class="command-item-info"><h4>ابدأ من هنا</h4><p>مسار للتعلم أو لفهم أرقام مشروعك</p></div></div><div class="command-item" data-href="projects.html"><i class="fas fa-briefcase"></i><div class="command-item-info"><h4>قسم المشاريع</h4><p>دراسات جدوى تعليمية ومصادر وافتراضات معلنة</p></div></div>
+<div class="command-section-title">الصفحات</div>
+<div class="command-item selected" data-href="index.html">
+<i class="fas fa-home blue"></i>
+<div class="command-item-info">
+<h4>الرئيسية</h4>
+<p>الصفحة الرئيسية</p>
+</div>
+<span class="command-item-shortcut">⌘H</span>
+</div>
+<div class="command-item" data-href="downloads.html">
+<i class="fas fa-download green"></i>
+<div class="command-item-info">
+<h4>التحميلات</h4>
+<p>109 برامج Excel مجانية، ولكل برنامج ملف مثال وملف فارغ</p>
+</div>
+</div>
+<div class="command-item" data-href="blog.html">
+<i class="fas fa-blog gold"></i>
+<div class="command-item-info">
+<h4>المدونة</h4>
+<p>مقالات ونصائح</p>
+</div>
+</div><div class="command-item" data-href="calculators.html">
+<i class="fas fa-calculator gold"></i>
+<div class="command-item-info">
+<h4>حاسبات سريعة</h4>
+<p>مرتبات وقيمة مضافة وإهلاك</p>
+</div>
+</div>
+<div class="command-item" data-href="letters.html">
+<i class="fas fa-file-signature red"></i>
+<div class="command-item-info">
+<h4>مولّد الخطابات</h4>
+<p>مطابقات ومطالبات ومحاضر جاهزة للطباعة</p>
+</div>
+</div>
+<div class="command-item" data-href="tax-codes.html"><i class="fas fa-scale-balanced"></i><div class="command-item-info"><div class="command-item-title">دليل المعاملة الضريبية</div><div class="command-item-desc">ابحث عن معاملة أي سلعة أو خدمة</div></div>
+<div class="command-item" data-href="tax-calendar.html"><i class="fas fa-calendar-days"></i><div class="command-item-info"><div class="command-item-title">التقويم الضريبي 2026</div><div class="command-item-desc">مواعيد الإقرارات والتوريدات بعداد تنازلي</div></div>
+<div class="command-item" data-href="financial-analyzer.html"><i class="fas fa-chart-pie"></i><div class="command-item-info"><div class="command-item-title">محلل القوائم المالية</div><div class="command-item-desc">من ميزان المراجعة إلى قائمة الدخل والنسب</div></div></div>
+<div class="command-item" data-href="tafqit.html"><i class="fas fa-money-check"></i><div class="command-item-info"><div class="command-item-title">تفقيط المبالغ</div><div class="command-item-desc">تحويل الأرقام إلى كلمات عربية</div></div></div>
+<div class="command-item" data-href="saudi-zakat-calculator.html"><i class="fas fa-coins"></i><div class="command-item-info"><div class="command-item-title">حاسبة زكاة المنشآت</div><div class="command-item-desc">الوعاء الزكوي والزكاة المستحقة وفق لائحة زاتكا</div></div></div>
+<div class="command-item" data-href="invoice-maker.html"><i class="fas fa-file-invoice"></i><div class="command-item-info"><div class="command-item-title">منشئ الفواتير وعروض الأسعار</div><div class="command-item-desc">فاتورة احترافية جاهزة للطباعة</div></div></div>
+<div class="command-item" data-href="quiz.html"><i class="fas fa-graduation-cap"></i><div class="command-item-info"><div class="command-item-title">بنك أسئلة المحاسبة</div><div class="command-item-desc">اختبر نفسك مع شرح لكل إجابة</div></div></div>
+<div class="command-item" data-href="closing-checklist.html"><i class="fas fa-list-check"></i><div class="command-item-info"><div class="command-item-title">قائمة الإقفال الشهري</div><div class="command-item-desc">خطوات إقفال الشهر مرتبة وقابلة للطباعة</div></div></div>
+<div class="command-item" data-href="financial-health.html"><i class="fas fa-heart-pulse"></i><div class="command-item-info"><div class="command-item-title">مقياس الصحة المالية</div><div class="command-item-desc">قيّم ممارساتك في 10 أسئلة</div></div></div></div></div>
+<div class="command-item" data-href="standards.html"><i class="fas fa-book-open"></i><div class="command-item-info"><div class="command-item-title">مكتبة المعايير</div><div class="command-item-desc">فهرس معايير المحاسبة الدولية بالعربي</div></div></div>
+<div class="command-item" data-href="changelog.html"><i class="fas fa-bullhorn"></i><div class="command-item-info"><div class="command-item-title">جديد الموقع</div><div class="command-item-desc">آخر الإضافات والتحديثات</div></div></div>
+</div>
+<div class="command-section">
+<div class="command-section-title">الخدمات</div>
+<div class="command-item" data-href="downloads.html">
+<i class="fas fa-file-excel green"></i>
+<div class="command-item-info">
+<h4>برامج الحسابات</h4>
+<p>109 برامج Excel مجانية، ولكل برنامج ملف مثال وملف فارغ</p>
+</div>
+</div>
+</div>
+<div class="command-section">
+<div class="command-section-title">الدعم</div>
+<div class="command-item" data-href="contact.html">
+<i class="fas fa-envelope red"></i>
+<div class="command-item-info">
+<h4>تواصل معنا</h4>
+<p>مساعدة واستفسارات</p>
+</div>
+</div>
+<div class="command-item" data-href="about.html">
+<i class="fas fa-info-circle blue"></i>
+<div class="command-item-info">
+<h4>عنّا</h4>
+<p>من نحن ورؤيتنا</p>
+</div>
+</div>
+</div>
+</div>
+<div class="command-footer">
+<span><kbd>↑↓</kbd> للتنقل</span>
+<span><kbd>Enter</kbd> للاختيار</span>
+<span><kbd>ESC</kbd> للإغلاق</span>
+</div>
+</div>
+</div>
+<script src="js/standards.js"></script>
+<script src="js/app.js"></script>
+<script src="assets/js/share-bar.js" defer></script>
+<script src="assets/js/videos.js"></script>
+</body>
+</html>
