@@ -3781,50 +3781,6 @@
       ]
     ]
   },
-  "ias37-onerous-contracts-restructuring": {
-    "a": [
-      [
-        "ias37-measuring-provisions",
-        "المخصص مش رقم ثابت: التقدير الأفضل والخصم والتأمين ومراجعة آخر السنة"
-      ],
-      [
-        "ias37-provision-or-contingent-liability",
-        "مخصص أم التزام محتمل؟ الفرق الذي يغيّر قائمتك ولا يغيّر رقمك فقط"
-      ],
-      [
-        "ifrs16-lease-term-options",
-        "مدة الإيجار وخيار التجديد: متى تدخل السنوات الاختيارية في الالتزام؟"
-      ]
-    ],
-    "t": [
-      [
-        "downloads.html",
-        "تحميلات محاسبية: شيتات إكسل وبرامج"
-      ]
-    ]
-  },
-  "ias19-defined-contribution-vs-defined-benefit": {
-    "a": [
-      [
-        "ias19-short-term-employee-benefits",
-        "إجازات مرحّلة وبونص ومكافأة نهاية خدمة: أربع فئات لمزايا الموظفين وكل واحدة ليها معالجة"
-      ],
-      [
-        "ias19-end-of-service-benefits-defined-benefit",
-        "مكافأة نهاية الخدمة: كيف تُخصم الالتزامات طويلة الأجل؟"
-      ],
-      [
-        "ias37-onerous-contracts-restructuring",
-        "عقد إيجار مش مستخدم وقرار إغلاق خط إنتاج: إمتى يبقى عليك مخصص وإمتى لأ"
-      ]
-    ],
-    "t": [
-      [
-        "downloads.html",
-        "تحميلات محاسبية: شيتات إكسل وبرامج"
-      ]
-    ]
-  },
   "ias37-provisions-disclosure": {
     "a": [
       [
@@ -3834,10 +3790,6 @@
       [
         "ias37-provision-or-contingent-liability",
         "مخصص أم التزام محتمل؟ الفرق الذي يغيّر قائمتك ولا يغيّر رقمك فقط"
-      ],
-      [
-        "ias37-onerous-contracts-restructuring",
-        "عقد إيجار مش مستخدم وقرار إغلاق خط إنتاج: إمتى يبقى عليك مخصص وإمتى لأ"
       ]
     ],
     "t": [
