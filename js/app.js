@@ -957,7 +957,7 @@ if (location.hostname === 'accounting-capsule.github.io') {
             if (u) {
                 var file = u.pathname.split('/').pop();
                 if (/\.(pdf|xlsx|xls|xlsm|csv|zip|docx|doc)$/i.test(u.pathname) || a.hasAttribute('download')) {
-                    gcEvent('download:' + (file || u.pathname), false);
+                    gcEvent('download:' + (file || u.pathname) + ':' + path, false);
                 } else if (u.hostname !== location.hostname) {
                     gcEvent('out:' + u.hostname, false);
                 }
@@ -969,7 +969,7 @@ if (location.hostname === 'accounting-capsule.github.io') {
             var dlFile = '';
             var dlHref = dlBtn.getAttribute && dlBtn.getAttribute('href');
             if (dlHref) { try { dlFile = new URL(dlHref, location.href).pathname.split('/').pop(); } catch (x) { dlFile = ''; } }
-            gcEvent('dlbtn:' + (dlFile || path), false);
+            gcEvent('dlbtn:' + (dlFile ? dlFile + ':' + path : path), false);
         }
         // First use of a tool (button click outside navigation chrome).
         var btn = e.target.closest && e.target.closest('button');
