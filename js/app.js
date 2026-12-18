@@ -65,9 +65,30 @@
         }
     }
 
+    function initGlossaryNavigation() {
+        const dl = document.querySelector('.sidebar-nav a[href$="downloads.html"]');
+        if (!dl) return;
+        const href = dl.getAttribute('href').replace(/downloads\.html$/, 'ifrs-glossary.html');
+        if (!document.querySelector('.sidebar-nav a[href$="ifrs-glossary.html"]')) {
+            const a = document.createElement('a'); a.className = 'nav-item'; a.href = href;
+            const icon = document.createElement('i'); icon.className = 'fas fa-book';
+            const label = document.createElement('span'); label.textContent = 'قاموس IFRS';
+            a.append(icon, label); dl.parentNode.insertBefore(a, dl.nextSibling);
+        }
+        const section = document.querySelector('.command-section');
+        if (section && !document.querySelector('.command-item[data-href$="ifrs-glossary.html"]')) {
+            const item = document.createElement('div'); item.className = 'command-item'; item.dataset.href = href;
+            const info = document.createElement('div'); info.className = 'command-item-info';
+            const title = document.createElement('h4'); title.textContent = 'قاموس مصطلحات IFRS';
+            const desc = document.createElement('p'); desc.textContent = '164 مصطلحًا معرَّفًا مع الترجمة العربية';
+            info.append(title, desc); item.append(info); section.append(item);
+        }
+    }
+
     function initApp() {
         initShortsNavigation();
         initStartNavigation();
+        initGlossaryNavigation();
         initSidebar();
         initCommandPalette();
         initChatbot();
