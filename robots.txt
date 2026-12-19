@@ -53,6 +53,7 @@ User-agent: PetalBot
 Disallow: /
 
 User-agent: *
+Disallow: /articles/ifrs-sources-practical-guide.html
 Allow: /
 
 Sitemap: https://accounting-capsule.github.io/sitemap.xml
