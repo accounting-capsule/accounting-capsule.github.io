@@ -1616,3 +1616,135 @@
 .status-dot.active { background: var(--secondary-500); }
 .status-dot.pending { background: var(--gold-500); }
 .status-dot.inactive { background: var(--gray-400); }
+
+/* ==========================================================================
+   جداول المقالات (example-table) — قراءة سليمة على الموبايل
+   يُضاف في نهاية css/layout.css. لا يمس أي ستايل على الشاشات الواسعة (>900px)
+   ========================================================================== */
+
+/* 1) حتى 900px: الجدول داخل إطار قابل للتمرير أفقيًا، وبعرض أدنى لكل عمود */
+@media (max-width: 900px) {
+    .article-content .example-table {
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+        max-width: 100%;
+        margin: 1.5rem 0;
+        border: 1px solid var(--gray-200);
+        border-radius: var(--radius-md);
+        background: #fff;
+    }
+    .article-content .example-table table {
+        table-layout: auto;
+        width: 100%;
+        min-width: calc(var(--cols, 4) * 92px);
+        margin: 0;
+        border-collapse: separate;
+        border-spacing: 0;
+    }
+    .article-content .example-table th,
+    .article-content .example-table td {
+        overflow-wrap: normal;
+        word-break: normal;
+        padding: 0.6rem 0.7rem;
+    }
+    /* تعبير حسابي داخل خلية: لا يُكسر على سطرين */
+    .article-content .example-table .nw {
+        white-space: nowrap;
+    }
+}
+
+/* 2) أقل من 600px: الجداول ذات 4 أعمدة أو أكثر تُعرض ككروت (صف = كارت) */
+@media (max-width: 600px) {
+    .article-content .example-table.is-stacked {
+        overflow: visible;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        margin: 1.25rem 0;
+    }
+    .article-content .example-table.is-stacked table,
+    .article-content .example-table.is-stacked tbody {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+    .article-content .example-table.is-stacked thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
+    }
+    .article-content .example-table.is-stacked tr {
+        display: block;
+        margin: 0 0 0.85rem;
+        padding: 0.3rem 0.9rem 0.4rem;
+        border: 1px solid var(--gray-200);
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+    }
+    .article-content .example-table.is-stacked td {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.35rem 0.75rem;
+        background: transparent !important;
+        border: 0;
+        border-bottom: 1px dashed var(--gray-200);
+        padding: 0.45rem 0;
+        text-align: left;
+        line-height: 1.65;
+    }
+    .article-content .example-table.is-stacked td::before {
+        content: attr(data-label);
+        flex: 0 0 auto;
+        max-width: 58%;
+        font-weight: 700;
+        color: var(--primary-700);
+        text-align: right;
+        line-height: 1.6;
+    }
+    .article-content .example-table.is-stacked td[data-label=""] {
+        display: block;
+        text-align: right;
+    }
+    .article-content .example-table.is-stacked td[data-label=""]::before {
+        content: none;
+    }
+    /* الخلية الأولى = عنوان الكارت */
+    .article-content .example-table.is-stacked td:first-child {
+        display: block;
+        text-align: right;
+        font-weight: 800;
+        color: var(--gray-900);
+        font-size: 1rem;
+        padding: 0.45rem 0 0.5rem;
+        border-bottom: 1px solid var(--gray-200);
+    }
+    .article-content .example-table.is-stacked td:first-child::before {
+        content: none;
+    }
+    .article-content .example-table.is-stacked tr td:last-child {
+        border-bottom: 0;
+    }
+    .article-content .example-table.is-stacked tr.table-total {
+        border-color: var(--gold-500);
+        background: #fffbeb;
+    }
+}
+
+/* 3) عناوين المقالات على الموبايل: منع كلمة وحيدة في آخر سطر */
+@media (max-width: 600px) {
+    .article-content h2,
+    .article-content h3 {
+        text-wrap: balance;
+    }
+}
