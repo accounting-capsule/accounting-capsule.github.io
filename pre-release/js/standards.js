@@ -5,7 +5,8 @@
   var q = document.getElementById('std-q');
   var countEl = document.getElementById('std-count');
   var emptyEl = document.getElementById('std-empty');
-  var group = 'all';
+  var group = 'all';       // the tab the visitor picked
+  var savedGroup = 'all';  // remembered while a search term is active
   var AR = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
 
   function arNum(n) {
@@ -24,8 +25,23 @@
       .trim();
   }
 
+  // active === null means "no tab looks selected" (a search is running).
+  function paintTabs(active) {
+    tabs.forEach(function (o) {
+      var on = active !== null && o.getAttribute('data-group') === active;
+      o.classList.toggle('on', on);
+      o.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
   function apply() {
     var term = norm(q ? q.value : '');
+    if (term) {
+      paintTabs(null);
+    } else {
+      group = savedGroup;
+      paintTabs(group);
+    }
     var shown = 0;
     cards.forEach(function (c) {
       var okGroup = !term || group === 'all' || c.getAttribute('data-group') === group;
@@ -46,11 +62,8 @@
   tabs.forEach(function (t) {
     t.addEventListener('click', function () {
       group = t.getAttribute('data-group');
-      tabs.forEach(function (o) {
-        var on = (o === t);
-        o.classList.toggle('on', on);
-        o.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
+      savedGroup = group;
+      paintTabs(group);
       apply();
     });
   });
