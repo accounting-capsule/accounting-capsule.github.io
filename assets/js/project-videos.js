@@ -4,13 +4,13 @@
   // A video can be a plain link, or an object { url: '...', vertical: true } for a vertical (9:16) video.
   var VIDEOS = {
     'coffee-vending': { study: { url: 'https://www.youtube.com/shorts/W4b27ZYGQ54', vertical: true }, excel: '' },
-    'laundry-delivery': { study: '', excel: '' },
-    'mobile-accessories-store': { study: '', excel: '' },
-    'printing-mugs-tshirts': { study: '', excel: '' },
-    'home-desserts': { study: '', excel: '' },
+    'laundry-delivery': { study: { url: 'https://www.youtube.com/shorts/ZmeD2VXIZQY', vertical: true }, excel: '' },
+    'mobile-accessories-store': { study: { url: 'https://www.youtube.com/shorts/gsMsUeKnY7g', vertical: true }, excel: '' },
+    'printing-mugs-tshirts': { study: { url: 'https://www.youtube.com/shorts/KZEzZWbZOD8', vertical: true }, excel: '' },
+    'home-desserts': { study: { url: 'https://www.youtube.com/shorts/uAI7bghbH3o', vertical: true }, excel: '' },
     'spices-packaging': { study: '', excel: '' },
-    'alterations-sewing': { study: '', excel: '' },
-    'mobile-repair': { study: '', excel: '' }
+    'alterations-sewing': { study: { url: 'https://www.youtube.com/shorts/_dbVEew0pNk', vertical: true }, excel: '' },
+    'mobile-repair': { study: { url: 'https://www.youtube.com/shorts/3LgpoFxBuWI', vertical: true }, excel: '' }
   };
   var LABELS = { study: 'فيديو شرح الدراسة', excel: 'فيديو شرح ملف Excel' };
   var BOX = 'flex:1 1 240px;min-width:0;border:1px solid #d5dde5;border-radius:10px;padding:.9rem 1rem;background:#fff';
