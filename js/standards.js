@@ -40,9 +40,8 @@
     return out;
   }
 
-  // Whole search term plus every one-token substitution of its Latin forms.
-  function alts(term) {
-    var toks = term.split(' ');
+  // Fallback for very long terms: one substitution at a time, as before.
+  function singleAlts(toks, term) {
     var res = [];
     toks.forEach(function (t, i) {
       forms(t).forEach(function (v) {
@@ -52,6 +51,32 @@
         if (s !== term && res.indexOf(s) === -1) { res.push(s); }
       });
     });
+    return res;
+  }
+
+  // Every combination of the term's Latin plural forms, capped so typing stays instant.
+  function alts(term) {
+    var toks = term.split(' ').filter(function (t) { return t !== ''; });
+    var opts = toks.map(function (t) { return [t].concat(forms(t)); });
+    var size = 1;
+    for (var i = 0; i < opts.length; i++) {
+      size *= opts[i].length;
+      if (size > 512) { return singleAlts(toks, term); }
+    }
+    if (size <= 1) { return []; }
+    var res = [];
+    var idx = toks.map(function () { return 0; });
+    for (var n = 0; n < size; n++) {
+      var parts = [];
+      for (i = 0; i < opts.length; i++) { parts.push(opts[i][idx[i]]); }
+      var s = parts.join(' ');
+      if (s !== term && res.indexOf(s) === -1) { res.push(s); }
+      for (i = opts.length - 1; i >= 0; i--) {
+        idx[i]++;
+        if (idx[i] < opts[i].length) { break; }
+        idx[i] = 0;
+      }
+    }
     return res;
   }
 
