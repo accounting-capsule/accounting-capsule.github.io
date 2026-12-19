@@ -44,7 +44,7 @@
     }
     var shown = 0;
     cards.forEach(function (c) {
-      var okGroup = !term || group === 'all' || c.getAttribute('data-group') === group;
+      var okGroup = term !== '' || group === 'all' || c.getAttribute('data-group') === group;
       var okTerm = !term || norm(c.getAttribute('data-search')).indexOf(term) !== -1;
       if (okGroup && okTerm) {
         c.removeAttribute('hidden');
