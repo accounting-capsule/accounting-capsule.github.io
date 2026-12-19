@@ -7,20 +7,13 @@
   var emptyEl = document.getElementById('std-empty');
   var group = 'all';       // the tab the visitor picked
   var savedGroup = 'all';  // remembered while a search term is active
+  var current = '';
   var AR = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
 
   function arNum(n) {
     return String(n).split('').map(function (d) {
       return AR[parseInt(d, 10)] || d;
     }).join('');
-  }
-
-  // Latin plurals only, so "inventory" and "inventories" meet.
-  function foldLatin(w) {
-    if (!/^[a-z]+$/.test(w)) { return w; }
-    if (w.length > 4 && /ies$/.test(w)) { return w.slice(0, -3) + 'y'; }
-    if (w.length > 3 && /s$/.test(w)) { return w.slice(0, -1); }
-    return w;
   }
 
   function norm(s) {
@@ -30,10 +23,34 @@
       .replace(/ة/g, 'ه')
       .replace(/[\u064B-\u0652\u0670]/g, '')
       .replace(/\s+/g, ' ')
-      .trim()
-      .split(' ')
-      .map(foldLatin)
-      .join(' ');
+      .trim();
+  }
+
+  // Latin-only plural forms of one token: singular -> plural and plural -> singular.
+  function forms(t) {
+    var out = [];
+    if (!/^[a-z]+$/.test(t)) { return out; }
+    if (t.length > 4 && /ies$/.test(t)) { out.push(t.slice(0, -3) + 'y'); }
+    if (t.length > 4 && /es$/.test(t)) { out.push(t.slice(0, -2)); }
+    if (t.length > 3 && /s$/.test(t)) { out.push(t.slice(0, -1)); }
+    out.push(t + 's');
+    if (/y$/.test(t)) { out.push(t.slice(0, -1) + 'ies'); }
+    return out;
+  }
+
+  // Whole search term plus every one-token substitution of its Latin forms.
+  function alts(term) {
+    var toks = term.split(' ');
+    var res = [];
+    toks.forEach(function (t, i) {
+      forms(t).forEach(function (v) {
+        var copy = toks.slice();
+        copy[i] = v;
+        var s = copy.join(' ');
+        if (s !== term && res.indexOf(s) === -1) { res.push(s); }
+      });
+    });
+    return res;
   }
 
   // active === null means "no tab looks selected" (a search is running).
@@ -45,8 +62,21 @@
     });
   }
 
+  var altTerms = [];
+
+  function matches(raw) {
+    var hay = norm(raw);
+    if (hay.indexOf(current) !== -1) { return true; }
+    for (var i = 0; i < altTerms.length; i++) {
+      if (hay.indexOf(altTerms[i]) !== -1) { return true; }
+    }
+    return false;
+  }
+
   function apply() {
     var term = norm(q ? q.value : '');
+    current = term;
+    altTerms = term ? alts(term) : [];
     if (term) {
       paintTabs(null);
     } else {
@@ -56,7 +86,7 @@
     var shown = 0;
     cards.forEach(function (c) {
       var okGroup = term !== '' || group === 'all' || c.getAttribute('data-group') === group;
-      var okTerm = !term || norm(c.getAttribute('data-search')).indexOf(term) !== -1;
+      var okTerm = !term || matches(c.getAttribute('data-search'));
       if (okGroup && okTerm) {
         c.removeAttribute('hidden');
         shown++;
