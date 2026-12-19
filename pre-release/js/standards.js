@@ -15,6 +15,14 @@
     }).join('');
   }
 
+  // Latin plurals only, so "inventory" and "inventories" meet.
+  function foldLatin(w) {
+    if (!/^[a-z]+$/.test(w)) { return w; }
+    if (w.length > 4 && /ies$/.test(w)) { return w.slice(0, -3) + 'y'; }
+    if (w.length > 3 && /s$/.test(w)) { return w.slice(0, -1); }
+    return w;
+  }
+
   function norm(s) {
     return (s || '').toLowerCase()
       .replace(/[أإآٱ]/g, 'ا')
@@ -22,7 +30,10 @@
       .replace(/ة/g, 'ه')
       .replace(/[\u064B-\u0652\u0670]/g, '')
       .replace(/\s+/g, ' ')
-      .trim();
+      .trim()
+      .split(' ')
+      .map(foldLatin)
+      .join(' ');
   }
 
   // active === null means "no tab looks selected" (a search is running).
