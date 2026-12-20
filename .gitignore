@@ -8,3 +8,24 @@
 /admin-data/
 /fixes.md
 *.prompt.txt
+
+# Added 20 Dec 2026 — never let these into the public repo (see history audit).
+/_held/
+/_drafts/
+/drafts/
+*.draft
+*.draft.*
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secrets*
+/tmp/
+*.diff
+*.patch
+*.bak
+*.orig
+*.log

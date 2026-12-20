@@ -1,0 +1,29 @@
+#!/bin/bash
+# Blocks drafts, secrets and internal tooling from entering the public repository.
+# Enable per clone with: git config core.hooksPath .githooks  (this setting is local,
+# not cloned — a fresh copy needs the command again or the hook stays dormant).
+set -u
+LIST=${GUARD_TEST_LIST:-$(git diff --cached --name-only --diff-filter=ACMR)}
+BAD=""
+while IFS= read -r f; do
+  [ -z "$f" ] && continue
+  case "$f" in
+    _held/*|_drafts/*|drafts/*|*.draft|*.draft.*) BAD="$BAD
+  [مسودة] $f";;
+    .env|.env.*|*/.env|*/.env.*|*.pem|*.key|*.p12|*.pfx|*credentials*|*secrets*) BAD="$BAD
+  [سر/إعدادات] $f";;
+    build*.py|test*.py|gen*.py|make*.py|mk*.py|*/build*.py|*/test*.py|*/gen*.py|scripts/*.py) 
+       case "$f" in scripts/check-links.py|scripts/check-publication-status.py) ;;
+       *) BAD="$BAD
+  [أداة داخلية] $f";; esac;;
+    /tmp/*|tmp/*|*.diff|*.patch|*.bak|*.orig|*.log) BAD="$BAD
+  [ملف مؤقت] $f";;
+  esac
+done <<< "$LIST"
+if [ -n "$BAD" ]; then
+  echo "COMMIT BLOCKED — الفئات دي ممنوعة في الريبو العام:" >&2
+  echo "$BAD" >&2
+  echo "انقل الملف بره الريبو أو استخدم git commit --no-verify بعد مراجعة بشرية." >&2
+  exit 1
+fi
+exit 0
