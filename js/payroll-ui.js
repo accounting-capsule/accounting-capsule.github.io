@@ -52,6 +52,7 @@
     }
   }
 
+  var wired = false;
   function init(r) {
     rules = r;
     var si = r.social_insurance, it = r.income_tax;
@@ -67,9 +68,9 @@
       var a = document.createElement('a'); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = s.title;
       var li = document.createElement('li'); li.appendChild(a); return li;
     });
-    var ul = $('prSources'); src.forEach(function (li) { ul.appendChild(li); });
+    var ul = $('prSources'); ul.innerHTML = ''; src.forEach(function (li) { ul.appendChild(li); });
     $('prUpdated').textContent = 'الأرقام سارية من ' + dAr(r.effective_from) + ' إلى ' + dAr(r.effective_to) + '.';
-    ['prGross', 'prInsured', 'prInsOverride'].forEach(function (id) { $(id).addEventListener('input', render); });
+    if (!wired) { ['prGross', 'prInsured', 'prInsOverride'].forEach(function (id) { $(id).addEventListener('input', render); }); wired = true; }
     render();
   }
 
@@ -84,8 +85,7 @@
         });
         sel.value = def;
         sel.addEventListener('change', function () {
-          $('prBadge').textContent = data.years[sel.value].label_ar;
-          render();
+          init(data.years[sel.value]);
         });
       }
       current = data;
