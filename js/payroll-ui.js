@@ -4,7 +4,7 @@
   var fmt = function (n) { return Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
   var fmt0 = function (n) { return Number(n).toLocaleString('en-US', { maximumFractionDigits: 0 }); };
   var pct = function (r) { return (Math.round(r * 10000) / 100) + '%'; };
-  var rules = null;
+  var rules = null, current = null;
   var MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
   function dAr(iso) { var a = iso.split('-'); return Number(a[2]) + ' ' + MONTHS[Number(a[1]) - 1] + ' ' + a[0]; }
 
@@ -21,6 +21,7 @@
   }
 
   function render() {
+    if (current && current.years) { var sel=$('prYear'); var k=sel?sel.value:Object.keys(current.years).sort().pop(); rules = current.years[k]; }
     if (!rules) return;
     var err = $('prErr'); err.textContent = '';
     var g = readNum('prGross'), w = readNum('prInsured'), o = readNum('prInsOverride');
@@ -67,12 +68,35 @@
       var li = document.createElement('li'); li.appendChild(a); return li;
     });
     var ul = $('prSources'); src.forEach(function (li) { ul.appendChild(li); });
-    $('prUpdated').textContent = 'الأرقام سارية من ' + dAr(r.effective_from) + ' إلى ' + dAr(r.effective_to) + '. تُضاف أرقام 2027 فور نشر مصدر رسمي لها من الهيئة القومية للتأمين الاجتماعي.';
+    $('prUpdated').textContent = 'الأرقام سارية من ' + dAr(r.effective_from) + ' إلى ' + dAr(r.effective_to) + '.';
     ['prGross', 'prInsured', 'prInsOverride'].forEach(function (id) { $(id).addEventListener('input', render); });
     render();
   }
 
-  fetch('assets/payroll/tax-rules.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(init).catch(function () {
+  function boot(data) {
+    if (data && data.years) {
+      var def = String(data.default_year || Object.keys(data.years).sort().pop());
+      var sel = $('prYear');
+      if (sel) {
+        sel.innerHTML = '';
+        Object.keys(data.years).sort().forEach(function (y) {
+          var o = document.createElement('option'); o.value = y; o.textContent = data.years[y].label_ar || y; sel.appendChild(o);
+        });
+        sel.value = def;
+        sel.addEventListener('change', function () {
+          $('prBadge').textContent = data.years[sel.value].label_ar;
+          render();
+        });
+      }
+      current = data;
+      init(data.years[def]);
+      return;
+    }
+    current = { years: { 'x': data } };
+    init(data);
+  }
+
+  fetch('assets/payroll/tax-rules.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(boot).catch(function () {
     $('prErr').textContent = 'تعذر تحميل جدول القواعد. أعد تحميل الصفحة.';
   });
 })();
