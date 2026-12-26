@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة التحكم — كبسولة المحاسب</title>
+<meta name="description" content="إدارة الدروس والملفات والمتدربين.">
+<meta name="theme-color" content="#0a1628">
+<meta property="og:title" content="لوحة التحكم — كبسولة المحاسب">
+<meta property="og:description" content="إدارة الدروس والملفات والمتدربين.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css?v=20261215b">
+<link rel="stylesheet" href="assets/css/pages.css">
+<meta name="robots" content="noindex,nofollow">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="admin.html" aria-label="لوحة التحكم — كبسولة المحاسب">
+      <span class="logo-mark"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-45 32 32)"><rect x="16" y="23" width="32" height="18" rx="9" fill="#d4a017"/><path d="M32 23h7a9 9 0 0 1 0 18h-7z" fill="#e7b93a"/></g><path d="M19 47l7-7M24 50l7-7" stroke="#10b981" stroke-width="3" stroke-linecap="round"/></svg></span>
+      <span class="logo-text"><strong>كبسولة المحاسب</strong><span>لوحة التحكم</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+        <a class="navlink" href="index.html">الرئيسية</a>
+        <a class="navlink" href="course.html">الكورس</a>
+        <a class="navlink" href="admin.html" aria-current="page">لوحة التحكم</a>
+        <a class="btn btn-ghost btn-sm" href="admin-login.html">خروج</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container dash">
+    <div class="admin-head">
+      <div>
+        <h1>لوحة التحكم</h1>
+        <p>الدروس، الملفات، والمتدربين في مكان واحد.</p>
+      </div>
+      <span class="chip">حساب أدمن</span>
+    </div>
+
+    
+
+    <div class="stats" id="stats"></div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="panel-students" id="tab-students">المتدربين</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="panel-account" id="tab-account">اعمل حساب</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="panel-pricing" id="tab-pricing">السعر</button>
+    </div>
+
+
+
+    <section class="panel is-active" id="panel-students" role="tabpanel" aria-labelledby="tab-students">
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>المتدرب</th><th>الإيميل</th><th>الحالة</th><th>تاريخ التسجيل</th><th></th></tr></thead>
+          <tbody id="student-tbody"></tbody>
+        </table>
+      </div>
+      <p class="admin-note">«تفعيل» بيفتح الملفات واللايف. «إيقاف» بيقفل الحساب على طول. «كلمة السر» بتعمل باسورد جديد للمتدرب.</p>
+    </section>
+
+    <section class="panel" id="panel-account" role="tabpanel" aria-labelledby="tab-account">
+      <div class="card card-pad" style="max-width:560px">
+        <h3>اعمل حساب لأي حد</h3>
+        <p class="muted" style="margin-top:8px;font-size:15px">بتديله الإيميل والباسورد المؤقت، وبيغيّره بعد أول دخول. التسجيل الذاتي من صفحة التسجيل شغال عادي جنب ده.</p>
+        <button class="btn btn-primary" type="button" data-new-account style="margin-top:20px">اعمل حساب جديد</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-pricing" role="tabpanel" aria-labelledby="tab-pricing">
+      <div class="card card-pad" style="max-width:640px">
+        <h3>سعر الكورس</h3>
+        <p class="muted" style="margin-top:8px;font-size:15px">انت اللي بتحدد. لو خليته مجاني، كل الدروس بتفتح لأي حساب مفعّل. لو مدفوع، الدرس بيتفتح للمشتركين بس.</p>
+        <label class="field" style="display:flex;align-items:center;gap:10px;margin-top:18px">
+          <input type="checkbox" id="course-free">
+          <span>الكورس مجاني بالكامل</span>
+        </label>
+        <div class="field">
+          <label for="course-price">السعر بالجنيه</label>
+          <input class="input" id="course-price" type="number" min="0" step="50" dir="ltr" placeholder="مثال: 1500">
+          <span class="hint">بيظهر على صفحة الكورس وصفحة القفل. سيب خانة الكورس المجاني شغالة لو مش عايز سعر.</span>
+        </div>
+        <button class="btn btn-primary" type="button" id="save-course-price">احفظ</button>
+        <p class="form-error" id="price-error" hidden></p>
+        <p class="hint" id="price-done" hidden>اتحفظ، والتغيير بيظهر على الموقع على طول.</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:24px">
+        <table class="data">
+          <thead><tr><th>#</th><th>الدرس</th><th>الحالة</th><th></th></tr></thead>
+          <tbody id="pricing-tbody"></tbody>
+        </table>
+      </div>
+      <p class="admin-note">«مجاني» بيفتح الدرس لأي حساب مفعّل. «مدفوع» بيفتحه للمشتركين اللي اشتراكهم نشط.</p>
+
+      <div class="card card-pad" style="margin-top:24px;max-width:640px">
+        <h3>الدفع</h3>
+        <p class="muted" style="margin-top:8px;font-size:15px">بوابة الدفع لسه مش متاحة. دلوقتي بتفعّل اشتراك المتدرب بنفسك من تبويب المتدربين بعد ما تستلم المبلغ، والدفع الأونلاين هيتضاف بعد ما تحدد طريقته.</p>
+      </div>
+    </section>
+
+
+  </div>
+
+  <dialog class="dialog" id="dlg-post">
+    <form id="post-form">
+      <h3 id="post-dlg-title">أضف مقال</h3>
+      <input type="hidden" id="post-id">
+      <input type="hidden" id="post-type">
+      <div class="field"><label for="post-title">العنوان</label><input class="input" id="post-title" required></div>
+      <div class="field"><label for="post-cat">التصنيف</label>
+        <select class="input" id="post-cat">
+          <option value="feasibility">دراسة جدوى</option>
+          <option value="finance">إدارة مالية</option>
+          <option value="excel">إكسل</option>
+          <option value="pricing">تسعير</option>
+          <option value="startup">بداية مشروع</option>
+          <option value="accounting">محاسبة عملية</option>
+        </select>
+      </div>
+      <div class="field"><label for="post-meta" id="post-meta-label">مدة القراءة (دقايق)</label><input class="input" id="post-meta" dir="ltr" placeholder="8"></div>
+      <div class="field" id="post-url-field"><label for="post-url">رابط يوتيوب</label><input class="input" id="post-url" dir="ltr" placeholder="https://youtu.be/..."></div>
+      <div class="field"><label for="post-excerpt">مقتطف قصير</label><textarea class="input" id="post-excerpt" rows="3"></textarea></div>
+      <div class="field"><label for="post-status">الحالة</label>
+        <select class="input" id="post-status"><option value="published">منشور</option><option value="hidden">مخفي</option></select>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" type="button" data-close>إلغاء</button>
+        <button class="btn btn-primary" type="submit">حفظ</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="dialog" id="dlg-lesson">
+    <form id="lesson-form">
+      <h3 id="lesson-dlg-title">أضف درس</h3>
+      <input type="hidden" id="lesson-id">
+      <div class="field"><label for="lesson-title">عنوان الدرس</label><input class="input" id="lesson-title" required></div>
+      <div class="field"><label for="lesson-module">الوحدة</label>
+        <select class="input" id="lesson-module">
+          <option>الوحدة 1</option><option>الوحدة 2</option><option>الوحدة 3</option>
+        </select>
+      </div>
+      <div class="field"><label for="lesson-dur">مدة الفيديو (اختياري)</label><input class="input" id="lesson-dur" placeholder="" dir="ltr"></div>
+      <div class="field"><label for="lesson-status">الحالة</label>
+        <select class="input" id="lesson-status"><option value="published">منشور</option><option value="hidden">مخفي</option></select>
+      </div>
+      <label class="checkbox"><input type="checkbox" id="lesson-free"><span>معاينة مجانية بدون دفع</span></label>
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" type="button" data-close>إلغاء</button>
+        <button class="btn btn-primary" type="submit">حفظ</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="dialog" id="dlg-pass">
+    <form id="pass-form">
+      <h3>كلمة سر جديدة</h3>
+      <input type="hidden" id="pass-student">
+      <div class="field">
+        <label for="pass-value">الباسورد الجديد</label>
+        <input class="input" id="pass-value" type="text" autocomplete="new-password" placeholder="اكتب باسورد مؤقت">
+        <span class="hint">المتدرب بيغيّره بعد أول دخول. الباسورد بيتحفظ مشفّر في قاعدة البيانات، ومش بيتخزن في المتصفح.</span>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" type="button" data-close>إلغاء</button>
+        <button class="btn btn-primary" type="submit">غيّرها</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="dialog" id="dlg-account">
+    <form id="account-form">
+      <h3>حساب جديد</h3>
+      <div class="field"><label for="acc-name">الاسم</label><input class="input" id="acc-name" required></div>
+      <div class="field"><label for="acc-email">الإيميل</label><input class="input" id="acc-email" type="email" dir="ltr" required></div>
+      <div class="field"><label for="acc-pass">باسورد مؤقت</label><input class="input" id="acc-pass" type="text" autocomplete="new-password"></div>
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" type="button" data-close>إلغاء</button>
+        <button class="btn btn-primary" type="submit">اعمله</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+</main>
+<script src="assets/js/admin.js" defer></script>
+<script src="assets/js/admin-students.js" defer></script>
+<script src="assets/js/admin-pricing.js" defer></script>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <a class="logo" href="index.html">
+          <span class="logo-mark"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-45 32 32)"><rect x="16" y="23" width="32" height="18" rx="9" fill="#d4a017"/><path d="M32 23h7a9 9 0 0 1 0 18h-7z" fill="#e7b93a"/></g><path d="M19 47l7-7M24 50l7-7" stroke="#10b981" stroke-width="3" stroke-linecap="round"/></svg></span>
+          <span class="logo-text"><strong>كبسولة المحاسب</strong><span>منصة كورسات عمر البدري</span></span>
+        </a>
+        <p>كورس واحد مركّز في المحاسبة العملية: فيديو مجاني على يوتيوب، وشيتات وجلسات لايف وشهادة في الجزء المدفوع.</p>
+      </div>
+      <div class="footer-col">
+        <h4>المنصة</h4>
+        <div class="footer-links">
+          <a href="course.html">الكورس</a>
+          <a href="lesson-1.html">الدرس الأول مجانًا</a>
+          <a href="dashboard.html">لوحة الطالب</a>
+          <a href="login.html">تسجيل الدخول</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>معلومات</h4>
+        <div class="footer-links">
+          <a href="terms.html">الشروط والاسترجاع</a>
+          <a href="terms.html#privacy">الخصوصية</a>
+          <a href="terms.html#live">سياسة اللايف</a>
+          <a href="register.html">اعمل حساب</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> كبسولة المحاسب — كل الحقوق محفوظة.</span>
+      <span>الدفع بفودافون كاش أو إنستاباي · التفعيل بضغطة</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/backend.js?v=20261215c"></script>
+<script src="assets/js/pricing.js" defer></script>
+<script src="assets/js/article.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

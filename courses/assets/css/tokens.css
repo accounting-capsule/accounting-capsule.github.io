@@ -1,0 +1,50 @@
+/* نظام التصميم — القيم المعتمدة في خطة v4 (القسم 6) */
+:root{
+  /* الألوان */
+  --bg:#0a1628;
+  --bg-deep:#08111f;
+  --card:#16324f;
+  --card-line:#4a6fa5;
+  --border:rgba(74,111,165,.55);
+  --border-soft:rgba(74,111,165,.28);
+  --text:#e2e8f0;
+  --muted:#94a3b8;
+  --gold:#d4a017;
+  --gold-hi:#e7b93a;
+  --gold-tint:rgba(212,160,23,.13);
+  --success:#10b981;
+  --success-tint:rgba(16,185,129,.12);
+  --danger:#f87171;        /* نص الخطأ فقط */
+  --danger-line:#dc2626;   /* حدود وأيقونات على خلفية الصفحة فقط */
+  --danger-card:#ef4444;   /* حدود وأيقونات على الكروت */
+  --paper:#f8fafc;         /* ورقة الصفحات النصية الطويلة */
+  --paper-text:#1a365d;
+  --paper-muted:#475569;
+  --paper-line:#dde5ee;
+
+  /* الخطوط */
+  --font-ar:"Tajawal",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --font-num:"Inter","Tajawal",system-ui,Arial,sans-serif;
+
+  /* المقاسات: أساسي 16، ارتفاع سطر 1.8، عناوين 24 و32، صغير 14 */
+  --fs-sm:14px;
+  --fs-base:16px;
+  --fs-h3:20px;
+  --fs-h2:24px;
+  --fs-h1:32px;
+  --lh:1.8;
+  --lh-tight:1.45;
+
+  /* مسافات */
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px;
+  --s6:32px; --s7:48px; --s8:64px; --s9:96px;
+
+  /* استدارة وظلال */
+  --r-sm:10px; --r:14px; --r-lg:20px; --r-pill:999px;
+  --shadow:0 1px 2px rgba(4,9,20,.4), 0 12px 32px rgba(4,9,20,.26);
+  --shadow-lg:0 24px 64px rgba(4,9,20,.48);
+
+  --container:1120px;
+  --header-h:76px;
+  --focus:#e7b93a;
+}

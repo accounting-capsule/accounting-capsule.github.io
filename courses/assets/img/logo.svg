@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" role="img" aria-label="كبسولة المحاسب">
+  <g transform="rotate(-45 32 32)">
+    <rect x="16" y="23" width="32" height="18" rx="9" fill="#d4a017"/>
+    <path d="M32 23h7a9 9 0 0 1 0 18h-7z" fill="#e7b93a"/>
+  </g>
+  <path d="M19 47l7-7M24 50l7-7" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+</svg>
