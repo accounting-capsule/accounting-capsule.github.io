@@ -24,14 +24,7 @@
       { id: 3, name: "شيت القيود — تمارين", lesson: "الدرس 4", size: "260 كيلو", type: "XLSX", locked: true },
       { id: 4, name: "قائمة مراجعة الإقفال الشهري", lesson: "الدرس 8", size: "310 كيلو", type: "PDF", locked: true }
     ],
-    students: [
-      { id: 1, name: "أحمد سيد", email: "ahmed@example.com", status: "active", joined: "2026-12-02" },
-      { id: 2, name: "منى عبد الله", email: "mona@example.com", status: "pending", joined: "2026-12-14" },
-      { id: 3, name: "محمود حسن", email: "mahmoud@example.com", status: "active", joined: "2026-12-05" },
-      { id: 4, name: "سارة إبراهيم", email: "sara@example.com", status: "suspended", joined: "2026-11-28" },
-      { id: 5, name: "كريم فؤاد", email: "karim@example.com", status: "pending", joined: "2026-12-13" },
-      { id: 6, name: "هبة علي", email: "heba@example.com", status: "active", joined: "2026-12-09" }
-    ]
+    students: []
   };
 
   function load() {
