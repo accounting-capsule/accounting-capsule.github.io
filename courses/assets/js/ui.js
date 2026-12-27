@@ -37,7 +37,17 @@
 
   /* حوارات */
   document.addEventListener("click", function (e) {
-    var el = e.target.closest ? e.target.closest("[data-close]") : null;
+    var t = e.target.closest ? e.target : null;
+    if (!t) { return; }
+    /* فتح حوار الحساب الجديد */
+    if (t.closest("[data-new-account]")) {
+      var f = document.getElementById("account-form");
+      if (f) { f.reset(); }
+      var dlg = document.getElementById("dlg-account");
+      if (dlg && dlg.showModal) { dlg.showModal(); }
+      return;
+    }
+    var el = t.closest("[data-close]");
     if (!el) { return; }
     var d = el.closest("dialog");
     if (d && d.close) { d.close(); }
