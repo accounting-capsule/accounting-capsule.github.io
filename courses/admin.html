@@ -16,6 +16,23 @@
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/components.css?v=20261215b">
 <link rel="stylesheet" href="assets/css/pages.css">
+<style>
+  /* لوحة التقارير */
+  .rep-bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-end;margin-bottom:8px}
+  .rep-range{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+  .rep-field{display:flex;flex-direction:column;gap:4px;font-size:var(--fs-sm);color:var(--muted)}
+  .rep-field .input{padding:8px 10px;min-width:140px}
+  .rep-export{display:flex;flex-wrap:wrap;gap:8px}
+  .rep-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:24px}
+  @media (max-width:860px){.rep-grid{grid-template-columns:1fr}}
+  .funnel-row{display:grid;grid-template-columns:1fr 1.2fr auto;gap:10px;align-items:center;margin-top:12px;font-size:var(--fs-sm)}
+  .funnel-label{color:var(--muted)}
+  .funnel-bar{height:12px;border-radius:var(--r-pill);background:rgba(74,111,165,.25);overflow:hidden}
+  .funnel-bar span{display:block;height:100%;border-radius:inherit;background:var(--gold-hi,#d4a017)}
+  .funnel-num{font-weight:600;min-width:64px;text-align:end}
+  .funnel-num small{color:var(--muted);font-weight:400}
+  #rep-kpis{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+</style>
 <meta name="robots" content="noindex,nofollow">
 </head>
 <body>
@@ -33,7 +50,7 @@
         <a class="navlink" href="index.html">الرئيسية</a>
         <a class="navlink" href="course.html">الكورس</a>
         <a class="navlink" href="admin.html" aria-current="page">لوحة التحكم</a>
-        <a class="btn btn-ghost btn-sm" href="admin-login.html">خروج</a>
+        <a class="btn btn-ghost btn-sm" href="admin-login.html" id="admin-logout">خروج</a>
     </nav>
   </div>
 </header>
@@ -56,6 +73,7 @@
       <button class="tab" role="tab" aria-selected="true" aria-controls="panel-students" id="tab-students">المتدربين</button>
       <button class="tab" role="tab" aria-selected="false" aria-controls="panel-account" id="tab-account">اعمل حساب</button>
       <button class="tab" role="tab" aria-selected="false" aria-controls="panel-pricing" id="tab-pricing">السعر</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="panel-reports" id="tab-reports">التقارير</button>
     </div>
 
 
@@ -110,6 +128,87 @@
       </div>
     </section>
 
+    <section class="panel" id="panel-reports" role="tabpanel" aria-labelledby="tab-reports">
+      <div class="rep-bar">
+        <div class="rep-range">
+          <label class="rep-field">من <input class="input" type="date" id="rep-from" dir="ltr"></label>
+          <label class="rep-field">إلى <input class="input" type="date" id="rep-to" dir="ltr"></label>
+          <button class="btn btn-ghost btn-sm" type="button" id="rep-apply">طبّق</button>
+          <button class="btn btn-quiet btn-sm" type="button" data-rep-refresh>آخر ٣٠ يوم</button>
+        </div>
+        <div class="rep-export">
+          <button class="btn btn-ghost btn-sm" type="button" data-csv="payments">CSV المدفوعات</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-csv="students">CSV المتدربين</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-csv="progress">CSV التقدم</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-csv="daily">CSV اليومي</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-csv="activity">CSV النشاط</button>
+        </div>
+      </div>
+      <p class="hint" id="rep-status">بيتم تحميل الأرقام من قاعدة البيانات…</p>
+
+      <div id="reports-root">
+        <div class="stats" id="rep-kpis"></div>
+
+        <div class="rep-grid">
+          <section class="card card-pad">
+            <div class="card-head"><h3>القمع</h3><span class="chip">تسجيل ← تفعيل ← درس ١ ← آخر درس</span></div>
+            <div id="rep-funnel"></div>
+          </section>
+
+          <section class="card card-pad">
+            <div class="card-head"><h3>أكتر درس الناس بتقف عنده</h3><span class="chip">آخر درس مفتوح من غير إتمام</span></div>
+            <div class="table-wrap">
+              <table class="data">
+                <thead><tr><th>#</th><th>الدرس</th><th>عدد المتدربين</th></tr></thead>
+                <tbody id="rep-stuck"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+        <section class="card card-pad" style="margin-top:24px">
+          <div class="card-head"><h3>الحركة اليومية</h3><span class="chip">آخر ٣١ يوم فيها حركة</span></div>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>اليوم</th><th>تسجيلات</th><th>تفعيلات</th><th>دفعات</th><th>إيراد</th></tr></thead>
+              <tbody id="rep-daily"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card card-pad" style="margin-top:24px">
+          <div class="card-head"><h3>المدفوعات</h3><span class="chip">في الفترة المحددة</span></div>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>التاريخ</th><th>المتدرب</th><th>الإيميل</th><th>المبلغ</th><th>الطريقة</th><th>الحالة</th><th>المرجع</th></tr></thead>
+              <tbody id="rep-payments"></tbody>
+            </table>
+          </div>
+          <p class="admin-note">الدفع الأونلاين لسه مش متاح. أول ما يشتغل، كل دفعة بتتسجل هنا بالطريقة والتاريخ والحالة، والمعلق بيتحسب عمره بالأيام.</p>
+        </section>
+
+        <section class="card card-pad" style="margin-top:24px">
+          <div class="card-head"><h3>تقدم المتدربين</h3><span class="chip">مكتمل من إجمالي الدروس</span></div>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>المتدرب</th><th>الإيميل</th><th>الاشتراك</th><th>مكتمل</th><th>التقدم</th><th>آخر نشاط</th></tr></thead>
+              <tbody id="rep-students"></tbody>
+            </table>
+          </div>
+          <p class="admin-note">الأرقام دي بتيجي من تسجيل فعلي لفتح الدروس وإتمامها على صفحات الدروس نفسها.</p>
+        </section>
+
+        <section class="card card-pad" style="margin-top:24px">
+          <div class="card-head"><h3>سجل نشاط الأدمن</h3><span class="chip">آخر ٤٠ حركة</span></div>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>التاريخ</th><th>الإجراء</th><th>الهدف</th><th>الأدمن</th></tr></thead>
+              <tbody id="rep-activity"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </section>
 
   </div>
 
@@ -195,9 +294,10 @@
 
   <div class="toast" id="toast" role="status" hidden></div>
 </main>
-<script src="assets/js/admin.js" defer></script>
+<script src="assets/js/ui.js" defer></script>
 <script src="assets/js/admin-students.js" defer></script>
 <script src="assets/js/admin-pricing.js" defer></script>
+<script src="assets/js/admin-reports.js" defer></script>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
@@ -233,7 +333,7 @@
     </div>
   </div>
 </footer>
-<script src="assets/js/backend.js?v=20261215c"></script>
+<script src="assets/js/backend.js?v=20261227a"></script>
 <script src="assets/js/pricing.js" defer></script>
 <script src="assets/js/article.js" defer></script>
 <script src="assets/js/app.js" defer></script>

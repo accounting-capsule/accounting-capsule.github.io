@@ -50,70 +50,70 @@
   <div class="container dash" id="dash-root">
     <div class="dash-head">
       <div>
-        <h1>أهلًا <span id="dash-name">عمر</span></h1>
+        <h1>أهلًا <span id="dash-name">بيك</span></h1>
         <p id="dash-sub">حسابك متأكد، والاشتراك لسه بيتفعّل.</p>
       </div>
       <a class="text-link" href="#" id="dash-logout">خروج</a>
     </div>
 
-    <section class="card status-card">
+    <section class="card status-card" id="dash-status">
       <div class="status-top">
         <div>
-          <h3>طلبك رقم <span class="num" dir="ltr">#1042</span></h3>
-          <p>وصل الساعة <span class="num">2:15</span> م، ولسه بيتراجع. التفعيل خلال ساعة في مواعيد العمل، وأقصى مدة <span class="num">12</span> ساعة — وهنبعتلك إيميل أول ما يتفعل.</p>
+          <h3 id="dash-status-title">حالة حسابك</h3>
+          <p id="dash-status-text">بنشوف حالة حسابك دلوقتي…</p>
         </div>
-        <span class="badge badge--pending" id="dash-badge">قيد التفعيل</span>
+        <span class="badge badge--pending" id="dash-badge">…</span>
       </div>
-      <div class="steps" id="dash-steps">
-        <div class="step-pill is-done"><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span><span>رفعت إثبات التحويل</span></div>
-        <div class="step-pill is-now"><span class="dot num">2</span><span>بنراجع التحويل دلوقتي</span></div>
-        <div class="step-pill"><span class="dot num">3</span><span>التفعيل وفتح الملفات واللايف</span></div>
+      <p class="hint" id="dash-order" style="margin-top:12px">—</p>
+      <p class="hint" id="dash-sub-state" style="margin-top:6px">—</p>
+      <div class="steps" id="dash-steps" hidden>
+        <div class="step-pill is-done"><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>الحساب جاهز</span></div>
+        <div class="step-pill is-now"><span class="dot num">2</span><span>استنى تفعيل الاشتراك</span></div>
+        <div class="step-pill"><span class="dot num">3</span><span>الدروس والملفات تتفتح</span></div>
       </div>
     </section>
 
     <section class="card card-pad" id="dash-active" hidden>
       <div class="card-head"><h3>اشتراكك مفعّل</h3><span class="badge badge--active">مفعّل</span></div>
-      <p class="muted">كل الدروس والملفات والشهادة مفتوحة. كمّل من الدرس اللي وقفت عنده.</p>
+      <p class="muted">الدروس مفتوحة لك. كمّل من الدرس اللي وقفت عنده.</p>
       <a class="btn btn-primary btn-block" href="lesson-1.html" style="margin-top:20px">كمّل الدرس الأول</a>
     </section>
 
     <div class="dash-grid">
       <div class="dash-col">
         <section class="card card-pad">
-          <div class="card-head"><h3>تقدمي</h3><span class="muted">—</span></div>
-          <div class="progress"><span style="width:0%"></span></div>
+          <div class="card-head"><h3>تقدمي</h3><span class="muted" id="dash-progress-label">—</span></div>
+          <div class="progress"><span id="dash-progress-bar" style="width:0%"></span></div>
           <div class="stat-row">
-            <div class="stat"><b class="num">—</b><span>درس خلصته</span></div>
-            <div class="stat"><b class="num">—</b><span>درس باقي</span></div>
-            <div class="stat"><b class="num">—</b><span>من الكورس</span></div>
+            <div class="stat"><b class="num" id="dash-done">—</b><span>درس خلصته</span></div>
+            <div class="stat"><b class="num" id="dash-left">—</b><span>درس باقي</span></div>
+            <div class="stat"><b class="num" id="dash-total">—</b><span>من الكورس</span></div>
           </div>
-          <a class="btn btn-primary btn-block" href="lesson-1.html" style="margin-top:24px">كمل الدرس الأول</a>
+          <a class="btn btn-primary btn-block" href="lesson-1.html" id="dash-next" style="margin-top:24px">كمّل من مكانك</a>
         </section>
 
         <section class="card card-pad">
           <div class="card-head"><h3>اللي بعده</h3><span class="badge badge--muted">مقفول</span></div>
           <div class="file-row"><span class="lock"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span class="f-name">مدين ودائن: القيد المزدوج من غير لخبطة</span></div>
-          <p class="locked-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> الدرس ده بيفتح بعد التفعيل، ومعاه شيت التمارين.</p>
+          <p class="locked-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> الدرس ده بيفتح بعد التفعيل.</p>
         </section>
 
         <section class="card card-pad">
-          <div class="card-head"><h3>شهاداتي</h3><span class="chip">بتفتح بعد آخر درس</span></div>
-          <p class="muted">الشهادة بتطلع بعد آخر درس، وبندخّل اسمك زي ما تحب يظهر عليها.</p>
-          <p class="locked-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-2.5L17 21l-1.5-7.5"/></svg> بتفتح بعد التفعيل وإتمام الدروس.</p>
+          <div class="card-head"><h3>شهاداتي</h3><span class="chip">لسه مش متاحة</span></div>
+          <p class="muted">الشهادة لسه مش متاحة على المنصة. أول ما تتاح هتلاقيها هنا.</p>
         </section>
+
       </div>
 
       <div class="dash-col">
         <section class="card card-pad">
-          <div class="card-head"><h3>ملفاتي</h3><span class="badge badge--muted">مقفولة</span></div>
-          <div class="file-row"><span class="lock"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span class="f-name">شيت التمارين</span><span class="f-meta">قريب</span></div>
-          <div class="file-row"><span class="lock"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span class="f-name">ملخص الدرس</span><span class="f-meta">PDF</span></div>
-          <p class="locked-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> الملفات بتفتح مع التفعيل، وبتتحمّل بروابط موقّعة.</p>
+          <div class="card-head"><h3>ملفاتي</h3><span class="badge badge--muted">لسه مش متاحة</span></div>
+          <p class="muted">ملفات الدروس (شيتات إكسل وملخصات) لسه مش منشورة على المنصة. أول ما تنزل هتظهر هنا.</p>
         </section>
 
         <section class="card card-pad">
           <div class="card-head"><h3>اللايف</h3><span class="chip">مفيش جلسة دلوقتي</span></div>
-          <p class="muted">الجلسة الجاية هتظهر هنا قبلها بـ<span class="num">24</span> ساعة، ورابط Meet بيظهر قبلها بساعة ويتقفل بعدها.</p>
+          <p class="muted">مفيش جلسات لايف متاحة دلوقتي. أي جلسة هتظهر هنا قبلها بـ<span class="num">24</span> ساعة.</p>
         </section>
 
         <section class="card card-pad install-note">
@@ -162,9 +162,10 @@
     </div>
   </div>
 </footer>
-<script src="assets/js/backend.js?v=20261215c"></script>
+<script src="assets/js/backend.js?v=20261227a"></script>
 <script src="assets/js/pricing.js" defer></script>
 <script src="assets/js/article.js" defer></script>
+<script src="assets/js/dashboard.js" defer></script>
 <script src="assets/js/app.js" defer></script>
 </body>
 </html>

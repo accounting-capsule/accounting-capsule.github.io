@@ -34,6 +34,14 @@
     if (!iso) { return "—"; }
     try { return new Date(iso).toISOString().slice(0, 10); } catch (e) { return "—"; }
   }
+  function label(uid) {
+    var s = students.filter(function (x) { return String(x.id) === String(uid); })[0];
+    return s ? (s.email || s.full_name || uid) : uid;
+  }
+  function log(action, uid, meta) {
+    if (window.capsuleLogAdmin) { window.capsuleLogAdmin(action, label(uid), meta || {}); }
+  }
+
   function callAdmin(body) {
     if (!session) { return Promise.reject(new Error("مفيش جلسة.")); }
     return Capsule.db.fn("admin-users", body, session.access_token);
@@ -111,6 +119,7 @@
         .then(function (r) {
           if (!r || !r.ok) { throw new Error((r && r.error) || "مش قادر أفعّل."); }
           toast("اتفعّل الحساب.");
+          log("activate", el.getAttribute("data-live-activate"));
           return loadStudents();
         }).catch(function (err) { el.disabled = false; toast(err.message || "حصلت مشكلة."); });
     }
@@ -121,6 +130,7 @@
         .then(function (r) {
           if (!r || !r.ok) { throw new Error((r && r.error) || "مش قادر أوقف."); }
           toast("اتوقف الحساب.");
+          log("suspend", el.getAttribute("data-live-suspend"));
           return loadStudents();
         }).catch(function (err) { el.disabled = false; toast(err.message || "حصلت مشكلة."); });
     }
@@ -152,6 +162,7 @@
           var d = document.getElementById("dlg-pass");
           if (d && d.close) { d.close(); }
           toast("اتغيرت كلمة السر. ابعتها للمتدرب.");
+          log("set_password", uid);
         }).catch(function (err) { toast(err.message || "حصلت مشكلة."); })
         .then(function () { if (btn) { btn.disabled = false; } });
     }, true);
@@ -177,6 +188,7 @@
           var d = document.getElementById("dlg-account");
           if (d && d.close) { d.close(); }
           toast("اتعمل الحساب. ابعتهوله مع الباسورد المؤقت.");
+          if (window.capsuleLogAdmin) { window.capsuleLogAdmin("create_user", email, {}); }
           return loadStudents();
         }).catch(function (err) { toast(err.message || "حصلت مشكلة."); })
         .then(function () { if (btn) { btn.disabled = false; } });

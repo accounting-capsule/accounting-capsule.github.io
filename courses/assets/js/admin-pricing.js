@@ -106,6 +106,7 @@
     }).then(function (rows) {
       course = (rows && rows[0]) || course;
       done(isFree ? "اتحفظ: الكورس بقى مجاني." : "اتحفظ: السعر " + Math.round(price) + " جنيه.");
+      if (window.capsuleLogAdmin) { window.capsuleLogAdmin("save_price", course && course.title, { price_egp: isFree ? 0 : Math.round(price), is_free: isFree }); }
       toast("اتحفظ السعر.");
     }).catch(function (e) { fail(e.message || "مش قادر أحفظ."); })
       .then(function () { if (btn) { btn.disabled = false; } });
@@ -120,7 +121,11 @@
     var next = el.getAttribute("data-next") === "true";
     el.disabled = true;
     rest("lessons?id=eq." + id, { method: "PATCH", body: { is_free: next } })
-      .then(function () { toast(next ? "الدرس بقى مجاني." : "الدرس بقى مدفوع."); return loadAll(); })
+      .then(function () {
+        toast(next ? "الدرس بقى مجاني." : "الدرس بقى مدفوع.");
+        if (window.capsuleLogAdmin) { window.capsuleLogAdmin("toggle_free", "lesson " + id, { is_free: next }); }
+        return loadAll();
+      })
       .catch(function (err) { el.disabled = false; toast(err.message || "مش قادر أغيّر الدرس."); });
   }, true);
 

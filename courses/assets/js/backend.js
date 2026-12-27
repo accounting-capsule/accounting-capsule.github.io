@@ -6,6 +6,8 @@
    ============================================================ */
 (function (global) {
   'use strict';
+  /* لو الملف اتحمّل مرتين (نسخة قديمة في الكاش + نسخة جديدة)، ما نعيدش التشغيل */
+  if (global.Capsule && global.Capsule.auth) { return; }
 
   var CFG = {
     url: 'https://rpzyomkyobfwoshwyaym.supabase.co',
@@ -96,6 +98,18 @@
     }).then(storeSession).catch(function () { saveSession(null); return null; });
   }
 
+  /* لو الجلسة اتحفظت من لينك تأكيد الإيميل من غير بيانات يوزر، بنجيبها من السيرفر */
+  function hydrate(s) {
+    return call('/auth/v1/user', { token: s.access_token })
+      .then(function (u) {
+        if (!u || !u.id) { saveSession(null); return null; }
+        s.user = u;
+        saveSession(s);
+        return s;
+      })
+      .catch(function () { saveSession(null); return null; });
+  }
+
   /* ---------- المصادقة ---------- */
   var auth = {
     signUp: function (email, password, meta) {
@@ -116,7 +130,10 @@
     session: function () {
       var s = readSession();
       if (!s) { return Promise.resolve(null); }
-      if (s.expires_at && (s.expires_at - Date.now()) < 60000) { return refresh(s); }
+      if (s.expires_at && (s.expires_at - Date.now()) < 60000) {
+        return refresh(s).then(function (r) { return (r && !r.user) ? hydrate(r) : r; });
+      }
+      if (!s.user) { return hydrate(s); }
       return Promise.resolve(s);
     },
     user: function () { var s = readSession(); return s ? s.user : null; }
@@ -166,6 +183,19 @@
   }
 
   /* ---------- الصفحات ---------- */
+  /* مصدر التسجيل: من لينك الحملة (utm_source) أو من الموقع اللي جاله منه */
+  function signupSource() {
+    var q = new RegExp('[?&]utm_source=([^&]*)').exec(location.search);
+    if (q && q[1]) { return decodeURIComponent(q[1].replace(/\+/g, ' ')).slice(0, 60); }
+    try {
+      if (document.referrer) {
+        var h = new URL(document.referrer).hostname.replace(/^www\./, '');
+        if (h && h.indexOf(location.hostname) < 0) { return h.slice(0, 60); }
+      }
+    } catch (e) {}
+    return 'direct';
+  }
+
   function wireRegister() {
     var f = document.getElementById('reg-form');
     if (!f) { return; }
@@ -184,7 +214,7 @@
       if (pass.length < 8) { return showError(err, 'كلمة السر 8 حروف على الأقل.'); }
       if (!f.terms.checked) { return showError(err, 'لازم توافق على الشروط الأول.'); }
       busy(btn, 'بنعمل حسابك…');
-      auth.signUp(email, pass, { full_name: name, phone: phone })
+      auth.signUp(email, pass, { full_name: name, phone: phone, signup_source: signupSource() })
         .then(function () { location.href = 'check-email.html?email=' + encodeURIComponent(email); })
         .catch(function (ex) { idle(btn); showError(err, ex.message); });
     });
@@ -262,29 +292,11 @@
   function wireDashboard() {
     var root = document.getElementById('dash-root');
     if (!root) { return; }
-    var nameEl = document.getElementById('dash-name');
-    var badge = document.getElementById('dash-badge');
-    var steps = document.getElementById('dash-steps');
-    var active = document.getElementById('dash-active');
-    var sub = document.getElementById('dash-sub');
     var out = document.getElementById('dash-logout');
 
+    /* هنا بس: حماية الصفحة + زرار الخروج. العرض كله في dashboard.js */
     auth.session().then(function (s) {
-      if (!s) { location.href = 'login.html'; return; }
-      return db.profile(s).then(function (p) {
-        if (!p) { location.href = 'register.html'; return; }
-        if (nameEl) { nameEl.textContent = (p.full_name || '').split(' ')[0] || 'بيك'; }
-        if (p.status === 'active') {
-          if (badge) { badge.className = 'badge badge--active'; badge.textContent = 'مفعّل'; }
-          if (steps) { steps.hidden = true; }
-          if (active) { active.hidden = false; }
-          if (sub) { sub.textContent = 'اشتراكك مفعّل — كل الدروس والملفات مفتوحة.'; }
-        } else if (p.status === 'suspended') {
-          if (badge) { badge.className = 'badge badge--muted'; badge.textContent = 'موقوف'; }
-          if (steps) { steps.hidden = true; }
-          if (sub) { sub.textContent = 'حسابك موقوف مؤقتًا. كلّم الدعم.'; }
-        }
-      });
+      if (!s || !s.user) { location.href = 'login.html'; }
     }).catch(function () { location.href = 'login.html'; });
 
     if (out) {
@@ -311,8 +323,33 @@
     return true;
   }
 
+  /* لو رجع من لينك تأكيد الإيميل، احفظ الجلسة وروح لصفحة «تم التأكيد» */
+  function routeConfirmed() {
+    var h = location.hash || '';
+    if (h.indexOf('type=signup') < 0 || h.indexOf('access_token=') < 0) { return false; }
+    if (location.pathname.indexOf('email-confirmed.html') >= 0) { return false; }
+    var p = {};
+    h.replace(/^#/, '').split('&').forEach(function (pair) {
+      var i = pair.indexOf('=');
+      if (i < 0) { return; }
+      p[decodeURIComponent(pair.slice(0, i))] = decodeURIComponent(pair.slice(i + 1));
+    });
+    if (!p.access_token) { return false; }
+    try {
+      localStorage.setItem(CFG.sessionKey, JSON.stringify({
+        access_token: p.access_token,
+        refresh_token: p.refresh_token || null,
+        expires_at: Date.now() + ((parseInt(p.expires_in, 10) || 3600) * 1000),
+        user: null
+      }));
+    } catch (e) {}
+    location.replace(page('email-confirmed.html'));
+    return true;
+  }
+
   function boot() {
     if (routeRecovery()) { return; }
+    if (routeConfirmed()) { return; }
     wireRegister();
     wireLogin();
     wireForgot();
