@@ -1,0 +1,156 @@
+{
+  "note": "جدول ربط كروت البرامج بدراسات الجدوى المنشورة. كل صف: اسم كارت البرنامج في projects.html، عنوان الصفحة الأولى في ملف الدراسة، ومسار الـPDF.",
+  "updated": "2027-01-01",
+  "links": [
+    {
+      "program_card": "برنامج حسابات أونلاين سيلر",
+      "study_title": "أونلاين سيلر (بيع بدون محل)",
+      "pdf": "assets/studies/feasibility-online-seller-2026-12-27.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات سوبر ماركت",
+      "study_title": "سوبر ماركت صغير (بقالة حي)",
+      "pdf": "assets/studies/feasibility-supermarket-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات صيانة موبايلات",
+      "study_title": "مركز صيانة موبايل",
+      "pdf": "assets/studies/feasibility-mobile-repair-2026-12-10.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات صيدلية بيطرية",
+      "study_title": "صيدلية بيطرية",
+      "pdf": "assets/studies/feasibility-vet-pharmacy-2026-12-28.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات صيدلية",
+      "study_title": "صيدلية (50 م² إجمالي)",
+      "pdf": "assets/studies/feasibility-pharmacy-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات كافيه",
+      "study_title": "كافيه صغير (45 م²، 18 مقعدًا)",
+      "pdf": "assets/studies/feasibility-cafe-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محطة وقود",
+      "study_title": "محطة وقود",
+      "pdf": "assets/studies/feasibility-fuel-station-2027-01-01.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل أحذية وشنط",
+      "study_title": "محل أحذية وشنط",
+      "pdf": "assets/studies/feasibility-shoes-bags-2026-12-26.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل أدوات منزلية",
+      "study_title": "محل أدوات منزلية",
+      "pdf": "assets/studies/feasibility-household-goods-2026-12-28.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل أعلاف",
+      "study_title": "محل أعلاف",
+      "pdf": "assets/studies/feasibility-feed-shop-2026-12-28.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل جزارة",
+      "study_title": "محل جزارة",
+      "pdf": "assets/studies/feasibility-butcher-shop-2027-01-01.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل دهانات",
+      "study_title": "محل دهانات",
+      "pdf": "assets/studies/feasibility-paint-shop-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل دواجن وأسماك",
+      "study_title": "محل دواجن وأسماك",
+      "pdf": "assets/studies/feasibility-poultry-fish-2026-12-27.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل ذهب ومجوهرات",
+      "study_title": "محل ذهب ومجوهرات",
+      "pdf": "assets/studies/feasibility-gold-shop-2026-12-27.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل زهور",
+      "study_title": "محل زهور",
+      "pdf": "assets/studies/feasibility-flower-shop-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل عدد وسباكة",
+      "study_title": "محل عدد وأدوات وسباكة",
+      "pdf": "assets/studies/feasibility-tools-plumbing-2026-12-26.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل عصائر",
+      "study_title": "محل عصائر طازجة",
+      "pdf": "assets/studies/feasibility-juice-bar-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات عطارة ومنظفات",
+      "study_title": "محل عطارة ومنظفات",
+      "pdf": "assets/studies/feasibility-herbs-detergents-2026-12-26.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات فاكهة وخضار",
+      "study_title": "محل فاكهة وخضار",
+      "pdf": "assets/studies/feasibility-fruit-vegetable-store-2027-01-01.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات تكاتك وقطع غيار",
+      "study_title": "محل قطع غيار ومستلزمات تكاتك",
+      "pdf": "assets/studies/feasibility-tuktuk-parts-2027-01-01.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل ملابس أطفال",
+      "study_title": "محل ملابس أطفال",
+      "pdf": "assets/studies/feasibility-kids-clothing-2026-12-28.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل ملابس",
+      "study_title": "محل ملابس جاهزة",
+      "pdf": "assets/studies/feasibility-clothing-shop-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات محل موبايلات",
+      "study_title": "محل موبايلات وإكسسوارات",
+      "pdf": "assets/studies/feasibility-mobile-shop-2026-12-26.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات مخبز",
+      "study_title": "مخبز (خبز سياحي وفينو)",
+      "pdf": "assets/studies/feasibility-bakery-2026-12-28.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات مطعم",
+      "study_title": "مطعم صغير بصالة (70 م²)",
+      "pdf": "assets/studies/feasibility-small-restaurant-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات معرض أجهزة كهربائية",
+      "study_title": "معرض أجهزة كهربائية",
+      "pdf": "assets/studies/feasibility-appliances-showroom-2026-12-27.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات معرض سجاد ومفروشات",
+      "study_title": "معرض سجاد ومفروشات",
+      "pdf": "assets/studies/feasibility-carpets-furnishings-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات مكتبة جملة",
+      "study_title": "مكتبة جملة",
+      "pdf": "assets/studies/feasibility-stationery-wholesale-2026-12-29.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات مكتبة وقرطاسية",
+      "study_title": "مكتبة وقرطاسية",
+      "pdf": "assets/studies/feasibility-stationery-shop-2026-12-27.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات ورشة سيارات",
+      "study_title": "ورشة صيانة سيارات (خدمة سريعة)",
+      "pdf": "assets/studies/feasibility-car-workshop-2026-12-26.pdf"
+    }
+  ]
+}
