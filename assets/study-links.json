@@ -151,6 +151,11 @@
       "program_card": "برنامج حسابات ورشة سيارات",
       "study_title": "ورشة صيانة سيارات (خدمة سريعة)",
       "pdf": "assets/studies/feasibility-car-workshop-2026-12-26.pdf"
+    },
+    {
+      "program_card": "برنامج حسابات شركة مقاولات",
+      "study_title": "شركة مقاولات عامة",
+      "pdf": "assets/studies/feasibility-contracting-company-2027-01-01.pdf"
     }
   ]
 }
