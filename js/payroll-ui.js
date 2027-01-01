@@ -61,6 +61,7 @@
     $('prMin').textContent = fmt0(si.insurable_wage_min_monthly);
     $('prMax').textContent = fmt0(si.insurable_wage_max_monthly);
     if ($('prEmployerPct')) $('prEmployerPct').textContent = pct(si.employer_rate);
+    if ($('prEmployerNote')) $('prEmployerNote').textContent = si.employer_rate_note_ar || '';
     if ($('prTotalPct') && si.total_rate) $('prTotalPct').textContent = pct(si.total_rate);
     $('prExempt').textContent = fmt0(it.personal_exemption_annual);
     $('prNotIncl').textContent = 'غير محسوب هنا: ' + r.not_included.join('، ') + '.';
@@ -76,7 +77,11 @@
 
   function boot(data) {
     if (data && data.years) {
-      var def = String(data.default_year || Object.keys(data.years).sort().pop());
+      var keys = Object.keys(data.years).sort();
+      var wanted = String(data.default_year || keys[keys.length - 1]);
+      var def = wanted;
+      var missing = !data.years[def];
+      if (missing) def = keys[keys.length - 1];
       var sel = $('prYear');
       if (sel) {
         sel.innerHTML = '';
@@ -90,6 +95,7 @@
       }
       current = data;
       init(data.years[def]);
+      if (missing && $('prUpdated')) { $('prUpdated').textContent += ' الأرقام المطلوبة (' + wanted + ') غير موجودة في ملف القواعد، فتستخدم الحاسبة ' + data.years[def].label_ar + '.'; }
       return;
     }
     current = { years: { 'x': data } };
