@@ -1,8 +1,8 @@
 {
-  "available_workbooks": 110,
+  "available_workbooks": 111,
   "status": "available",
-  "updated": "2026-12-31",
-  "message_ar": "110 برامج Excel مجانية: ملف مثال وملف فارغ لكل نشاط",
+  "updated": "2027-01-01",
+  "message_ar": "111 برنامج Excel مجاني: ملف مثال وملف فارغ لكل نشاط",
   "published_articles": 192,
   "review_dates": {
     "egypt_calculators_arithmetic": "2026-11-23",
@@ -11,8 +11,8 @@
     "saudi_zakat_status": "output_paused_pending_legal_review",
     "saudi_zakat_sources_checked": "2026-11-24"
   },
-  "available_files": 220,
-  "project_activities": 109,
+  "available_files": 222,
+  "project_activities": 110,
   "feasibility_studies": 33,
-  "projects_total": 142
+  "projects_total": 143
 }

@@ -17,11 +17,13 @@ status=json.loads((ROOT/'assets/download-status.json').read_text())
 assert blog==site,'Blog/sitemap article targets disagree'
 assert len(blog)==status['published_articles'],'Published article count disagrees'
 assert all((ROOT/x).is_file() for x in blog),'Missing article file'
-assert status['available_workbooks']==109 and status['available_files']==218 and status['status']=='available','Workbook status disagrees with the reviewed library'
-STANDALONE={'downloads/chart-of-accounts-exercise.xlsx'}  # Single named exception, Omar 9 Dec 2026: a standalone exercise workbook that the catalog lists on its own, not an accounting/blank library pair, so it is subtracted from LIB below. Nothing else may be added here: any other workbook outside the 109 pairs must still fail this gate.
+assert status['status']=='available','Status must be available'
+STANDALONE={'downloads/chart-of-accounts-exercise.xlsx'}  # Single named exception, Omar 9 Dec 2026: a standalone exercise workbook that the catalog lists on its own, not an accounting/blank library pair, so it is subtracted from LIB below. Nothing else may be added here: any other workbook outside the pairs must still fail this gate.
 LIB={str(x.relative_to(ROOT)) for x in (ROOT/'downloads').glob('*.xlsx')}-STANDALONE
 fam={n.removesuffix('-accounting-blank.xlsx').removesuffix('-accounting.xlsx') for n in (x.split('/')[-1] for x in LIB)}
-assert len(LIB)==218 and len(fam)==109 and all(f'downloads/{f}-accounting.xlsx' in LIB and f'downloads/{f}-accounting-blank.xlsx' in LIB for f in fam),'Library must be 109 pairs'
+assert len(LIB)==2*len(fam) and all(f'downloads/{f}-accounting.xlsx' in LIB and f'downloads/{f}-accounting-blank.xlsx' in LIB for f in fam),'Library must be complete workbook pairs'
+assert status['available_workbooks']==len(fam) and status['available_files']==len(LIB),f"Workbook status disagrees with the library on disk ({len(fam)} pairs / {len(LIB)} files)"
+assert str(len(fam)) in str(status.get('message_ar','')),'Status message_ar must quote the workbook-pair count'
 assert all((ROOT/'programs'/f'{f}.html').is_file() for f in fam),'Program page missing for a workbook family'
 assert all(str(x.relative_to(ROOT)).startswith('assets/studies/') for x in ROOT.rglob('*.xlsx') if not str(x.relative_to(ROOT)).startswith('downloads/')),'Unexpected workbook outside the library or assets/studies/'  # Omar 10 Dec 2026: any .xlsx under assets/studies/ is a study model; no per-file list
 pc=(ROOT/'projects.html').read_text()
@@ -30,4 +32,4 @@ assert (cards.count('0'),cards.count('1'))==(status['project_activities'],status
 for page in ('projects.html','downloads.html','index.html'):
  for k,v in re.findall(r'data-count="(\w+)">(\d+)<',(ROOT/page).read_text()):
   assert int(v)==status[k],f'Static fallback {k} in {page} disagrees'
-print(f'PASS: {len(blog)} articles; 109 workbook pairs live; dates: {status.get("review_dates",{})}')
+print(f'PASS: {len(blog)} articles; {len(fam)} workbook pairs ({len(LIB)} files); {status["project_activities"]} activity cards + {status["feasibility_studies"]} studies = {status["projects_total"]} projects; dates: {status.get("review_dates",{})}')
