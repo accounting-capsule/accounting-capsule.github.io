@@ -11,8 +11,9 @@
     "saudi_zakat_status": "output_paused_pending_legal_review",
     "saudi_zakat_sources_checked": "2026-11-24"
   },
-  "available_files": 222,
   "project_activities": 111,
   "feasibility_studies": 38,
-  "projects_total": 149
+  "projects_total": 149,
+  "commercial_projects": 102,
+  "service_projects": 47
 }
