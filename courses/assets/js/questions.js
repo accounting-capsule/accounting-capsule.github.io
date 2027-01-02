@@ -27,7 +27,7 @@
   function topics() {
     var set = [];
     DATA.mcq.forEach(function (q) { if (set.indexOf(q.c) < 0) { set.push(q.c); } });
-    set.push("انترفيو");
+    DATA.open.forEach(function (q) { if (set.indexOf(q.c) < 0) { set.push(q.c); } });
     return set;
   }
 
@@ -36,7 +36,7 @@
       return { kind: "mcq", c: q.c, q: q.q, o: q.o, a: q.a, e: q.e };
     });
     var open = DATA.open.map(function (q) {
-      return { kind: "open", c: "انترفيو", q: q.q, a: q.a };
+      return { kind: "open", c: q.c || "انترفيو", q: q.q, a: q.a };
     });
     var all = mcq.concat(open);
     if (state.topic !== "all") {
